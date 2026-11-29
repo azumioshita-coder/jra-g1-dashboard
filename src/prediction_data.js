@@ -9386,7 +9386,7 @@ export const PREDICTION_DATA = {
       }
     ]
   },
-  "entryStatus": "gate_confirmed",
+  "entryStatus": "entry_scheduled",
   "contenderRanking": [
     {
       "gate": null,
