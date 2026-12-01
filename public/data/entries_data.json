@@ -1,0 +1,1219 @@
+{
+  "16": [
+    {
+      "waku": 1,
+      "gate": 1,
+      "horseName": "クロワデュノール",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "C.デムーロ",
+      "stable": "斉藤崇史 (栗東)"
+    },
+    {
+      "waku": 1,
+      "gate": 2,
+      "horseName": "エルトンバローズ",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "松若風馬",
+      "stable": "杉山晴紀 (栗東)"
+    },
+    {
+      "waku": 2,
+      "gate": 3,
+      "horseName": "レガレイラ",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "岩田望来",
+      "stable": "木村哲也 (美浦)"
+    },
+    {
+      "waku": 2,
+      "gate": 4,
+      "horseName": "レディネス",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "横山典弘",
+      "stable": "昆貢 (栗東)"
+    },
+    {
+      "waku": 3,
+      "gate": 5,
+      "horseName": "シャンパンカラー",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "内田博幸",
+      "stable": "田中剛 (美浦)"
+    },
+    {
+      "waku": 3,
+      "gate": 6,
+      "horseName": "セイウンハーデス",
+      "sexAge": "牡7",
+      "load": 58,
+      "jockey": "幸英明",
+      "stable": "橋口慎介 (栗東)"
+    },
+    {
+      "waku": 4,
+      "gate": 7,
+      "horseName": "マスカレードボール",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "C.ルメール",
+      "stable": "手塚貴久 (美浦)"
+    },
+    {
+      "waku": 4,
+      "gate": 8,
+      "horseName": "ジュンブロッサム",
+      "sexAge": "牡7",
+      "load": 58,
+      "jockey": "杉原誠人",
+      "stable": "友道康夫 (栗東)"
+    },
+    {
+      "waku": 5,
+      "gate": 9,
+      "horseName": "ホウオウビスケッツ",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "岩田康誠",
+      "stable": "奥村武 (美浦)"
+    },
+    {
+      "waku": 5,
+      "gate": 10,
+      "horseName": "ネブラディスク",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "川田将雅",
+      "stable": "福永祐一 (栗東)"
+    },
+    {
+      "waku": 6,
+      "gate": 11,
+      "horseName": "シェイクユアハート",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "古川吉洋",
+      "stable": "宮徹 (栗東)"
+    },
+    {
+      "waku": 6,
+      "gate": 12,
+      "horseName": "コスモキュランダ",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "丹内祐次",
+      "stable": "加藤士津八 (美浦)"
+    },
+    {
+      "waku": 7,
+      "gate": 13,
+      "horseName": "リアライズシリウス",
+      "sexAge": "牡3",
+      "load": 56,
+      "jockey": "津村明秀",
+      "stable": "手塚貴久 (美浦)"
+    },
+    {
+      "waku": 7,
+      "gate": 14,
+      "horseName": "タガノデュード",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "M.デムーロ",
+      "stable": "宮徹 (栗東)"
+    },
+    {
+      "waku": 8,
+      "gate": 15,
+      "horseName": "サクラファレル",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "佐々木大輔",
+      "stable": "堀宣行 (美浦)"
+    },
+    {
+      "waku": 8,
+      "gate": 16,
+      "horseName": "ジョバンニ",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "松山弘平",
+      "stable": "杉山晴紀 (栗東)"
+    },
+    {
+      "waku": 8,
+      "gate": 17,
+      "horseName": "ダノンデサイル",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "戸崎圭太",
+      "stable": "安田翔伍 (栗東)"
+    }
+  ],
+  "17": [
+    {
+      "waku": 1,
+      "gate": 1,
+      "horseName": "ラヴァンダ",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "岩田望来",
+      "stable": "中村直也 (栗東)"
+    },
+    {
+      "waku": 1,
+      "gate": 2,
+      "horseName": "レイクラシック",
+      "sexAge": "牝3",
+      "load": 54,
+      "jockey": "西村淳也",
+      "stable": "新谷功一 (栗東)"
+    },
+    {
+      "waku": 2,
+      "gate": 3,
+      "horseName": "ステレンボッシュ",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "池添謙一",
+      "stable": "宮田敬介 (美浦)"
+    },
+    {
+      "waku": 2,
+      "gate": 4,
+      "horseName": "エストゥペンダ",
+      "sexAge": "牝4",
+      "load": 56,
+      "jockey": "荻野極",
+      "stable": "高柳瑞樹 (美浦)"
+    },
+    {
+      "waku": 3,
+      "gate": 5,
+      "horseName": "ニシノティアモ",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "津村明秀",
+      "stable": "上原佑紀 (美浦)"
+    },
+    {
+      "waku": 3,
+      "gate": 6,
+      "horseName": "ヴーレヴー",
+      "sexAge": "牝4",
+      "load": 56,
+      "jockey": "吉田隼人",
+      "stable": "武幸四郎 (栗東)"
+    },
+    {
+      "waku": 4,
+      "gate": 7,
+      "horseName": "カムニャック",
+      "sexAge": "牝4",
+      "load": 56,
+      "jockey": "川田将雅",
+      "stable": "友道康夫 (栗東)"
+    },
+    {
+      "waku": 4,
+      "gate": 8,
+      "horseName": "レーゼドラマ",
+      "sexAge": "牝4",
+      "load": 56,
+      "jockey": "松若風馬",
+      "stable": "辻野泰之 (栗東)"
+    },
+    {
+      "waku": 5,
+      "gate": 9,
+      "horseName": "クイーンズウォーク",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "C.デムーロ",
+      "stable": "中内田充正 (栗東)"
+    },
+    {
+      "waku": 5,
+      "gate": 10,
+      "horseName": "セキトバイースト",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "浜中俊",
+      "stable": "四位洋文 (栗東)"
+    },
+    {
+      "waku": 6,
+      "gate": 11,
+      "horseName": "ジュウリョクピエロ",
+      "sexAge": "牝3",
+      "load": 54,
+      "jockey": "今村聖奈",
+      "stable": "寺島良 (栗東)"
+    },
+    {
+      "waku": 6,
+      "gate": 12,
+      "horseName": "シャドウメテオ",
+      "sexAge": "牝4",
+      "load": 56,
+      "jockey": "三浦皇成",
+      "stable": "金成貴史 (美浦)"
+    },
+    {
+      "waku": 7,
+      "gate": 13,
+      "horseName": "ジョスラン",
+      "sexAge": "牝4",
+      "load": 56,
+      "jockey": "C.ルメール",
+      "stable": "鹿戸雄一 (美浦)"
+    },
+    {
+      "waku": 7,
+      "gate": 14,
+      "horseName": "チェルヴィニア",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "T.マーカンド",
+      "stable": "木村哲也 (美浦)"
+    },
+    {
+      "waku": 7,
+      "gate": 15,
+      "horseName": "ラフターラインズ",
+      "sexAge": "牝3",
+      "load": 54,
+      "jockey": "武豊",
+      "stable": "小笠倫弘 (美浦)"
+    },
+    {
+      "waku": 8,
+      "gate": 16,
+      "horseName": "アクアヴァーナル",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "松山弘平",
+      "stable": "四位洋文 (栗東)"
+    },
+    {
+      "waku": 8,
+      "gate": 17,
+      "horseName": "ケリフレッドアスク",
+      "sexAge": "牝4",
+      "load": 56,
+      "jockey": "北村友一",
+      "stable": "藤原英昭 (栗東)"
+    },
+    {
+      "waku": 8,
+      "gate": 18,
+      "horseName": "コガネノソラ",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "丹内祐次",
+      "stable": "菊沢隆徳 (美浦)"
+    }
+  ],
+  "18": [
+    {
+      "waku": 1,
+      "gate": 1,
+      "horseName": "エルデナリ",
+      "sexAge": "セ3",
+      "load": 57,
+      "jockey": "M.バルザローナ",
+      "stable": "F.グラファール (仏)"
+    },
+    {
+      "waku": 1,
+      "gate": 2,
+      "horseName": "エンブロイダリー",
+      "sexAge": "牝4",
+      "load": 56,
+      "jockey": "C.ルメール",
+      "stable": "森一誠 (美浦)"
+    },
+    {
+      "waku": 2,
+      "gate": 3,
+      "horseName": "ドラゴンブースト",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "浜中俊",
+      "stable": "藤野健太 (栗東)"
+    },
+    {
+      "waku": 2,
+      "gate": 4,
+      "horseName": "シックスペンス",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "A.プーシャン",
+      "stable": "田中博康 (美浦)"
+    },
+    {
+      "waku": 3,
+      "gate": 5,
+      "horseName": "アドマイヤズーム",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "武豊",
+      "stable": "友道康夫 (栗東)"
+    },
+    {
+      "waku": 3,
+      "gate": 6,
+      "horseName": "ピコローズ",
+      "sexAge": "牝4",
+      "load": 56,
+      "jockey": "三浦皇成",
+      "stable": "伊藤大士 (美浦)"
+    },
+    {
+      "waku": 4,
+      "gate": 7,
+      "horseName": "ココナッツブラウン",
+      "sexAge": "牝6",
+      "load": 56,
+      "jockey": "北村友一",
+      "stable": "上村洋行 (栗東)"
+    },
+    {
+      "waku": 4,
+      "gate": 8,
+      "horseName": "ロデオドライブ",
+      "sexAge": "牡3",
+      "load": 57,
+      "jockey": "J.モレイラ",
+      "stable": "辻哲英 (美浦)"
+    },
+    {
+      "waku": 5,
+      "gate": 9,
+      "horseName": "ジューンテイク",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "川田将雅",
+      "stable": "武英智 (栗東)"
+    },
+    {
+      "waku": 5,
+      "gate": 10,
+      "horseName": "ウォーターリヒト",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "幸英明",
+      "stable": "石橋守 (栗東)"
+    },
+    {
+      "waku": 6,
+      "gate": 11,
+      "horseName": "ガイアフォース",
+      "sexAge": "牡7",
+      "load": 58,
+      "jockey": "西村淳也",
+      "stable": "杉山晴紀 (栗東)"
+    },
+    {
+      "waku": 6,
+      "gate": 12,
+      "horseName": "ワールズエンド",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "C.デムーロ",
+      "stable": "池添学 (栗東)"
+    },
+    {
+      "waku": 7,
+      "gate": 13,
+      "horseName": "レザベーション",
+      "sexAge": "牡3",
+      "load": 57,
+      "jockey": "田口貫太",
+      "stable": "松下武士 (栗東)"
+    },
+    {
+      "waku": 7,
+      "gate": 14,
+      "horseName": "スターアニス",
+      "sexAge": "牝3",
+      "load": 55,
+      "jockey": "松山弘平",
+      "stable": "高野友和 (栗東)"
+    },
+    {
+      "waku": 7,
+      "gate": 15,
+      "horseName": "エコロブルーム",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "坂井瑠星",
+      "stable": "加藤征弘 (美浦)"
+    },
+    {
+      "waku": 8,
+      "gate": 16,
+      "horseName": "スズハローム",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "藤懸貴志",
+      "stable": "牧田和弥 (栗東)"
+    },
+    {
+      "waku": 8,
+      "gate": 17,
+      "horseName": "アンパドゥ",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "岩田望来",
+      "stable": "木村哲也 (美浦)"
+    },
+    {
+      "waku": 8,
+      "gate": 18,
+      "horseName": "オフトレイル",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "菅原明良",
+      "stable": "吉村圭司 (栗東)"
+    }
+  ],
+  "19": [
+    {
+      "waku": 1,
+      "gate": 1,
+      "horseName": "ヘデントール",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "T.マーカンド",
+      "stable": "木村哲也 (美浦)",
+      "confirmedWeight": 486,
+      "weightDiff": "-2"
+    },
+    {
+      "waku": 1,
+      "gate": 2,
+      "horseName": "コスモキュランダ",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "丹内祐次",
+      "stable": "加藤士津八 (美浦)",
+      "confirmedWeight": 526,
+      "weightDiff": "+2"
+    },
+    {
+      "waku": 2,
+      "gate": 3,
+      "horseName": "メイショウタバル",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "武豊",
+      "stable": "石橋守 (栗東)",
+      "confirmedWeight": 500,
+      "weightDiff": "前計不"
+    },
+    {
+      "waku": 2,
+      "gate": 4,
+      "horseName": "クロワデュノール",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "C.デムーロ",
+      "stable": "斉藤崇史 (栗東)",
+      "confirmedWeight": 510,
+      "weightDiff": "-2"
+    },
+    {
+      "waku": 3,
+      "gate": 5,
+      "horseName": "シェイクユアハート",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "古川吉洋",
+      "stable": "宮徹 (栗東)",
+      "confirmedWeight": 450,
+      "weightDiff": "-2"
+    },
+    {
+      "waku": 3,
+      "gate": 6,
+      "horseName": "マスカレードボール",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "C.ルメール",
+      "stable": "手塚貴久 (美浦)",
+      "confirmedWeight": 478,
+      "weightDiff": "+4"
+    },
+    {
+      "waku": 4,
+      "gate": 7,
+      "horseName": "ファイアンクランツ",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "J.モレイラ",
+      "stable": "堀宣行 (美浦)",
+      "confirmedWeight": 480,
+      "weightDiff": "0"
+    },
+    {
+      "waku": 4,
+      "gate": 8,
+      "horseName": "オンブズマン",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "W.ビュイック",
+      "stable": "J&T.ゴスデン (英)",
+      "confirmedWeight": 490,
+      "weightDiff": "前計不"
+    },
+    {
+      "waku": 5,
+      "gate": 9,
+      "horseName": "カランダガン",
+      "sexAge": "セ5",
+      "load": 58,
+      "jockey": "M.バルザローナ",
+      "stable": "F.グラファール (仏)",
+      "confirmedWeight": 466,
+      "weightDiff": "前計不"
+    },
+    {
+      "waku": 5,
+      "gate": 10,
+      "horseName": "ミニーホーク",
+      "sexAge": "牝4",
+      "load": 56,
+      "jockey": "R.ムーア",
+      "stable": "A.オブライエン (愛)",
+      "confirmedWeight": 476,
+      "weightDiff": "前計不"
+    },
+    {
+      "waku": 6,
+      "gate": 11,
+      "horseName": "ヴェルテンベルク",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "横山典弘",
+      "stable": "宮本博 (栗東)",
+      "confirmedWeight": 484,
+      "weightDiff": "0"
+    },
+    {
+      "waku": 6,
+      "gate": 12,
+      "horseName": "テアオ",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "L.トーレス",
+      "stable": "J.サドラー (米)",
+      "confirmedWeight": 526,
+      "weightDiff": "前計不"
+    },
+    {
+      "waku": 7,
+      "gate": 13,
+      "horseName": "アーバンシック",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "A.プーシャン",
+      "stable": "武井亮 (美浦)",
+      "confirmedWeight": 516,
+      "weightDiff": "-6"
+    },
+    {
+      "waku": 7,
+      "gate": 14,
+      "horseName": "タガノデュード",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "M.デムーロ",
+      "stable": "宮徹 (栗東)",
+      "confirmedWeight": 496,
+      "weightDiff": "-2"
+    },
+    {
+      "waku": 7,
+      "gate": 15,
+      "horseName": "エキサイトバイオ",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "荻野極",
+      "stable": "今野貞一 (栗東)",
+      "confirmedWeight": 480,
+      "weightDiff": "-2"
+    },
+    {
+      "waku": 8,
+      "gate": 16,
+      "horseName": "ダノンデサイル",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "戸崎圭太",
+      "stable": "安田翔伍 (栗東)",
+      "confirmedWeight": 516,
+      "weightDiff": "0"
+    },
+    {
+      "waku": 8,
+      "gate": 17,
+      "horseName": "ゴリアット",
+      "sexAge": "セ6",
+      "load": 58,
+      "jockey": "C.スミヨン",
+      "stable": "F.グラファール (仏)",
+      "confirmedWeight": 496,
+      "weightDiff": "前計不"
+    },
+    {
+      "waku": 8,
+      "gate": 18,
+      "horseName": "エシカルダイヤモンド",
+      "sexAge": "セ6",
+      "load": 58,
+      "jockey": "坂井瑠星",
+      "stable": "W.マリンズ (愛)",
+      "confirmedWeight": 470,
+      "weightDiff": "前計不"
+    }
+  ],
+  "20": [
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ウィルソンテソーロ",
+      "sexAge": "牡7",
+      "load": 58,
+      "jockey": "川田将雅",
+      "stable": "高木登 (美浦)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "カズタンジャー",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "新谷",
+      "stable": "新谷功一 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "シルバーレシオ",
+      "sexAge": "牡3",
+      "load": 57,
+      "jockey": "C.デムーロ",
+      "stable": "野中賢二 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ダノンフィーゴ",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "岩田望来",
+      "stable": "友道康夫 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ダブルハートボンド",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "坂井瑠星",
+      "stable": "大久保龍 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "テンカジョウ",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "池添",
+      "stable": "岡田稲男 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ドンインザムード",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "荻野極",
+      "stable": "今野貞一 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ハピ",
+      "sexAge": "牡7",
+      "load": 58,
+      "jockey": "大久保",
+      "stable": "大久保龍 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "バトルクライ",
+      "sexAge": "牡7",
+      "load": 58,
+      "jockey": "原",
+      "stable": "高木登 (美浦)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "パイロマンサー",
+      "sexAge": "牡3",
+      "load": 57,
+      "jockey": "C.ルメール",
+      "stable": "吉村圭司 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ヘニーガイスト",
+      "sexAge": "牡4",
+      "load": 58,
+      "jockey": "加藤征",
+      "stable": "加藤征弘 (美浦)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ペリエール",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "武豊",
+      "stable": "黒岩陽一 (美浦)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ミッキーファイト",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "戸崎圭太",
+      "stable": "田中博康 (美浦)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ムルソー",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "松山弘平",
+      "stable": "池江泰寿 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ラムジェット",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "三浦皇成",
+      "stable": "松永幹夫 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "リビアングラス",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "矢作",
+      "stable": "矢作芳人 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ルヴァレドクール",
+      "sexAge": "セ4",
+      "load": 58,
+      "jockey": "手塚徳",
+      "stable": "手塚貴徳 (美浦)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ロードクロンヌ",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "横山和生",
+      "stable": "四位洋文 (栗東)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ヴァルツァーシャル",
+      "sexAge": "牡7",
+      "load": 58,
+      "jockey": "斎藤新",
+      "stable": "高木登 (美浦)",
+      "confirmedWeight": null,
+      "weightDiff": null
+    }
+  ],
+  "21": [
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "カムニャック",
+      "sexAge": "牝2",
+      "load": 55,
+      "jockey": "川田将雅",
+      "stable": "友道康夫 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "カレンラップスター",
+      "sexAge": "牝2",
+      "load": 55,
+      "jockey": "松山弘平",
+      "stable": "安田翔伍 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "アルマヴェローチェ",
+      "sexAge": "牝2",
+      "load": 55,
+      "jockey": "岩田望来",
+      "stable": "上村洋行 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "コートアリシアン",
+      "sexAge": "牝2",
+      "load": 55,
+      "jockey": "菅原明良",
+      "stable": "伊藤大士 (美浦)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ブラウンラチェット",
+      "sexAge": "牝2",
+      "load": 55,
+      "jockey": "C.ルメール",
+      "stable": "手塚貴久 (美浦)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "マイエレメント",
+      "sexAge": "牝2",
+      "load": 55,
+      "jockey": "横山武史",
+      "stable": "福永祐一 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ミッキージュエリー",
+      "sexAge": "牝2",
+      "load": 55,
+      "jockey": "坂井瑠星",
+      "stable": "矢作芳人 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ランフォーヴァウ",
+      "sexAge": "牝2",
+      "load": 55,
+      "jockey": "団野大成",
+      "stable": "福永祐一 (栗東)"
+    }
+  ],
+  "22": [
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "アルテヴェローチェ",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "武豊",
+      "stable": "須貝尚介 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "エイシンワンド",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "幸英明",
+      "stable": "大久保龍志 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "クロワデュノール",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "北村友一",
+      "stable": "斉藤崇史 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "サトノカルナバル",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "佐々木大輔",
+      "stable": "堀宣行 (美浦)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "タイセイカレント",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "横山武史",
+      "stable": "矢作芳人 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "パンジャタワー",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "松山弘平",
+      "stable": "橋口慎介 (栗東)"
+    }
+  ],
+  "23": [
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "アスクシュタイン",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "川田将雅",
+      "stable": "藤原英昭 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "パープルレディ",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "C.ルメール",
+      "stable": "木村哲也 (美浦)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ピコチャンブラック",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "石川裕紀人",
+      "stable": "上原佑紀 (美浦)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ファイアンクランツ",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "菅原明良",
+      "stable": "堀宣行 (美浦)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "マスカレードボール",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "戸崎圭太",
+      "stable": "手塚貴久 (美浦)"
+    }
+  ],
+  "24": [
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "アドマイヤテラ",
+      "sexAge": "牡4",
+      "load": 57,
+      "jockey": "津村明秀",
+      "stable": "友道康夫 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "アーバンシック",
+      "sexAge": "牡4",
+      "load": 57,
+      "jockey": "横山武史",
+      "stable": "武井亮 (美浦)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "シンエンペラー",
+      "sexAge": "牡4",
+      "load": 57,
+      "jockey": "坂井瑠星",
+      "stable": "矢作芳人 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ジャスティンパレス",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "坂井瑠星",
+      "stable": "杉山晴紀 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "スターズオンアース",
+      "sexAge": "牝6",
+      "load": 56,
+      "jockey": "川田将雅",
+      "stable": "高柳瑞樹 (美浦)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ソールオリエンス",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "松山弘平",
+      "stable": "手塚貴久 (美浦)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "タガノデュード",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "M.デムーロ",
+      "stable": "宮徹 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ダノンデサイル",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "戸崎圭太",
+      "stable": "安田翔伍 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ディープボンド",
+      "sexAge": "牡8",
+      "load": 58,
+      "jockey": "幸英明",
+      "stable": "大久保龍志 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ドウデュース",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "武豊",
+      "stable": "友道康夫 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ネブラディスク",
+      "sexAge": "牡4",
+      "load": 57,
+      "jockey": "岩田望来",
+      "stable": "福永祐一 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ブローザホーン",
+      "sexAge": "牡6",
+      "load": 58,
+      "jockey": "菅原明良",
+      "stable": "吉岡辰弥 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ヘデントール",
+      "sexAge": "牡4",
+      "load": 57,
+      "jockey": "佐々木大輔",
+      "stable": "木村哲也 (美浦)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "ベラジオオペラ",
+      "sexAge": "牡5",
+      "load": 58,
+      "jockey": "横山和生",
+      "stable": "上村洋行 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "メイショウタバル",
+      "sexAge": "牡4",
+      "load": 57,
+      "jockey": "浜中俊",
+      "stable": "石橋守 (栗東)"
+    },
+    {
+      "waku": null,
+      "gate": null,
+      "horseName": "レガレイラ",
+      "sexAge": "牝5",
+      "load": 56,
+      "jockey": "C.ルメール",
+      "stable": "木村哲也 (美浦)"
+    }
+  ]
+}

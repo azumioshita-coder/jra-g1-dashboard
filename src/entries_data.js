@@ -711,7 +711,7 @@ export const ENTRIES_DATA = {
       "horseName": "シルバーレシオ",
       "sexAge": "牡3",
       "load": 57,
-      "jockey": "Ｃデムー",
+      "jockey": "C.デムーロ",
       "stable": "野中賢二 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -821,7 +821,7 @@ export const ENTRIES_DATA = {
       "horseName": "ミッキーファイト",
       "sexAge": "牡5",
       "load": 58,
-      "jockey": "戸崎圭",
+      "jockey": "戸崎圭太",
       "stable": "田中博康 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null

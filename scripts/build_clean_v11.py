@@ -154,19 +154,69 @@ g1_18_finished = """        {
           payouts: { win: 740, trifecta: 24610 }
         }"""
 
-# Substitute autumn races 13 to 18 in g1_races_raw
+# Load results, payouts & reviews early so G1_RACES dynamically reflects ALL concluded races
+results_2026_file = os.path.join(keiba_app_dir, 'scripts', 'data', 'results_2026_all_17.json')
+with open(results_2026_file, 'r', encoding='utf-8') as f:
+    res_dict = json.load(f)
+
+with open(reviews_json_path, 'r', encoding='utf-8') as f:
+    reviews_data = json.load(f)
+
+# Ensure 2026 Hanshin JF & Asahi Hai FS have accurate venue '阪神'
+for target_name in ['阪神ジュベナイルフィリーズ', '朝日杯フューチュリティステークス']:
+    g1_races_raw = re.sub(
+        r"(name:\s*'" + target_name + r"',[\s\S]*?location:\s*)'京都'",
+        r"\1'阪神'",
+        g1_races_raw
+    )
+
+# Substitute hardcoded spring/early-autumn races 13 to 18 (preserve authentic cushionValue etc.)
 for r_idx in range(13, 19):
     var_name = f'g1_{r_idx}_finished'
     if var_name in locals():
         pattern = r'\{\s*id:\s*\'' + str(r_idx) + r'\',[\s\S]*?\n\s*\}(?=,|\s*\])'
         g1_races_raw = re.sub(pattern, locals()[var_name].strip(), g1_races_raw)
 
-g1_races_str = f'const G1_RACES = {g1_races_raw};' 
+# Dynamically update Races 19 to 24 when official results appear in results_2026_all_17.json
+def parse_yen_int(s):
+    digits = re.sub(r'[^\d]', '', str(s or ''))
+    return int(digits) if digits else 0
 
-# Populate RESULTS_DATA directly from authentic 2026 data
-results_2026_file = os.path.join(keiba_app_dir, 'scripts', 'data', 'results_2026_all_17.json')
-with open(results_2026_file, 'r', encoding='utf-8') as f:
-    res_dict = json.load(f)
+for r_idx in range(19, 25):
+    rid_str = str(r_idx)
+    if rid_str in res_dict and isinstance(res_dict[rid_str], list) and len(res_dict[rid_str]) >= 3:
+        rows = res_dict[rid_str]
+        w_row, s_row, t_row = rows[0], rows[1], rows[2]
+        rev = reviews_data.get(rid_str, {})
+        weather_v = rev.get('weather', '晴')
+        track_v = rev.get('trackCondition', '良')
+        cushion_v = rev.get('cushionValue', '-')
+
+        win_pay = 0
+        tri_pay = 0
+        for p in payouts_data.get(rid_str, []):
+            if p.get('type') == '単勝':
+                win_pay = parse_yen_int(p.get('val'))
+            elif p.get('type') in ('三連単', '3連単'):
+                tri_pay = parse_yen_int(p.get('val'))
+
+        pattern = r'(\{\s*id:\s*\'' + rid_str + r'\',[\s\S]*?)(status:\s*\'[^\']+\'[\s\S]*?)(\n\s*\}(?=,|\s*\]))'
+        m = re.search(pattern, g1_races_raw)
+        if m:
+            head_block = m.group(1)
+            finished_tail = (
+                f"status: 'finished',\n"
+                f"          weather: '{weather_v}',\n"
+                f"          trackCondition: '{track_v}',\n"
+                f"          cushionValue: '{cushion_v}',\n"
+                f"          winner: '{w_row[2]}', winnerJockey: '{w_row[5]}', winnerGate: {w_row[1]}, time: '{w_row[6]}',\n"
+                f"          second: '{s_row[2]}', secondJockey: '{s_row[5]}', secondGate: {s_row[1]},\n"
+                f"          third: '{t_row[2]}', thirdJockey: '{t_row[5]}', thirdGate: {t_row[1]},\n"
+                f"          payouts: {{ win: {win_pay}, trifecta: {tri_pay} }}"
+            )
+            g1_races_raw = g1_races_raw[:m.start()] + head_block + finished_tail + m.group(3) + g1_races_raw[m.end():]
+
+g1_races_str = f'const G1_RACES = {g1_races_raw};' 
 
 payouts_data_str = 'const PAYOUTS_DATA = ' + json.dumps(payouts_data, ensure_ascii=False, indent=2) + ';'
 
@@ -1015,52 +1065,83 @@ prediction_js_logic = """
         }
       }
 
-      // 次回G1レースを自動判定（現在時刻から最も近い未終了レース）
+      function parseRaceDateJST(dateStr) {
+        if (!dateStr) return new Date();
+        if (/[+-]\d{2}:\d{2}|Z$/.test(dateStr)) return new Date(dateStr);
+        return new Date(dateStr + '+09:00');
+      }
+
+      // 次回G1レースを自動判定（JST基準・現在時刻から最も近い未終了レース）
       function getNextUpcomingRace() {
         const now = new Date();
-        const upcoming = G1_RACES.filter(r => new Date(r.date) > now)
-                                 .sort((a, b) => new Date(a.date) - new Date(b.date));
+        const upcoming = G1_RACES.filter(r => parseRaceDateJST(r.date) > now)
+                                 .sort((a, b) => parseRaceDateJST(a.date) - parseRaceDateJST(b.date));
         return upcoming.length > 0 ? upcoming[0] : G1_RACES[G1_RACES.length - 1];
       }
 
-      // 全自動ライフサイクル管理エンジン
+      // 全自動ライフサイクル管理エンジン（発走経過時に最新結果・配当を自動取得）
+      let _lastResultFetchAttempt = 0;
       function autoLifecycleEngine() {
         const now = new Date();
         let changed = false;
+        let needsResultSync = false;
         G1_RACES.forEach(r => {
-          if (new Date(r.date) <= now && r.status !== 'finished') {
+          const pastPost = parseRaceDateJST(r.date) <= now;
+          if (pastPost && r.status !== 'finished') {
             r.status = 'finished';
             changed = true;
+            needsResultSync = true;
+          } else if (pastPost && r.status === 'finished' && !r.winner) {
+            needsResultSync = true;
           }
         });
         if (changed) {
           renderRaces();
           updateTabCounts();
         }
+        if (needsResultSync && Date.now() - _lastResultFetchAttempt > 30000) {
+          _lastResultFetchAttempt = Date.now();
+          if (typeof fetchLiveSyncedData === 'function') fetchLiveSyncedData(false);
+        }
         startNextRaceCountdown();
       }
 
       function isJraTicketSalesStarted(raceDateStr) {
+        const currentPred = (typeof PREDICTION_DATA !== 'undefined' && PREDICTION_DATA.races && PREDICTION_DATA.races[currentPredictionRaceId])
+          ? PREDICTION_DATA.races[currentPredictionRaceId]
+          : (typeof PREDICTION_DATA !== 'undefined' ? PREDICTION_DATA : null);
+        if (currentPred && (currentPred.oddsStatus === 'live' || currentPred.oddsStatus === 'final')) {
+          return true;
+        }
         const now = new Date();
         if (!raceDateStr) return false;
-        const raceDate = new Date(raceDateStr);
-        const dayOfWeek = raceDate.getDay();
-        const daysToFriday = (dayOfWeek === 0) ? 2 : (dayOfWeek === 6 ? 1 : 2);
-        const salesStart = new Date(raceDate.getTime() - daysToFriday * 24 * 60 * 60 * 1000);
-        salesStart.setHours(18, 30, 0, 0);
-        return now >= salesStart;
+        const raceDate = parseRaceDateJST(raceDateStr);
+        // JRA日曜G1前日発売は土曜 07:00 JST〜、土曜G1は金曜 18:30 JST〜
+        const jstMs = raceDate.getTime() + 9 * 3600 * 1000;
+        const jstDay = new Date(jstMs).getUTCDay();
+        let salesStartMs;
+        if (jstDay === 0) {
+          // 前日土曜 07:00 JST (= 発走15:40の32時間40分前)
+          salesStartMs = raceDate.getTime() - (32 * 60 + 40) * 60 * 1000;
+        } else {
+          // 前日金曜 18:30 JST (= 発走15:40の21時間10分前)
+          salesStartMs = raceDate.getTime() - (21 * 60 + 10) * 60 * 1000;
+        }
+        return now.getTime() >= salesStartMs;
       }
 
       function getTicketSalesStartTime(raceDateStr) {
-        if (!raceDateStr) return '金曜 18:30';
-        const raceDate = new Date(raceDateStr);
-        const dayOfWeek = raceDate.getDay();
-        const daysToFriday = (dayOfWeek === 0) ? 2 : (dayOfWeek === 6 ? 1 : 2);
-        const salesStart = new Date(raceDate.getTime() - daysToFriday * 24 * 60 * 60 * 1000);
-        salesStart.setHours(18, 30, 0, 0);
-        const m = salesStart.getMonth() + 1;
-        const d = salesStart.getDate();
-        return `${m}/${d}(金) 18:30`;
+        if (!raceDateStr) return '土曜 07:00';
+        const raceDate = parseRaceDateJST(raceDateStr);
+        const jstMs = raceDate.getTime() + 9 * 3600 * 1000;
+        const jstDay = new Date(jstMs).getUTCDay();
+        if (jstDay === 0) {
+          const satDate = new Date(jstMs - 24 * 3600 * 1000);
+          return `${satDate.getUTCMonth() + 1}/${satDate.getUTCDate()}(土) 07:00`;
+        } else {
+          const friDate = new Date(jstMs - 24 * 3600 * 1000);
+          return `${friDate.getUTCMonth() + 1}/${friDate.getUTCDate()}(金) 18:30`;
+        }
       }
 
       function getActivePredictionStarters() {
@@ -1078,88 +1159,151 @@ prediction_js_logic = """
       function initOddsState() {
         const raceObj = G1_RACES.find(r => r.id === currentPredictionRaceId);
         const isFinished = raceObj && raceObj.status === 'finished';
+        const currentPred = (typeof PREDICTION_DATA !== 'undefined' && PREDICTION_DATA.races && PREDICTION_DATA.races[currentPredictionRaceId])
+          ? PREDICTION_DATA.races[currentPredictionRaceId]
+          : (typeof PREDICTION_DATA !== 'undefined' ? PREDICTION_DATA : null);
 
-        if (isFinished) {
+        if (isFinished || (currentPred && (currentPred.oddsStatus === 'live' || currentPred.oddsStatus === 'final'))) {
+          oddsMode = 'live';
+        } else if (isJraTicketSalesStarted(raceObj ? raceObj.date : null)) {
           oddsMode = 'live';
         } else if (typeof localStorage !== 'undefined') {
           const savedMode = localStorage.getItem('keiba_odds_mode_' + currentPredictionRaceId);
-          if (savedMode === 'live' || savedMode === 'estimated') {
-            oddsMode = savedMode;
-          } else {
-            oddsMode = isJraTicketSalesStarted(raceObj ? raceObj.date : null) ? 'live' : 'estimated';
-          }
+          oddsMode = (savedMode === 'live' || savedMode === 'estimated') ? savedMode : 'estimated';
         } else {
-          oddsMode = isJraTicketSalesStarted(raceObj ? raceObj.date : null) ? 'live' : 'estimated';
+          oddsMode = 'estimated';
         }
 
-        liveOddsData = null;
+        // 旧バージョンのランダム生成ローカルオッズキャッシュを破棄し、常に正確なNetKeiba公式オッズを使用
         if (typeof localStorage !== 'undefined') {
-          try {
-            const savedLive = localStorage.getItem('keiba_live_odds_' + currentPredictionRaceId);
-            if (savedLive) liveOddsData = JSON.parse(savedLive);
-          } catch(e) {}
+          try { localStorage.removeItem('keiba_live_odds_' + currentPredictionRaceId); } catch(e) {}
         }
-
-        if (!liveOddsData) {
-          generateInitialLiveOdds();
-        }
+        generateInitialLiveOdds();
       }
 
       function generateInitialLiveOdds() {
         liveOddsData = {};
         const starters = getActivePredictionStarters();
         starters.forEach(s => {
-          const baseWin = parseFloat(s.odds) || 10.0;
-          liveOddsData[s.gate] = {
-            win: baseWin,
-            place: s.placeOdds || `${(baseWin * 0.35).toFixed(1)} - ${(baseWin * 0.55).toFixed(1)}`,
+          const key = s.gate != null ? String(s.gate) : s.horseName;
+          const baseWin = parseFloat(s.odds);
+          liveOddsData[key] = {
+            win: isNaN(baseWin) ? null : baseWin,
+            place: s.placeOdds || (!isNaN(baseWin) ? `${Math.max(1.1, baseWin * 0.32).toFixed(1)} - ${Math.max(1.2, baseWin * 0.52).toFixed(1)}` : '-'),
             pop: s.pop || 99
           };
         });
       }
 
-      function refreshLiveOdds(simulateShift = true) {
-        if (!liveOddsData || Object.keys(liveOddsData).length === 0) generateInitialLiveOdds();
-
-        if (simulateShift) {
-          const gates = Object.keys(liveOddsData);
-          gates.forEach(g => {
-            const currentWin = liveOddsData[g].win;
-            let delta = 0;
-            if (currentWin < 4.0) {
-              delta = (Math.floor(Math.random() * 5) - 2) * 0.1;
-            } else if (currentWin < 15.0) {
-              delta = (Math.floor(Math.random() * 7) - 3) * 0.2;
-            } else if (currentWin < 50.0) {
-              delta = (Math.floor(Math.random() * 7) - 3) * 0.5;
-            } else {
-              delta = (Math.floor(Math.random() * 5) - 2) * 1.5;
+      function applySyncedResultsToG1Races() {
+        if (typeof G1_RACES === 'undefined' || typeof RESULTS_DATA === 'undefined') return;
+        G1_RACES.forEach(r => {
+          const resRows = RESULTS_DATA[r.id];
+          if (Array.isArray(resRows) && resRows.length >= 3 && Array.isArray(resRows[0])) {
+            const w = resRows[0], s = resRows[1], t = resRows[2];
+            r.status = 'finished';
+            r.winner = w[2]; r.winnerJockey = w[5]; r.winnerGate = w[1]; r.time = w[6];
+            r.second = s[2]; r.secondJockey = s[5]; r.secondGate = s[1];
+            r.third = t[2]; r.thirdJockey = t[5]; r.thirdGate = t[1];
+            const rev = (typeof RACE_REVIEWS_DATA !== 'undefined') ? RACE_REVIEWS_DATA[r.id] : null;
+            if (rev) {
+              if (rev.weather) r.weather = rev.weather;
+              if (rev.trackCondition) r.trackCondition = rev.trackCondition;
+              if (rev.cushionValue) r.cushionValue = rev.cushionValue;
             }
-            let newWin = Math.max(1.1, +(currentWin + delta).toFixed(1));
-            liveOddsData[g].win = newWin;
-            
-            const pMin = Math.max(1.1, +(newWin * 0.32).toFixed(1));
-            const pMax = Math.max(pMin + 0.2, +(newWin * 0.52).toFixed(1));
-            liveOddsData[g].place = `${pMin.toFixed(1)} - ${pMax.toFixed(1)}`;
-          });
-
-          // 単勝オッズ順に人気を自動再計算
-          const sorted = gates.map(g => ({ gate: g, win: liveOddsData[g].win }))
-                              .sort((a, b) => a.win - b.win);
-          sorted.forEach((item, idx) => {
-            liveOddsData[item.gate].pop = idx + 1;
-          });
-
-          if (typeof localStorage !== 'undefined') {
-            localStorage.setItem('keiba_live_odds_' + currentPredictionRaceId, JSON.stringify(liveOddsData));
+            const payList = (typeof PAYOUTS_DATA !== 'undefined') ? PAYOUTS_DATA[r.id] : null;
+            if (Array.isArray(payList)) {
+              let winP = 0, triP = 0;
+              payList.forEach(p => {
+                const amt = parseInt(String(p.val || '').replace(/[^\d]/g, ''), 10) || 0;
+                if (p.type === '単勝') winP = amt;
+                if (p.type === '三連単' || p.type === '3連単') triP = amt;
+              });
+              r.payouts = { win: winP, trifecta: triP };
+            }
+            delete r.hydratedResults;
+            delete r.hydratedPayouts;
           }
-        }
+        });
+      }
 
+      async function fetchLiveSyncedData(showHighlight = false) {
+        if (typeof fetch === 'undefined') return false;
+        const ts = Date.now();
+        try {
+          const [predRes, resRes, payRes, revRes, entRes] = await Promise.all([
+            fetch(`./data/prediction_data.json?t=${ts}`, { cache: 'no-store' }).catch(() => null),
+            fetch(`./data/results_data.json?t=${ts}`, { cache: 'no-store' }).catch(() => null),
+            fetch(`./data/payouts_data.json?t=${ts}`, { cache: 'no-store' }).catch(() => null),
+            fetch(`./data/race_reviews_data.json?t=${ts}`, { cache: 'no-store' }).catch(() => null),
+            fetch(`./data/entries_data.json?t=${ts}`, { cache: 'no-store' }).catch(() => null)
+          ]);
+
+          let updatedAny = false;
+          if (predRes && predRes.ok) {
+            const d = await predRes.json();
+            if (d && d.races) {
+              Object.assign(PREDICTION_DATA, d);
+              updatedAny = true;
+            }
+          }
+          if (resRes && resRes.ok) {
+            const d = await resRes.json();
+            if (d) { Object.assign(RESULTS_DATA, d); updatedAny = true; }
+          }
+          if (payRes && payRes.ok) {
+            const d = await payRes.json();
+            if (d) { Object.assign(PAYOUTS_DATA, d); updatedAny = true; }
+          }
+          if (revRes && revRes.ok) {
+            const d = await revRes.json();
+            if (d) { Object.assign(RACE_REVIEWS_DATA, d); updatedAny = true; }
+          }
+          if (entRes && entRes.ok) {
+            const d = await entRes.json();
+            if (d) { Object.assign(ENTRIES_DATA, d); updatedAny = true; }
+          }
+
+          if (updatedAny) {
+            applySyncedResultsToG1Races();
+            generateInitialLiveOdds();
+            const now = new Date();
+            lastOddsRefreshTime = `${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}:${String(now.getSeconds()).padStart(2,'0')}`;
+
+            renderRaces();
+            updateTabCounts();
+            const predView = document.getElementById('view-prediction');
+            if (predView && predView.style.display !== 'none') {
+              renderPredictionRaceSwitcher();
+              renderPredictionHeader();
+              renderContenderRanking();
+              renderNetkeibaHorseList();
+              updateOddsControlUI();
+              if (showHighlight) triggerOddsHighlight();
+            }
+            const revView = document.getElementById('view-review');
+            if (revView && revView.style.display !== 'none') {
+              renderReviewPills();
+              renderReviewContent(currentReviewRaceId);
+            }
+          }
+          return updatedAny;
+        } catch (e) {
+          console.warn('Live data sync note:', e);
+          return false;
+        }
+      }
+
+      function refreshLiveOdds(manualTrigger = false) {
+        generateInitialLiveOdds();
         const now = new Date();
         lastOddsRefreshTime = `${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}:${String(now.getSeconds()).padStart(2,'0')}`;
         renderNetkeibaHorseList();
         updateOddsControlUI();
-        triggerOddsHighlight();
+        if (manualTrigger) {
+          triggerOddsHighlight();
+          fetchLiveSyncedData(true);
+        }
       }
 
       function setOddsMode(mode) {
@@ -1167,9 +1311,7 @@ prediction_js_logic = """
         if (typeof localStorage !== 'undefined') {
           localStorage.setItem('keiba_odds_mode_' + currentPredictionRaceId, mode);
         }
-        if (mode === 'live' && (!liveOddsData || Object.keys(liveOddsData).length === 0)) {
-          generateInitialLiveOdds();
-        }
+        generateInitialLiveOdds();
         renderNetkeibaHorseList();
         updateOddsControlUI();
       }
@@ -1186,6 +1328,11 @@ prediction_js_logic = """
 
         const raceObj = G1_RACES.find(r => r.id === currentPredictionRaceId);
         const isFinished = raceObj && raceObj.status === 'finished';
+        const currentPred = (typeof PREDICTION_DATA !== 'undefined' && PREDICTION_DATA.races && PREDICTION_DATA.races[currentPredictionRaceId])
+          ? PREDICTION_DATA.races[currentPredictionRaceId]
+          : (typeof PREDICTION_DATA !== 'undefined' ? PREDICTION_DATA : null);
+        const oddsStatus = currentPred ? currentPred.oddsStatus : null;
+        const oddsUpdatedAt = currentPred ? currentPred.oddsUpdatedAt : '';
 
         if (isFinished) {
           if (oddsCard) oddsCard.style.display = 'none';
@@ -1205,49 +1352,52 @@ prediction_js_logic = """
         }
 
         const salesTimeStr = getTicketSalesStartTime(raceObj ? raceObj.date : null);
+        const stampText = oddsUpdatedAt ? ` (${oddsUpdatedAt} 引用)` : '';
 
         if (badge && badgeText) {
-          if (oddsMode === 'estimated') {
+          if (oddsMode === 'estimated' && oddsStatus !== 'live' && oddsStatus !== 'final') {
             badge.className = 'odds-mode-badge pre-sale';
             badgeText.innerText = '想定予想オッズ (netkeiba引用)';
             if (countdown) {
-              countdown.innerText = `※netkeiba想定オッズ引用中 (${salesTimeStr}夜間発売開始とともにnetkeibaリアルタイム発売オッズへ自動切替)`;
+              countdown.innerText = `※netkeiba想定オッズ引用中${stampText} (${salesTimeStr} 発売開始と同時にリアルオッズへ自動切替)`;
+            }
+          } else if (oddsStatus === 'live' || oddsStatus === 'final') {
+            badge.className = 'odds-mode-badge live-sale';
+            badgeText.innerText = oddsStatus === 'final' ? '● 確定オッズ (netkeiba公式)' : '● 発売中・リアルタイムオッズ (netkeiba引用・自動同期)';
+            if (countdown) {
+              countdown.innerText = `※netkeiba公式発売オッズを自動取得反映中${stampText}`;
             }
           } else {
             badge.className = 'odds-mode-badge live-sale';
-            badgeText.innerText = '● 発売中・リアルタイムオッズ (netkeiba引用・自動更新)';
+            badgeText.innerText = '● 発売中オッズ参照モード (netkeiba同期待機)';
             if (countdown) {
-              countdown.innerText = '※netkeibaリアルタイム発売オッズ速報連動中';
+              countdown.innerText = `※現在は発売前につきnetkeiba想定オッズを表示中${stampText} (${salesTimeStr}発売開始)`;
             }
           }
         }
 
         if (timeEl) {
-          if (lastOddsRefreshTime) {
-            timeEl.innerText = `● ${lastOddsRefreshTime} 自動更新済`;
+          if (oddsUpdatedAt) {
+            timeEl.innerText = `● NetKeiba ${oddsUpdatedAt.slice(5, 16)} 取得済`;
+          } else if (lastOddsRefreshTime) {
+            timeEl.innerText = `● ${lastOddsRefreshTime} 確認済`;
           } else {
-            timeEl.innerText = '● リアルタイム';
+            timeEl.innerText = '● 自動同期中';
           }
         }
       }
 
       function startOddsAutoRefresh() {
         if (oddsAutoRefreshTimer) clearInterval(oddsAutoRefreshTimer);
+        // 初回ロード時にも最新の公開JSONをチェック
+        fetchLiveSyncedData(false);
         oddsAutoRefreshTimer = setInterval(() => {
-          const currentView = document.querySelector('.app-view:not([style*="display: none"])');
-          if (currentView && currentView.id === 'view-prediction') {
-            const raceObj = G1_RACES.find(r => r.id === currentPredictionRaceId);
-            if (raceObj && raceObj.status !== 'finished') {
-              if (oddsMode === 'live') {
-                refreshLiveOdds(true);
-              } else {
-                if (isJraTicketSalesStarted(raceObj.date)) {
-                  setOddsMode('live');
-                }
-              }
-            }
+          const raceObj = G1_RACES.find(r => r.id === currentPredictionRaceId);
+          if (raceObj && raceObj.status !== 'finished' && oddsMode === 'estimated' && isJraTicketSalesStarted(raceObj.date)) {
+            oddsMode = 'live';
           }
-        }, 30000);
+          fetchLiveSyncedData(false);
+        }, 60000);
       }
 
       function triggerOddsHighlight() {
@@ -1408,21 +1558,47 @@ prediction_js_logic = """
         activeSheetGate = null;
       }
 
-      // レース切替タブの描画（エリ女以降の全G1レースに対応）
+      // レース切替タブの描画（G1_RACESのstatusに基づき進行中・予定レースと結果確定レースを動的分類）
       function renderPredictionRaceSwitcher() {
         const container = document.getElementById('pred-race-switcher-pills');
         if (!container) return;
-        
+
+        const metaMap = {
+          '16': { label: '📜 天皇賞（秋）', badge: '秋天' },
+          '17': { label: '👑 エリザベス女王杯', badge: 'エリ女' },
+          '18': { label: '⚡ マイルCS (11/22)', badge: 'マイル' },
+          '19': { label: '🇯🇵 ジャパンC (11/29)', badge: 'JC' },
+          '20': { label: '🏜️ チャンピオンズC (12/6)', badge: 'ダート頂上' },
+          '21': { label: '🌸 阪神JF (12/13)', badge: '2歳女王' },
+          '22': { label: '🏇 朝日杯FS (12/20)', badge: '2歳牡馬' },
+          '23': { label: '⭐ ホープフルS (12/26)', badge: '登竜門' },
+          '24': { label: '💎 有馬記念 (12/27)', badge: 'グランプリ' }
+        };
+
+        const nextRace = getNextUpcomingRace();
+        const autumnRaces = G1_RACES.filter(r => Number(r.id) >= 16);
+        const upcomingList = autumnRaces.filter(r => r.status !== 'finished');
+        const finishedList = autumnRaces.filter(r => r.status === 'finished').reverse();
+
         const targetRaces = [
-          { id: '19', label: '🇯🇵 ジャパンC (11/29)', badge: '今週', isNext: true },
-          { id: '20', label: '🏜️ チャンピオンズC (12/6)', badge: 'ダート頂上', isNext: true },
-          { id: '21', label: '🌸 阪神JF (12/13)', badge: '2歳女王', isNext: true },
-          { id: '22', label: '🏇 朝日杯FS (12/20)', badge: '2歳牡馬', isNext: true },
-          { id: '23', label: '⭐ ホープフルS (12/26)', badge: '登竜門', isNext: true },
-          { id: '24', label: '💎 有馬記念 (12/27)', badge: 'グランプリ', isNext: true },
-          { id: '18', label: '⚡ マイルCS (11/22)', badge: '結果回顧', isNext: false },
-          { id: '17', label: '👑 エリザベス女王杯', badge: '結果回顧', isNext: false },
-          { id: '16', label: '📜 天皇賞（秋）', badge: '結果回顧', isNext: false }
+          ...upcomingList.map(r => {
+            const m = metaMap[r.id] || { label: r.name, badge: '予定' };
+            return {
+              id: r.id,
+              label: m.label,
+              badge: (nextRace && nextRace.id === r.id) ? '今週' : m.badge,
+              isNext: true
+            };
+          }),
+          ...finishedList.map(r => {
+            const m = metaMap[r.id] || { label: r.name, badge: '結果' };
+            return {
+              id: r.id,
+              label: m.label,
+              badge: '結果回顧',
+              isNext: false
+            };
+          })
         ];
         
         container.innerHTML = targetRaces.map(r => {
@@ -2055,10 +2231,16 @@ prediction_js_logic = """
           let placeVal = s.placeOdds || '-';
           let popVal = s.pop || 99;
 
-          if (oddsMode === 'live' && liveOddsData && liveOddsData[s.gate]) {
-            winVal = liveOddsData[s.gate].win.toFixed(1);
-            placeVal = liveOddsData[s.gate].place;
-            popVal = liveOddsData[s.gate].pop;
+          if (oddsMode === 'estimated') {
+            winVal = s.estimatedOdds || s.odds || '--';
+            popVal = s.estimatedPop || s.pop || 99;
+          } else {
+            const key = s.gate != null ? String(s.gate) : s.horseName;
+            if (liveOddsData && liveOddsData[key] && liveOddsData[key].win != null) {
+              winVal = liveOddsData[key].win.toFixed(1);
+              placeVal = liveOddsData[key].place || placeVal;
+              popVal = liveOddsData[key].pop || popVal;
+            }
           }
 
           let jockeyDisplay = `${s.jockey} / ${venueText}`;
@@ -2535,18 +2717,17 @@ prediction_js_logic = """
 
         const btnManualSync = document.getElementById('btn-manual-sync');
         if (btnManualSync) {
-          btnManualSync.addEventListener('click', () => {
+          btnManualSync.addEventListener('click', async () => {
             btnManualSync.classList.add('rotating');
             btnManualSync.innerHTML = '🔄 同期中...';
+            await fetchLiveSyncedData(true);
+            btnManualSync.classList.remove('rotating');
+            btnManualSync.innerHTML = '✓ 最新データ反映済';
+            if (typeof renderPredictionView === 'function') renderPredictionView();
             setTimeout(() => {
-              btnManualSync.classList.remove('rotating');
-              btnManualSync.innerHTML = '✓ 最新データ反映済';
-              if (typeof renderPredictionView === 'function') renderPredictionView();
-              setTimeout(() => {
-                btnManualSync.innerHTML = '<i data-lucide="refresh-cw" style="width: 11px; height: 11px;"></i> 最新データ同期';
-                if (typeof lucide !== 'undefined') lucide.createIcons();
-              }, 2000);
-            }, 600);
+              btnManualSync.innerHTML = '<i data-lucide="refresh-cw" style="width: 11px; height: 11px;"></i> 最新データ同期';
+              if (typeof lucide !== 'undefined') lucide.createIcons();
+            }, 2000);
           });
         }
 
@@ -2561,10 +2742,10 @@ prediction_js_logic = """
 
         const btnRefresh = document.getElementById('btn-refresh-odds');
         if (btnRefresh) {
-          btnRefresh.addEventListener('click', () => {
+          btnRefresh.addEventListener('click', async () => {
             btnRefresh.classList.add('rotating');
-            setTimeout(() => btnRefresh.classList.remove('rotating'), 600);
-            refreshLiveOdds(true);
+            await fetchLiveSyncedData(true);
+            btnRefresh.classList.remove('rotating');
           });
         }
 
@@ -4355,8 +4536,8 @@ helpers_clean = re.sub(
         function updateCountdown() {
           const now = new Date();
           const upcomingRaces = G1_RACES
-            .filter(r => new Date(r.date) > now)
-            .sort((a, b) => new Date(a.date) - new Date(b.date));
+            .filter(r => parseRaceDateJST(r.date) > now)
+            .sort((a, b) => parseRaceDateJST(a.date) - parseRaceDateJST(b.date));
             
           if (upcomingRaces.length === 0) {
             if (nextRaceName) nextRaceName.innerText = '2026年 G1レース全日程終了';
@@ -4370,13 +4551,13 @@ helpers_clean = re.sub(
           }
           
           const nextRace = upcomingRaces[0];
-          const raceTime = new Date(nextRace.date);
+          const raceTime = parseRaceDateJST(nextRace.date);
           const diffMs = raceTime - now;
           
           if (nextRaceName) nextRaceName.innerText = nextRace.name;
           if (btnHeroPred) btnHeroPred.innerHTML = `🎯 ${nextRace.name} 予想・攻略を見る`;
           
-          const formattedDate = new Date(nextRace.date).toLocaleDateString('ja-JP', {
+          const formattedDate = raceTime.toLocaleDateString('ja-JP', {
             year: 'numeric',
             month: 'long',
             day: 'numeric',
@@ -4417,7 +4598,16 @@ review_js_logic = '''
       // ========================================================
       // レース回顧＆次回への参考データ ロジック
       // ========================================================
-      let currentReviewRaceId = '18';
+      function getLatestFinishedAutumnRaceId() {
+        if (typeof RACE_REVIEWS_DATA !== 'undefined') {
+          const ids = Object.keys(RACE_REVIEWS_DATA)
+            .filter(id => Number(id) >= 13)
+            .sort((a, b) => Number(b) - Number(a));
+          if (ids.length > 0) return ids[0];
+        }
+        return '19';
+      }
+      let currentReviewRaceId = getLatestFinishedAutumnRaceId();
       let currentReviewFilter = 'all';
 
       function renderReviewPills() {
@@ -4425,14 +4615,38 @@ review_js_logic = '''
         const springContainer = document.getElementById('review-pills-spring');
         if (!autumnContainer || !springContainer) return;
 
-        const autumnRaces = [
-          { id: '18', name: 'マイルCS', num: '第43回' },
-          { id: '17', name: 'エリザベス女王杯', num: '第51回' },
-          { id: '16', name: '天皇賞（秋）', num: '第172回' },
-          { id: '15', name: '菊花賞', num: '第87回' },
-          { id: '14', name: '秋華賞', num: '第31回' },
-          { id: '13', name: 'スプリンターズS', num: '第60回' }
-        ];
+        const editionMeta = {
+          '24': { name: '有馬記念', num: '第71回' },
+          '23': { name: 'ホープフルS', num: '第43回' },
+          '22': { name: '朝日杯FS', num: '第78回' },
+          '21': { name: '阪神JF', num: '第78回' },
+          '20': { name: 'チャンピオンズC', num: '第27回' },
+          '19': { name: 'ジャパンC', num: '第46回' },
+          '18': { name: 'マイルCS', num: '第43回' },
+          '17': { name: 'エリザベス女王杯', num: '第51回' },
+          '16': { name: '天皇賞（秋）', num: '第172回' },
+          '15': { name: '菊花賞', num: '第87回' },
+          '14': { name: '秋華賞', num: '第31回' },
+          '13': { name: 'スプリンターズS', num: '第60回' }
+        };
+
+        const finishedIds = (typeof RACE_REVIEWS_DATA !== 'undefined')
+          ? Object.keys(RACE_REVIEWS_DATA).filter(id => Number(id) >= 13).sort((a, b) => Number(b) - Number(a))
+          : ['18', '17', '16', '15', '14', '13'];
+
+        const autumnRaces = finishedIds.map(id => {
+          const m = editionMeta[id] || {};
+          const rev = (typeof RACE_REVIEWS_DATA !== 'undefined' && RACE_REVIEWS_DATA[id]) ? RACE_REVIEWS_DATA[id] : {};
+          return {
+            id: id,
+            name: m.name || rev.raceName || `G1第${id}戦`,
+            num: m.num || ''
+          };
+        });
+
+        if (!finishedIds.includes(currentReviewRaceId) && autumnRaces.length > 0) {
+          currentReviewRaceId = autumnRaces[0].id;
+        }
 
         const springRaces = [
           { id: '12', name: '宝塚記念', num: '第67回' },

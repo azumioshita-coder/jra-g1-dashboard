@@ -319,8 +319,14 @@ const G1_RACES = [
           date: '2026-11-29T15:40:00',
           location: '東京',
           course: '芝 2400m',
-          status: 'upcoming',
-          entryStatus: 'gate_confirmed'
+          status: 'finished',
+          weather: '晴',
+          trackCondition: '良',
+          cushionValue: '-',
+          winner: 'オンブズマン', winnerJockey: 'W.ビュイック', winnerGate: 8, time: '2:22.7',
+          second: 'カランダガン', secondJockey: 'M.バルザローナ', secondGate: 9,
+          third: 'ダノンデサイル', thirdJockey: '戸崎圭太', thirdGate: 16,
+          payouts: { win: 400, trifecta: 3710 }
         },
         {
           id: '20',
@@ -336,7 +342,7 @@ const G1_RACES = [
           name: '阪神ジュベナイルフィリーズ',
           englishName: 'Hanshin Juvenile Fillies',
           date: '2026-12-13T15:40:00',
-          location: '京都',
+          location: '阪神',
           course: '芝 1600m',
           status: 'upcoming'
         },
@@ -345,7 +351,7 @@ const G1_RACES = [
           name: '朝日杯フューチュリティステークス',
           englishName: 'Asahi Hai Futurity Stakes',
           date: '2026-12-20T15:40:00',
-          location: '京都',
+          location: '阪神',
           course: '芝 1600m',
           status: 'upcoming'
         },
@@ -5692,6 +5698,314 @@ const RESULTS_DATA = {
       "+4",
       "国枝栄 (美浦)"
     ]
+  ],
+  "19": [
+    [
+      1,
+      8,
+      "オンブズマン",
+      "牡5",
+      58,
+      "W.ビュイック",
+      "2:22.7",
+      "-",
+      "7-7-7-7",
+      "34.4",
+      "4.0",
+      1,
+      "490",
+      "-",
+      "J&T.ゴスデン (英)"
+    ],
+    [
+      2,
+      9,
+      "カランダガン",
+      "セ5",
+      58,
+      "M.バルザローナ",
+      "2:23.0",
+      "1.1/2",
+      "11-11-11-11",
+      "34.2",
+      "4.6",
+      3,
+      "466",
+      "-",
+      "F.グラファール (仏)"
+    ],
+    [
+      3,
+      16,
+      "ダノンデサイル",
+      "牡5",
+      58,
+      "戸崎圭太",
+      "2:23.1",
+      "1/2",
+      "11-13-13-13",
+      "34.0",
+      "4.6",
+      2,
+      "516",
+      "0",
+      "安田翔伍 (栗東)"
+    ],
+    [
+      4,
+      6,
+      "マスカレードボール",
+      "牡4",
+      58,
+      "C.ルメール",
+      "2:23.2",
+      "1/2",
+      "6-6-6-5",
+      "35.1",
+      "5.5",
+      4,
+      "478",
+      "+4",
+      "手塚貴久 (美浦)"
+    ],
+    [
+      5,
+      4,
+      "クロワデュノール",
+      "牡4",
+      58,
+      "C.デムーロ",
+      "2:23.2",
+      "1/2",
+      "3-3-3-3",
+      "35.4",
+      "6.1",
+      5,
+      "510",
+      "-2",
+      "斉藤崇史 (栗東)"
+    ],
+    [
+      6,
+      17,
+      "ゴリアット",
+      "セ6",
+      58,
+      "C.スミヨン",
+      "2:23.3",
+      "1/2",
+      "9-9-9-9",
+      "34.8",
+      "100.2",
+      11,
+      "496",
+      "-",
+      "F.グラファール (仏)"
+    ],
+    [
+      7,
+      14,
+      "タガノデュード",
+      "牡5",
+      58,
+      "M.デムーロ",
+      "2:23.5",
+      "3/4",
+      "7-7-7-7",
+      "35.2",
+      "118.0",
+      12,
+      "496",
+      "-2",
+      "宮徹 (栗東)"
+    ],
+    [
+      8,
+      1,
+      "ヘデントール",
+      "牡5",
+      58,
+      "T.マーカンド",
+      "2:23.5",
+      "アタマ",
+      "13-12-11-11",
+      "34.6",
+      "46.0",
+      8,
+      "486",
+      "-2",
+      "木村哲也 (美浦)"
+    ],
+    [
+      9,
+      10,
+      "ミニーホーク",
+      "牝4",
+      56,
+      "R.ムーア",
+      "2:23.7",
+      "1.1/4",
+      "5-5-5-5",
+      "35.6",
+      "23.1",
+      7,
+      "476",
+      "-",
+      "A.オブライエン (愛)"
+    ],
+    [
+      10,
+      12,
+      "テアオ",
+      "牡4",
+      58,
+      "L.トーレス",
+      "2:24.1",
+      "2.1/2",
+      "14-14-15-15",
+      "34.7",
+      "53.2",
+      9,
+      "526",
+      "-",
+      "J.サドラー (米)"
+    ],
+    [
+      11,
+      3,
+      "メイショウタバル",
+      "牡5",
+      58,
+      "武豊",
+      "2:24.1",
+      "ハナ",
+      "2-2-2-2",
+      "36.4",
+      "12.1",
+      6,
+      "500",
+      "-",
+      "石橋守 (栗東)"
+    ],
+    [
+      12,
+      7,
+      "ファイアンクランツ",
+      "牡4",
+      58,
+      "J.モレイラ",
+      "2:24.2",
+      "クビ",
+      "15-14-13-13",
+      "35.1",
+      "147.1",
+      13,
+      "480",
+      "0",
+      "堀宣行 (美浦)"
+    ],
+    [
+      13,
+      18,
+      "エシカルダイヤモンド",
+      "セ6",
+      58,
+      "坂井瑠星",
+      "2:24.5",
+      "1.1/2",
+      "17-17-17-18",
+      "34.9",
+      "187.1",
+      16,
+      "470",
+      "-",
+      "W.マリンズ (愛)"
+    ],
+    [
+      14,
+      11,
+      "ヴェルテンベルク",
+      "牡6",
+      58,
+      "横山典弘",
+      "2:24.8",
+      "2",
+      "18-18-17-15",
+      "35.4",
+      "234.6",
+      17,
+      "484",
+      "0",
+      "宮本博 (栗東)"
+    ],
+    [
+      15,
+      2,
+      "コスモキュランダ",
+      "牡5",
+      58,
+      "丹内祐次",
+      "2:24.9",
+      "1/2",
+      "1-1-1-1",
+      "38.1",
+      "172.4",
+      15,
+      "526",
+      "+2",
+      "加藤士津八 (美浦)"
+    ],
+    [
+      16,
+      5,
+      "シェイクユアハート",
+      "牡6",
+      58,
+      "古川吉洋",
+      "2:25.1",
+      "1.1/2",
+      "9-10-9-9",
+      "36.5",
+      "84.5",
+      10,
+      "450",
+      "-2",
+      "宮徹 (栗東)"
+    ],
+    [
+      17,
+      15,
+      "エキサイトバイオ",
+      "牡4",
+      58,
+      "荻野極",
+      "2:26.4",
+      "8",
+      "3-3-3-3",
+      "38.5",
+      "295.8",
+      18,
+      "480",
+      "-2",
+      "今野貞一 (栗東)"
+    ],
+    [
+      18,
+      13,
+      "アーバンシック",
+      "牡5",
+      58,
+      "A.プーシャン",
+      "2:28.7",
+      "大",
+      "15-16-16-15",
+      "39.3",
+      "151.0",
+      14,
+      "516",
+      "-6",
+      "武井亮 (美浦)"
+    ]
   ]
 };
 
@@ -8565,6 +8879,56 @@ const PAYOUTS_DATA = {
       "comb": "1-2-14",
       "val": "¥24,610",
       "pop": "49"
+    }
+  ],
+  "19": [
+    {
+      "type": "単勝",
+      "comb": "8",
+      "val": "¥400",
+      "pop": "1"
+    },
+    {
+      "type": "複勝",
+      "comb": "8<br>9<br>16",
+      "val": "¥170<br>¥150<br>¥150",
+      "pop": "4<br>2<br>1"
+    },
+    {
+      "type": "枠連",
+      "comb": "4-5",
+      "val": "¥760",
+      "pop": "2"
+    },
+    {
+      "type": "馬連",
+      "comb": "8-9",
+      "val": "¥830",
+      "pop": "2"
+    },
+    {
+      "type": "ワイド",
+      "comb": "8-9<br>8-16<br>9-16",
+      "val": "¥340<br>¥380<br>¥270",
+      "pop": "2<br>4<br>1"
+    },
+    {
+      "type": "馬単",
+      "comb": "8→9",
+      "val": "¥1,350",
+      "pop": "1"
+    },
+    {
+      "type": "三連複",
+      "comb": "8-9-16",
+      "val": "¥1,020",
+      "pop": "1"
+    },
+    {
+      "type": "三連単",
+      "comb": "8→9→16",
+      "val": "¥3,710",
+      "pop": "1"
     }
   ]
 };
@@ -16567,6 +16931,470 @@ const PAYOUTS_DATA = {
         "factor": "【敗因】マイルの高速ペースに対応できず。",
         "nextCondition": "休養を入れて出直しが必要。",
         "jockeyComment": null
+      }
+    ]
+  },
+  "19": {
+    "raceId": "19",
+    "raceName": "第46回 ジャパンカップ",
+    "englishName": "Japan Cup",
+    "date": "2026-11-29",
+    "venue": "東京",
+    "course": "芝 2400m",
+    "weather": "晴",
+    "trackCondition": "良",
+    "cushionValue": "-",
+    "winningTime": "2:22.7",
+    "winner": {
+      "name": "オンブズマン",
+      "gate": 8,
+      "jockey": "W.ビュイック",
+      "pop": 1,
+      "odds": "4.0"
+    },
+    "summary": "東京・芝 2400m（馬場:良・天候:晴）で行われた第46回 ジャパンカップ。1番人気のオンブズマン（W.ビュイック騎手）が中団待機からの正攻法から上がり3F 34.4秒の脚で突き抜け、勝ちタイム2:22.7で快勝した。2着には1.1/2馬身差で3番人気カランダガン（M.バルザローナ騎手）、3着には2番人気ダノンデサイル（戸崎圭太騎手）が入線した。",
+    "raceLevel": {
+      "rating": 5,
+      "label": "S級（公式結果確定・即時解析）",
+      "comment": "勝ち時計2:22.7（平均ペース (ミドル)）。上位馬の完成度・パフォーマンスともG1に相応しいハイレベルな一戦。"
+    },
+    "pace": {
+      "front1000m": "58.9",
+      "back1000m": "59.6",
+      "paceType": "平均ペース (ミドル)",
+      "lapTimes": [
+        "12.5",
+        "11.1",
+        "11.6",
+        "11.8",
+        "11.9",
+        "12.1",
+        "12.1",
+        "12.0",
+        "11.7",
+        "12.0",
+        "12.1",
+        "11.8"
+      ],
+      "comment": "平均ペース (ミドル)で推移。勝ち馬オンブズマンは7-7-7-7の隊列から上がり34.4秒の脚を使って押し切り・差し切りを決めた。"
+    },
+    "trackBias": {
+      "courseCondition": "東京芝 2400m（天候:晴 / 馬場:良）。",
+      "advantage": "中〜外枠からの伸びが目立つフラット〜外差し有利なトラックバイアス。 3着内馬番は8-9-16（4角通過 7-7-7-7 / 11-11-11-11 / 11-13-13-13）。"
+    },
+    "nextRaceInsights": {
+      "targetHorses": [
+        {
+          "gate": 8,
+          "name": "オンブズマン",
+          "finishRank": "1着",
+          "tag": "G1制覇・王道主役",
+          "badgeType": "pickup",
+          "reason": "通過順7-7-7-7から上がり34.4秒で1着入線。4.0倍(1番人気)の評価に応える高いパフォーマンス。",
+          "nextTargetCondition": "東京・同等距離または次期王道G1戦線。",
+          "recommendedRace": "次走主要G1 / 有馬記念戦線"
+        },
+        {
+          "gate": 9,
+          "name": "カランダガン",
+          "finishRank": "2着",
+          "tag": "G1好走・地力証明",
+          "badgeType": "pickup",
+          "reason": "通過順11-11-11-11から上がり34.2秒で2着入線。4.6倍(3番人気)の評価に応える高いパフォーマンス。",
+          "nextTargetCondition": "東京・同等距離または次期王道G1戦線。",
+          "recommendedRace": "次走主要G1 / 有馬記念戦線"
+        },
+        {
+          "gate": 16,
+          "name": "ダノンデサイル",
+          "finishRank": "3着",
+          "tag": "上位健闘・次戦注目",
+          "badgeType": "pickup",
+          "reason": "通過順11-13-13-13から上がり34.0秒で3着入線。4.6倍(2番人気)の評価に応える高いパフォーマンス。",
+          "nextTargetCondition": "東京・同等距離または次期王道G1戦線。",
+          "recommendedRace": "次走主要G1 / 有馬記念戦線"
+        }
+      ],
+      "pedigreeInsights": "勝ち馬オンブズマンの持続力と上がり34.4秒の瞬発力が噛み合った決着。"
+    },
+    "horseReviews": [
+      {
+        "rank": 1,
+        "sortRank": 1,
+        "gate": 8,
+        "name": "オンブズマン",
+        "sexAge": "牡5",
+        "load": 58,
+        "jockey": "W.ビュイック",
+        "time": "2:22.7",
+        "margin": "-",
+        "passing": "7-7-7-7",
+        "agari": "34.4",
+        "agariRank": 3,
+        "pop": 1,
+        "odds": "4.0",
+        "stable": "J&T.ゴスデン (英)",
+        "type": "good",
+        "factor": "【勝因】7-7-7-7の位置取りから上がり34.4秒の鋭い末脚を発揮し、2:22.7で完勝。",
+        "review": "7-7-7-7の中団からスムーズに折り合い、直線で力強く抜け出して優勝。",
+        "nextCondition": "次走の国内外王道G1でも中心的存在。"
+      },
+      {
+        "rank": 2,
+        "sortRank": 2,
+        "gate": 9,
+        "name": "カランダガン",
+        "sexAge": "セ5",
+        "load": 58,
+        "jockey": "M.バルザローナ",
+        "time": "2:23.0",
+        "margin": "1.1/2",
+        "passing": "11-11-11-11",
+        "agari": "34.2",
+        "agariRank": 2,
+        "pop": 3,
+        "odds": "4.6",
+        "stable": "F.グラファール (仏)",
+        "type": "good",
+        "factor": "【好走要因】11-11-11-11から上がり34.2秒（2位）の脚を使い2着に粘り込み・強襲。",
+        "review": "11-11-11-11から上がり34.2秒の決め手を繰り出し2着（勝ち馬と1.1/2差）。能力の高さを改めて証明。",
+        "nextCondition": "次戦でも同距離・同格G1で勝ち負け必至。"
+      },
+      {
+        "rank": 3,
+        "sortRank": 3,
+        "gate": 16,
+        "name": "ダノンデサイル",
+        "sexAge": "牡5",
+        "load": 58,
+        "jockey": "戸崎圭太",
+        "time": "2:23.1",
+        "margin": "1/2",
+        "passing": "11-13-13-13",
+        "agari": "34.0",
+        "agariRank": 1,
+        "pop": 2,
+        "odds": "4.6",
+        "stable": "安田翔伍 (栗東)",
+        "type": "good",
+        "factor": "【好走要因】11-13-13-13から上がり34.0秒（1位）の脚を使い3着に粘り込み・強襲。",
+        "review": "11-13-13-13から上がり34.0秒の決め手を繰り出し3着（勝ち馬と1/2差）。能力の高さを改めて証明。",
+        "nextCondition": "次戦でも同距離・同格G1で勝ち負け必至。"
+      },
+      {
+        "rank": 4,
+        "sortRank": 4,
+        "gate": 6,
+        "name": "マスカレードボール",
+        "sexAge": "牡4",
+        "load": 58,
+        "jockey": "C.ルメール",
+        "time": "2:23.2",
+        "margin": "1/2",
+        "passing": "6-6-6-5",
+        "agari": "35.1",
+        "agariRank": 8,
+        "pop": 4,
+        "odds": "5.5",
+        "stable": "手塚貴久 (美浦)",
+        "type": "poor",
+        "factor": "道中6-6-6-5から上がり35.1秒で4着（1/2差）。前走天皇賞(秋)はスローペースで折り合いを欠いて11着大敗。気性的に繊細な面があり、馬群の中で包まれた際にリズムを崩すと直線の伸びを欠く脆さがある。2400mへの距離延長で道中の折り合いが最大の試練となり、道中で我慢が利か",
+        "review": "道中6-6-6-5から上がり35.1秒で4着（1/2差）。前走天皇賞(秋)はスローペースで折り合いを欠いて11着大敗。気性的に繊細な面があり、馬群の中で包まれた際にリズムを崩すと直線の伸びを欠く脆さがある。2400mへの距離延長で道中の折り合いが最大の試練となり、道中で我慢が利かなかった場合は直線の失速が危惧される。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 5,
+        "sortRank": 5,
+        "gate": 4,
+        "name": "クロワデュノール",
+        "sexAge": "牡4",
+        "load": 58,
+        "jockey": "C.デムーロ",
+        "time": "2:23.2",
+        "margin": "1/2",
+        "passing": "3-3-3-3",
+        "agari": "35.4",
+        "agariRank": 11,
+        "pop": 5,
+        "odds": "6.1",
+        "stable": "斉藤崇史 (栗東)",
+        "type": "poor",
+        "factor": "道中3-3-3-3から上がり35.4秒で5着（1/2差）。叩き良化型で前走秋天5着からの上積みはあるものの、本質は長く良い脚を使う持続力型。府中の良馬場で上がり32秒台後半〜33秒前半の極限のトップスピード勝負になった際、純粋な瞬発力比べでキレ負けするリスク。2枠4番の内枠で直線",
+        "review": "道中3-3-3-3から上がり35.4秒で5着（1/2差）。叩き良化型で前走秋天5着からの上積みはあるものの、本質は長く良い脚を使う持続力型。府中の良馬場で上がり32秒台後半〜33秒前半の極限のトップスピード勝負になった際、純粋な瞬発力比べでキレ負けするリスク。2枠4番の内枠で直線スムーズに進路を確保できるかも課題。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 6,
+        "sortRank": 6,
+        "gate": 17,
+        "name": "ゴリアット",
+        "sexAge": "セ6",
+        "load": 58,
+        "jockey": "C.スミヨン",
+        "time": "2:23.3",
+        "margin": "1/2",
+        "passing": "9-9-9-9",
+        "agari": "34.8",
+        "agariRank": 6,
+        "pop": 11,
+        "odds": "100.2",
+        "stable": "F.グラファール (仏)",
+        "type": "poor",
+        "factor": "道中9-9-9-9から上がり34.8秒で6着（1/2差）。英キングジョージ圧勝のパワー型ステイヤーだが、本質は欧州のタフな重馬場・消耗戦に強い血統。大外8枠17番から日本の超高速芝に対応して終始外を回らされるのは大きなディスアドバンテージ。瞬発力勝負（上がり33秒台前半）になった",
+        "review": "道中9-9-9-9から上がり34.8秒で6着（1/2差）。英キングジョージ圧勝のパワー型ステイヤーだが、本質は欧州のタフな重馬場・消耗戦に強い血統。大外8枠17番から日本の超高速芝に対応して終始外を回らされるのは大きなディスアドバンテージ。瞬発力勝負（上がり33秒台前半）になった際のキレ味不足で日本馬の決め手に屈する懸念。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 7,
+        "sortRank": 7,
+        "gate": 14,
+        "name": "タガノデュード",
+        "sexAge": "牡5",
+        "load": 58,
+        "jockey": "M.デムーロ",
+        "time": "2:23.5",
+        "margin": "3/4",
+        "passing": "7-7-7-7",
+        "agari": "35.2",
+        "agariRank": 10,
+        "pop": 12,
+        "odds": "118.0",
+        "stable": "宮徹 (栗東)",
+        "type": "poor",
+        "factor": "道中7-7-7-7から上がり35.2秒で7着（3/4差）。前走秋天4着は展開とコース取りが完璧に噛み合った激走で、再現性には疑問符。本質的には後方からのワンターン差し型で、2400mへの距離延長で道中の追走スタミナが持つかどうか。外枠7枠14番から直線だけで全馬を飲み込むには相当",
+        "review": "道中7-7-7-7から上がり35.2秒で7着（3/4差）。前走秋天4着は展開とコース取りが完璧に噛み合った激走で、再現性には疑問符。本質的には後方からのワンターン差し型で、2400mへの距離延長で道中の追走スタミナが持つかどうか。外枠7枠14番から直線だけで全馬を飲み込むには相当なハイペースと展開の助けが必要。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 8,
+        "sortRank": 8,
+        "gate": 1,
+        "name": "ヘデントール",
+        "sexAge": "牡5",
+        "load": 58,
+        "jockey": "T.マーカンド",
+        "time": "2:23.5",
+        "margin": "アタマ",
+        "passing": "13-12-11-11",
+        "agari": "34.6",
+        "agariRank": 4,
+        "pop": 8,
+        "odds": "46.0",
+        "stable": "木村哲也 (美浦)",
+        "type": "poor",
+        "factor": "道中13-12-11-11から上がり34.6秒で8着（アタマ差）。ゲート出遅れ癖があり、最内1番枠で出負けすると包まれて位置取りを大きく落とす危険性。前半の追走スピードが遅く、府中の超高速マイル並みのスピード決着になると置かれるリスク大。極限の上がり33秒前半の切れ味勝負ではトッ",
+        "review": "道中13-12-11-11から上がり34.6秒で8着（アタマ差）。ゲート出遅れ癖があり、最内1番枠で出負けすると包まれて位置取りを大きく落とす危険性。前半の追走スピードが遅く、府中の超高速マイル並みのスピード決着になると置かれるリスク大。極限の上がり33秒前半の切れ味勝負ではトップクラスの瞬発力に見劣る。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 9,
+        "sortRank": 9,
+        "gate": 10,
+        "name": "ミニーホーク",
+        "sexAge": "牝4",
+        "load": 56,
+        "jockey": "R.ムーア",
+        "time": "2:23.7",
+        "margin": "1.1/4",
+        "passing": "5-5-5-5",
+        "agari": "35.6",
+        "agariRank": 13,
+        "pop": 7,
+        "odds": "23.1",
+        "stable": "A.オブライエン (愛)",
+        "type": "poor",
+        "factor": "道中5-5-5-5から上がり35.6秒で9着（1.1/4差）。牝馬限定の欧州G1での実績が中心で、今回初めて日本の最高峰古馬・牡馬の一線級と直接対峙する力関係の壁。欧州の湿ったソフトな馬場での差し切りが持ち味であり、パンパンの良馬場で上がり33秒前後の高速ラップを刻む日本の芝でど",
+        "review": "道中5-5-5-5から上がり35.6秒で9着（1.1/4差）。牝馬限定の欧州G1での実績が中心で、今回初めて日本の最高峰古馬・牡馬の一線級と直接対峙する力関係の壁。欧州の湿ったソフトな馬場での差し切りが持ち味であり、パンパンの良馬場で上がり33秒前後の高速ラップを刻む日本の芝でどこまでキレが持続するかは未知数。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 10,
+        "sortRank": 10,
+        "gate": 12,
+        "name": "テアオ",
+        "sexAge": "牡4",
+        "load": 58,
+        "jockey": "L.トーレス",
+        "time": "2:24.1",
+        "margin": "2.1/2",
+        "passing": "14-14-15-15",
+        "agari": "34.7",
+        "agariRank": 5,
+        "pop": 9,
+        "odds": "53.2",
+        "stable": "J.サドラー (米)",
+        "type": "poor",
+        "factor": "道中14-14-15-15から上がり34.7秒で10着（2.1/2差）。南米チリおよび北米ダートを中心に活躍してきた経歴で、世界最高峰の芝スピードが要求される東京芝2400mへの適性は極めて不透明。芝・ダートを問わず日本の超高速馬場への順応は容易ではなく、道中のペースに追走できず",
+        "review": "道中14-14-15-15から上がり34.7秒で10着（2.1/2差）。南米チリおよび北米ダートを中心に活躍してきた経歴で、世界最高峰の芝スピードが要求される東京芝2400mへの適性は極めて不透明。芝・ダートを問わず日本の超高速馬場への順応は容易ではなく、道中のペースに追走できず序盤から大きく置かれてしまう可能性が高い。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 11,
+        "sortRank": 11,
+        "gate": 3,
+        "name": "メイショウタバル",
+        "sexAge": "牡5",
+        "load": 58,
+        "jockey": "武豊",
+        "time": "2:24.1",
+        "margin": "ハナ",
+        "passing": "2-2-2-2",
+        "agari": "36.4",
+        "agariRank": 14,
+        "pop": 6,
+        "odds": "12.1",
+        "stable": "石橋守 (栗東)",
+        "type": "poor",
+        "factor": "道中2-2-2-2から上がり36.4秒で11着（ハナ差）。最大の敵は自身の激しい気性面。テンに速い馬が揃った中で武豊騎手が折り合いをつけられるかが最大の焦点で、競りかけられてハナを争うと道中で力んで暴走するリスク。また、フランス凱旋門賞へのタフな遠征帰り初戦で、目に見えない長距離",
+        "review": "道中2-2-2-2から上がり36.4秒で11着（ハナ差）。最大の敵は自身の激しい気性面。テンに速い馬が揃った中で武豊騎手が折り合いをつけられるかが最大の焦点で、競りかけられてハナを争うと道中で力んで暴走するリスク。また、フランス凱旋門賞へのタフな遠征帰り初戦で、目に見えない長距離輸送の疲労やメンタル面の回復も懸念。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 12,
+        "sortRank": 12,
+        "gate": 7,
+        "name": "ファイアンクランツ",
+        "sexAge": "牡4",
+        "load": 58,
+        "jockey": "J.モレイラ",
+        "time": "2:24.2",
+        "margin": "クビ",
+        "passing": "15-14-13-13",
+        "agari": "35.1",
+        "agariRank": 8,
+        "pop": 13,
+        "odds": "147.1",
+        "stable": "堀宣行 (美浦)",
+        "type": "poor",
+        "factor": "道中15-14-13-13から上がり35.1秒で12着（クビ差）。G1最高峰の舞台において重賞実績が乏しく、相手関係の急激な強化は明白。前走アルゼンチン共和国杯8着からの巻き返しを狙うが、トップクラス相手のタイトなペース追走で脚を使わされ、直線勝負どころで余力が残らない懸念。モレ",
+        "review": "道中15-14-13-13から上がり35.1秒で12着（クビ差）。G1最高峰の舞台において重賞実績が乏しく、相手関係の急激な強化は明白。前走アルゼンチン共和国杯8着からの巻き返しを狙うが、トップクラス相手のタイトなペース追走で脚を使わされ、直線勝負どころで余力が残らない懸念。モレイラ騎手の手腕に期待も、地力面での壁は高い。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 13,
+        "sortRank": 13,
+        "gate": 18,
+        "name": "エシカルダイヤモンド",
+        "sexAge": "セ6",
+        "load": 58,
+        "jockey": "坂井瑠星",
+        "time": "2:24.5",
+        "margin": "1.1/2",
+        "passing": "17-17-17-18",
+        "agari": "34.9",
+        "agariRank": 7,
+        "pop": 16,
+        "odds": "187.1",
+        "stable": "W.マリンズ (愛)",
+        "type": "poor",
+        "factor": "道中17-17-17-18から上がり34.9秒で13着（1.1/2差）。大外8枠18番の最悪枠を引き、序盤から激しい距離ロスを強いられる。障害レースも走るタフな超長距離ステイヤーで、2400mのスピード戦への適性は明らかに不足。米BCターフでもスピード負けしており、東京の超高速レ",
+        "review": "道中17-17-17-18から上がり34.9秒で13着（1.1/2差）。大外8枠18番の最悪枠を引き、序盤から激しい距離ロスを強いられる。障害レースも走るタフな超長距離ステイヤーで、2400mのスピード戦への適性は明らかに不足。米BCターフでもスピード負けしており、東京の超高速レコード決着では道中ついて行くだけで手一杯になる懸念大。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 14,
+        "sortRank": 14,
+        "gate": 11,
+        "name": "ヴェルテンベルク",
+        "sexAge": "牡6",
+        "load": 58,
+        "jockey": "横山典弘",
+        "time": "2:24.8",
+        "margin": "2",
+        "passing": "18-18-17-15",
+        "agari": "35.4",
+        "agariRank": 11,
+        "pop": 17,
+        "odds": "234.6",
+        "stable": "宮本博 (栗東)",
+        "type": "poor",
+        "factor": "道中18-18-17-15から上がり35.4秒で14着（2差）。近走は重賞戦線でも善戦止まりで、G1メンバー相手では純粋なスピード能力と決定力で明白に見劣る。横山典弘騎手特有の後方ポツンからのイン差し・奇襲戦法がハマるかどうかの極端な展開待ちになりやすく、前が止まらない高速馬場や",
+        "review": "道中18-18-17-15から上がり35.4秒で14着（2差）。近走は重賞戦線でも善戦止まりで、G1メンバー相手では純粋なスピード能力と決定力で明白に見劣る。横山典弘騎手特有の後方ポツンからのイン差し・奇襲戦法がハマるかどうかの極端な展開待ちになりやすく、前が止まらない高速馬場や瞬発力戦では為す術なく終わるリスク。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 15,
+        "sortRank": 15,
+        "gate": 2,
+        "name": "コスモキュランダ",
+        "sexAge": "牡5",
+        "load": 58,
+        "jockey": "丹内祐次",
+        "time": "2:24.9",
+        "margin": "1/2",
+        "passing": "1-1-1-1",
+        "agari": "38.1",
+        "agariRank": 16,
+        "pop": 15,
+        "odds": "172.4",
+        "stable": "加藤士津八 (美浦)",
+        "type": "poor",
+        "factor": "道中1-1-1-1から上がり38.1秒で15着（1/2差）。右回りの小回り・中回りでマクリを決める競馬を得意としており、左回りの東京コースは日本ダービー6着以来。直線の長い府中では早めのマクリが通用しにくく、直線だけの純粋なキレ味比べになると切れ負けする懸念。内枠から外へ持ち出す",
+        "review": "道中1-1-1-1から上がり38.1秒で15着（1/2差）。右回りの小回り・中回りでマクリを決める競馬を得意としており、左回りの東京コースは日本ダービー6着以来。直線の長い府中では早めのマクリが通用しにくく、直線だけの純粋なキレ味比べになると切れ負けする懸念。内枠から外へ持ち出すコース取りも課題。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 16,
+        "sortRank": 16,
+        "gate": 5,
+        "name": "シェイクユアハート",
+        "sexAge": "牡6",
+        "load": 58,
+        "jockey": "古川吉洋",
+        "time": "2:25.1",
+        "margin": "1.1/2",
+        "passing": "9-10-9-9",
+        "agari": "36.5",
+        "agariRank": 15,
+        "pop": 10,
+        "odds": "84.5",
+        "stable": "宮徹 (栗東)",
+        "type": "poor",
+        "factor": "道中9-10-9-9から上がり36.5秒で16着（1.1/2差）。好位からソツなく運ぶ競馬はできるが、今回は国内外の超一流G1馬が勢揃いし相手関係が一気に強化。決定打となる決め手に欠け、最後の一冠・勝負どころでの絶対的なスピードと瞬発力でG1馬たちに屈する可能性が高い。馬券圏内へ",
+        "review": "道中9-10-9-9から上がり36.5秒で16着（1.1/2差）。好位からソツなく運ぶ競馬はできるが、今回は国内外の超一流G1馬が勢揃いし相手関係が一気に強化。決定打となる決め手に欠け、最後の一冠・勝負どころでの絶対的なスピードと瞬発力でG1馬たちに屈する可能性が高い。馬券圏内へは相当な前残り展開や他馬の自滅などの恩恵が必須。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 17,
+        "sortRank": 17,
+        "gate": 15,
+        "name": "エキサイトバイオ",
+        "sexAge": "牡4",
+        "load": 58,
+        "jockey": "荻野極",
+        "time": "2:26.4",
+        "margin": "8",
+        "passing": "3-3-3-3",
+        "agari": "38.5",
+        "agariRank": 17,
+        "pop": 18,
+        "odds": "295.8",
+        "stable": "今野貞一 (栗東)",
+        "type": "poor",
+        "factor": "道中3-3-3-3から上がり38.5秒で17着（8差）。クラシックや古馬王道G1の一線級相手との対戦経験が浅く、総合力・スピード指数の両面で大きく水を開けられている。7枠15番の外枠から先行して粘り込むにしても、メイショウタバル等の作り出すペースについていけば直線で力尽き、控えて",
+        "review": "道中3-3-3-3から上がり38.5秒で17着（8差）。クラシックや古馬王道G1の一線級相手との対戦経験が浅く、総合力・スピード指数の両面で大きく水を開けられている。7枠15番の外枠から先行して粘り込むにしても、メイショウタバル等の作り出すペースについていけば直線で力尽き、控えてもキレ味で太刀打ちできない。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+      },
+      {
+        "rank": 18,
+        "sortRank": 18,
+        "gate": 13,
+        "name": "アーバンシック",
+        "sexAge": "牡5",
+        "load": 58,
+        "jockey": "A.プーシャン",
+        "time": "2:28.7",
+        "margin": "大",
+        "passing": "15-16-16-15",
+        "agari": "39.3",
+        "agariRank": 18,
+        "pop": 14,
+        "odds": "151.0",
+        "stable": "武井亮 (美浦)",
+        "type": "poor",
+        "factor": "道中15-16-16-15から上がり39.3秒で18着（大差）。スタートの出遅れ癖が慢性化しており、外枠7枠13番から立ち遅れると終始外々を回らされるか後方待機を余儀なくされる。エンジンのかかりが遅くズブい面があるため、直線向いてからのトップスピード突入までに時間がかかり、前の馬",
+        "review": "道中15-16-16-15から上がり39.3秒で18着（大差）。スタートの出遅れ癖が慢性化しており、外枠7枠13番から立ち遅れると終始外々を回らされるか後方待機を余儀なくされる。エンジンのかかりが遅くズブい面があるため、直線向いてからのトップスピード突入までに時間がかかり、前の馬が止まらない東京の高速馬場では差し届かないリスク大。",
+        "nextCondition": "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
       }
     ]
   }
@@ -112355,8 +113183,8 @@ const POOLS = {
         function updateCountdown() {
           const now = new Date();
           const upcomingRaces = G1_RACES
-            .filter(r => new Date(r.date) > now)
-            .sort((a, b) => new Date(a.date) - new Date(b.date));
+            .filter(r => parseRaceDateJST(r.date) > now)
+            .sort((a, b) => parseRaceDateJST(a.date) - parseRaceDateJST(b.date));
             
           if (upcomingRaces.length === 0) {
             if (nextRaceName) nextRaceName.innerText = '2026年 G1レース全日程終了';
@@ -112370,13 +113198,13 @@ const POOLS = {
           }
           
           const nextRace = upcomingRaces[0];
-          const raceTime = new Date(nextRace.date);
+          const raceTime = parseRaceDateJST(nextRace.date);
           const diffMs = raceTime - now;
           
           if (nextRaceName) nextRaceName.innerText = nextRace.name;
           if (btnHeroPred) btnHeroPred.innerHTML = `🎯 ${nextRace.name} 予想・攻略を見る`;
           
-          const formattedDate = new Date(nextRace.date).toLocaleDateString('ja-JP', {
+          const formattedDate = raceTime.toLocaleDateString('ja-JP', {
             year: 'numeric',
             month: 'long',
             day: 'numeric',
@@ -114097,52 +114925,83 @@ function hydratePayouts(race) {
         }
       }
 
-      // 次回G1レースを自動判定（現在時刻から最も近い未終了レース）
+      function parseRaceDateJST(dateStr) {
+        if (!dateStr) return new Date();
+        if (/[+-]\d{2}:\d{2}|Z$/.test(dateStr)) return new Date(dateStr);
+        return new Date(dateStr + '+09:00');
+      }
+
+      // 次回G1レースを自動判定（JST基準・現在時刻から最も近い未終了レース）
       function getNextUpcomingRace() {
         const now = new Date();
-        const upcoming = G1_RACES.filter(r => new Date(r.date) > now)
-                                 .sort((a, b) => new Date(a.date) - new Date(b.date));
+        const upcoming = G1_RACES.filter(r => parseRaceDateJST(r.date) > now)
+                                 .sort((a, b) => parseRaceDateJST(a.date) - parseRaceDateJST(b.date));
         return upcoming.length > 0 ? upcoming[0] : G1_RACES[G1_RACES.length - 1];
       }
 
-      // 全自動ライフサイクル管理エンジン
+      // 全自動ライフサイクル管理エンジン（発走経過時に最新結果・配当を自動取得）
+      let _lastResultFetchAttempt = 0;
       function autoLifecycleEngine() {
         const now = new Date();
         let changed = false;
+        let needsResultSync = false;
         G1_RACES.forEach(r => {
-          if (new Date(r.date) <= now && r.status !== 'finished') {
+          const pastPost = parseRaceDateJST(r.date) <= now;
+          if (pastPost && r.status !== 'finished') {
             r.status = 'finished';
             changed = true;
+            needsResultSync = true;
+          } else if (pastPost && r.status === 'finished' && !r.winner) {
+            needsResultSync = true;
           }
         });
         if (changed) {
           renderRaces();
           updateTabCounts();
         }
+        if (needsResultSync && Date.now() - _lastResultFetchAttempt > 30000) {
+          _lastResultFetchAttempt = Date.now();
+          if (typeof fetchLiveSyncedData === 'function') fetchLiveSyncedData(false);
+        }
         startNextRaceCountdown();
       }
 
       function isJraTicketSalesStarted(raceDateStr) {
+        const currentPred = (typeof PREDICTION_DATA !== 'undefined' && PREDICTION_DATA.races && PREDICTION_DATA.races[currentPredictionRaceId])
+          ? PREDICTION_DATA.races[currentPredictionRaceId]
+          : (typeof PREDICTION_DATA !== 'undefined' ? PREDICTION_DATA : null);
+        if (currentPred && (currentPred.oddsStatus === 'live' || currentPred.oddsStatus === 'final')) {
+          return true;
+        }
         const now = new Date();
         if (!raceDateStr) return false;
-        const raceDate = new Date(raceDateStr);
-        const dayOfWeek = raceDate.getDay();
-        const daysToFriday = (dayOfWeek === 0) ? 2 : (dayOfWeek === 6 ? 1 : 2);
-        const salesStart = new Date(raceDate.getTime() - daysToFriday * 24 * 60 * 60 * 1000);
-        salesStart.setHours(18, 30, 0, 0);
-        return now >= salesStart;
+        const raceDate = parseRaceDateJST(raceDateStr);
+        // JRA日曜G1前日発売は土曜 07:00 JST〜、土曜G1は金曜 18:30 JST〜
+        const jstMs = raceDate.getTime() + 9 * 3600 * 1000;
+        const jstDay = new Date(jstMs).getUTCDay();
+        let salesStartMs;
+        if (jstDay === 0) {
+          // 前日土曜 07:00 JST (= 発走15:40の32時間40分前)
+          salesStartMs = raceDate.getTime() - (32 * 60 + 40) * 60 * 1000;
+        } else {
+          // 前日金曜 18:30 JST (= 発走15:40の21時間10分前)
+          salesStartMs = raceDate.getTime() - (21 * 60 + 10) * 60 * 1000;
+        }
+        return now.getTime() >= salesStartMs;
       }
 
       function getTicketSalesStartTime(raceDateStr) {
-        if (!raceDateStr) return '金曜 18:30';
-        const raceDate = new Date(raceDateStr);
-        const dayOfWeek = raceDate.getDay();
-        const daysToFriday = (dayOfWeek === 0) ? 2 : (dayOfWeek === 6 ? 1 : 2);
-        const salesStart = new Date(raceDate.getTime() - daysToFriday * 24 * 60 * 60 * 1000);
-        salesStart.setHours(18, 30, 0, 0);
-        const m = salesStart.getMonth() + 1;
-        const d = salesStart.getDate();
-        return `${m}/${d}(金) 18:30`;
+        if (!raceDateStr) return '土曜 07:00';
+        const raceDate = parseRaceDateJST(raceDateStr);
+        const jstMs = raceDate.getTime() + 9 * 3600 * 1000;
+        const jstDay = new Date(jstMs).getUTCDay();
+        if (jstDay === 0) {
+          const satDate = new Date(jstMs - 24 * 3600 * 1000);
+          return `${satDate.getUTCMonth() + 1}/${satDate.getUTCDate()}(土) 07:00`;
+        } else {
+          const friDate = new Date(jstMs - 24 * 3600 * 1000);
+          return `${friDate.getUTCMonth() + 1}/${friDate.getUTCDate()}(金) 18:30`;
+        }
       }
 
       function getActivePredictionStarters() {
@@ -114160,88 +115019,151 @@ function hydratePayouts(race) {
       function initOddsState() {
         const raceObj = G1_RACES.find(r => r.id === currentPredictionRaceId);
         const isFinished = raceObj && raceObj.status === 'finished';
+        const currentPred = (typeof PREDICTION_DATA !== 'undefined' && PREDICTION_DATA.races && PREDICTION_DATA.races[currentPredictionRaceId])
+          ? PREDICTION_DATA.races[currentPredictionRaceId]
+          : (typeof PREDICTION_DATA !== 'undefined' ? PREDICTION_DATA : null);
 
-        if (isFinished) {
+        if (isFinished || (currentPred && (currentPred.oddsStatus === 'live' || currentPred.oddsStatus === 'final'))) {
+          oddsMode = 'live';
+        } else if (isJraTicketSalesStarted(raceObj ? raceObj.date : null)) {
           oddsMode = 'live';
         } else if (typeof localStorage !== 'undefined') {
           const savedMode = localStorage.getItem('keiba_odds_mode_' + currentPredictionRaceId);
-          if (savedMode === 'live' || savedMode === 'estimated') {
-            oddsMode = savedMode;
-          } else {
-            oddsMode = isJraTicketSalesStarted(raceObj ? raceObj.date : null) ? 'live' : 'estimated';
-          }
+          oddsMode = (savedMode === 'live' || savedMode === 'estimated') ? savedMode : 'estimated';
         } else {
-          oddsMode = isJraTicketSalesStarted(raceObj ? raceObj.date : null) ? 'live' : 'estimated';
+          oddsMode = 'estimated';
         }
 
-        liveOddsData = null;
+        // 旧バージョンのランダム生成ローカルオッズキャッシュを破棄し、常に正確なNetKeiba公式オッズを使用
         if (typeof localStorage !== 'undefined') {
-          try {
-            const savedLive = localStorage.getItem('keiba_live_odds_' + currentPredictionRaceId);
-            if (savedLive) liveOddsData = JSON.parse(savedLive);
-          } catch(e) {}
+          try { localStorage.removeItem('keiba_live_odds_' + currentPredictionRaceId); } catch(e) {}
         }
-
-        if (!liveOddsData) {
-          generateInitialLiveOdds();
-        }
+        generateInitialLiveOdds();
       }
 
       function generateInitialLiveOdds() {
         liveOddsData = {};
         const starters = getActivePredictionStarters();
         starters.forEach(s => {
-          const baseWin = parseFloat(s.odds) || 10.0;
-          liveOddsData[s.gate] = {
-            win: baseWin,
-            place: s.placeOdds || `${(baseWin * 0.35).toFixed(1)} - ${(baseWin * 0.55).toFixed(1)}`,
+          const key = s.gate != null ? String(s.gate) : s.horseName;
+          const baseWin = parseFloat(s.odds);
+          liveOddsData[key] = {
+            win: isNaN(baseWin) ? null : baseWin,
+            place: s.placeOdds || (!isNaN(baseWin) ? `${Math.max(1.1, baseWin * 0.32).toFixed(1)} - ${Math.max(1.2, baseWin * 0.52).toFixed(1)}` : '-'),
             pop: s.pop || 99
           };
         });
       }
 
-      function refreshLiveOdds(simulateShift = true) {
-        if (!liveOddsData || Object.keys(liveOddsData).length === 0) generateInitialLiveOdds();
-
-        if (simulateShift) {
-          const gates = Object.keys(liveOddsData);
-          gates.forEach(g => {
-            const currentWin = liveOddsData[g].win;
-            let delta = 0;
-            if (currentWin < 4.0) {
-              delta = (Math.floor(Math.random() * 5) - 2) * 0.1;
-            } else if (currentWin < 15.0) {
-              delta = (Math.floor(Math.random() * 7) - 3) * 0.2;
-            } else if (currentWin < 50.0) {
-              delta = (Math.floor(Math.random() * 7) - 3) * 0.5;
-            } else {
-              delta = (Math.floor(Math.random() * 5) - 2) * 1.5;
+      function applySyncedResultsToG1Races() {
+        if (typeof G1_RACES === 'undefined' || typeof RESULTS_DATA === 'undefined') return;
+        G1_RACES.forEach(r => {
+          const resRows = RESULTS_DATA[r.id];
+          if (Array.isArray(resRows) && resRows.length >= 3 && Array.isArray(resRows[0])) {
+            const w = resRows[0], s = resRows[1], t = resRows[2];
+            r.status = 'finished';
+            r.winner = w[2]; r.winnerJockey = w[5]; r.winnerGate = w[1]; r.time = w[6];
+            r.second = s[2]; r.secondJockey = s[5]; r.secondGate = s[1];
+            r.third = t[2]; r.thirdJockey = t[5]; r.thirdGate = t[1];
+            const rev = (typeof RACE_REVIEWS_DATA !== 'undefined') ? RACE_REVIEWS_DATA[r.id] : null;
+            if (rev) {
+              if (rev.weather) r.weather = rev.weather;
+              if (rev.trackCondition) r.trackCondition = rev.trackCondition;
+              if (rev.cushionValue) r.cushionValue = rev.cushionValue;
             }
-            let newWin = Math.max(1.1, +(currentWin + delta).toFixed(1));
-            liveOddsData[g].win = newWin;
-            
-            const pMin = Math.max(1.1, +(newWin * 0.32).toFixed(1));
-            const pMax = Math.max(pMin + 0.2, +(newWin * 0.52).toFixed(1));
-            liveOddsData[g].place = `${pMin.toFixed(1)} - ${pMax.toFixed(1)}`;
-          });
-
-          // 単勝オッズ順に人気を自動再計算
-          const sorted = gates.map(g => ({ gate: g, win: liveOddsData[g].win }))
-                              .sort((a, b) => a.win - b.win);
-          sorted.forEach((item, idx) => {
-            liveOddsData[item.gate].pop = idx + 1;
-          });
-
-          if (typeof localStorage !== 'undefined') {
-            localStorage.setItem('keiba_live_odds_' + currentPredictionRaceId, JSON.stringify(liveOddsData));
+            const payList = (typeof PAYOUTS_DATA !== 'undefined') ? PAYOUTS_DATA[r.id] : null;
+            if (Array.isArray(payList)) {
+              let winP = 0, triP = 0;
+              payList.forEach(p => {
+                const amt = parseInt(String(p.val || '').replace(/[^\d]/g, ''), 10) || 0;
+                if (p.type === '単勝') winP = amt;
+                if (p.type === '三連単' || p.type === '3連単') triP = amt;
+              });
+              r.payouts = { win: winP, trifecta: triP };
+            }
+            delete r.hydratedResults;
+            delete r.hydratedPayouts;
           }
-        }
+        });
+      }
 
+      async function fetchLiveSyncedData(showHighlight = false) {
+        if (typeof fetch === 'undefined') return false;
+        const ts = Date.now();
+        try {
+          const [predRes, resRes, payRes, revRes, entRes] = await Promise.all([
+            fetch(`./data/prediction_data.json?t=${ts}`, { cache: 'no-store' }).catch(() => null),
+            fetch(`./data/results_data.json?t=${ts}`, { cache: 'no-store' }).catch(() => null),
+            fetch(`./data/payouts_data.json?t=${ts}`, { cache: 'no-store' }).catch(() => null),
+            fetch(`./data/race_reviews_data.json?t=${ts}`, { cache: 'no-store' }).catch(() => null),
+            fetch(`./data/entries_data.json?t=${ts}`, { cache: 'no-store' }).catch(() => null)
+          ]);
+
+          let updatedAny = false;
+          if (predRes && predRes.ok) {
+            const d = await predRes.json();
+            if (d && d.races) {
+              Object.assign(PREDICTION_DATA, d);
+              updatedAny = true;
+            }
+          }
+          if (resRes && resRes.ok) {
+            const d = await resRes.json();
+            if (d) { Object.assign(RESULTS_DATA, d); updatedAny = true; }
+          }
+          if (payRes && payRes.ok) {
+            const d = await payRes.json();
+            if (d) { Object.assign(PAYOUTS_DATA, d); updatedAny = true; }
+          }
+          if (revRes && revRes.ok) {
+            const d = await revRes.json();
+            if (d) { Object.assign(RACE_REVIEWS_DATA, d); updatedAny = true; }
+          }
+          if (entRes && entRes.ok) {
+            const d = await entRes.json();
+            if (d) { Object.assign(ENTRIES_DATA, d); updatedAny = true; }
+          }
+
+          if (updatedAny) {
+            applySyncedResultsToG1Races();
+            generateInitialLiveOdds();
+            const now = new Date();
+            lastOddsRefreshTime = `${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}:${String(now.getSeconds()).padStart(2,'0')}`;
+
+            renderRaces();
+            updateTabCounts();
+            const predView = document.getElementById('view-prediction');
+            if (predView && predView.style.display !== 'none') {
+              renderPredictionRaceSwitcher();
+              renderPredictionHeader();
+              renderContenderRanking();
+              renderNetkeibaHorseList();
+              updateOddsControlUI();
+              if (showHighlight) triggerOddsHighlight();
+            }
+            const revView = document.getElementById('view-review');
+            if (revView && revView.style.display !== 'none') {
+              renderReviewPills();
+              renderReviewContent(currentReviewRaceId);
+            }
+          }
+          return updatedAny;
+        } catch (e) {
+          console.warn('Live data sync note:', e);
+          return false;
+        }
+      }
+
+      function refreshLiveOdds(manualTrigger = false) {
+        generateInitialLiveOdds();
         const now = new Date();
         lastOddsRefreshTime = `${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}:${String(now.getSeconds()).padStart(2,'0')}`;
         renderNetkeibaHorseList();
         updateOddsControlUI();
-        triggerOddsHighlight();
+        if (manualTrigger) {
+          triggerOddsHighlight();
+          fetchLiveSyncedData(true);
+        }
       }
 
       function setOddsMode(mode) {
@@ -114249,9 +115171,7 @@ function hydratePayouts(race) {
         if (typeof localStorage !== 'undefined') {
           localStorage.setItem('keiba_odds_mode_' + currentPredictionRaceId, mode);
         }
-        if (mode === 'live' && (!liveOddsData || Object.keys(liveOddsData).length === 0)) {
-          generateInitialLiveOdds();
-        }
+        generateInitialLiveOdds();
         renderNetkeibaHorseList();
         updateOddsControlUI();
       }
@@ -114268,6 +115188,11 @@ function hydratePayouts(race) {
 
         const raceObj = G1_RACES.find(r => r.id === currentPredictionRaceId);
         const isFinished = raceObj && raceObj.status === 'finished';
+        const currentPred = (typeof PREDICTION_DATA !== 'undefined' && PREDICTION_DATA.races && PREDICTION_DATA.races[currentPredictionRaceId])
+          ? PREDICTION_DATA.races[currentPredictionRaceId]
+          : (typeof PREDICTION_DATA !== 'undefined' ? PREDICTION_DATA : null);
+        const oddsStatus = currentPred ? currentPred.oddsStatus : null;
+        const oddsUpdatedAt = currentPred ? currentPred.oddsUpdatedAt : '';
 
         if (isFinished) {
           if (oddsCard) oddsCard.style.display = 'none';
@@ -114287,49 +115212,52 @@ function hydratePayouts(race) {
         }
 
         const salesTimeStr = getTicketSalesStartTime(raceObj ? raceObj.date : null);
+        const stampText = oddsUpdatedAt ? ` (${oddsUpdatedAt} 引用)` : '';
 
         if (badge && badgeText) {
-          if (oddsMode === 'estimated') {
+          if (oddsMode === 'estimated' && oddsStatus !== 'live' && oddsStatus !== 'final') {
             badge.className = 'odds-mode-badge pre-sale';
             badgeText.innerText = '想定予想オッズ (netkeiba引用)';
             if (countdown) {
-              countdown.innerText = `※netkeiba想定オッズ引用中 (${salesTimeStr}夜間発売開始とともにnetkeibaリアルタイム発売オッズへ自動切替)`;
+              countdown.innerText = `※netkeiba想定オッズ引用中${stampText} (${salesTimeStr} 発売開始と同時にリアルオッズへ自動切替)`;
+            }
+          } else if (oddsStatus === 'live' || oddsStatus === 'final') {
+            badge.className = 'odds-mode-badge live-sale';
+            badgeText.innerText = oddsStatus === 'final' ? '● 確定オッズ (netkeiba公式)' : '● 発売中・リアルタイムオッズ (netkeiba引用・自動同期)';
+            if (countdown) {
+              countdown.innerText = `※netkeiba公式発売オッズを自動取得反映中${stampText}`;
             }
           } else {
             badge.className = 'odds-mode-badge live-sale';
-            badgeText.innerText = '● 発売中・リアルタイムオッズ (netkeiba引用・自動更新)';
+            badgeText.innerText = '● 発売中オッズ参照モード (netkeiba同期待機)';
             if (countdown) {
-              countdown.innerText = '※netkeibaリアルタイム発売オッズ速報連動中';
+              countdown.innerText = `※現在は発売前につきnetkeiba想定オッズを表示中${stampText} (${salesTimeStr}発売開始)`;
             }
           }
         }
 
         if (timeEl) {
-          if (lastOddsRefreshTime) {
-            timeEl.innerText = `● ${lastOddsRefreshTime} 自動更新済`;
+          if (oddsUpdatedAt) {
+            timeEl.innerText = `● NetKeiba ${oddsUpdatedAt.slice(5, 16)} 取得済`;
+          } else if (lastOddsRefreshTime) {
+            timeEl.innerText = `● ${lastOddsRefreshTime} 確認済`;
           } else {
-            timeEl.innerText = '● リアルタイム';
+            timeEl.innerText = '● 自動同期中';
           }
         }
       }
 
       function startOddsAutoRefresh() {
         if (oddsAutoRefreshTimer) clearInterval(oddsAutoRefreshTimer);
+        // 初回ロード時にも最新の公開JSONをチェック
+        fetchLiveSyncedData(false);
         oddsAutoRefreshTimer = setInterval(() => {
-          const currentView = document.querySelector('.app-view:not([style*="display: none"])');
-          if (currentView && currentView.id === 'view-prediction') {
-            const raceObj = G1_RACES.find(r => r.id === currentPredictionRaceId);
-            if (raceObj && raceObj.status !== 'finished') {
-              if (oddsMode === 'live') {
-                refreshLiveOdds(true);
-              } else {
-                if (isJraTicketSalesStarted(raceObj.date)) {
-                  setOddsMode('live');
-                }
-              }
-            }
+          const raceObj = G1_RACES.find(r => r.id === currentPredictionRaceId);
+          if (raceObj && raceObj.status !== 'finished' && oddsMode === 'estimated' && isJraTicketSalesStarted(raceObj.date)) {
+            oddsMode = 'live';
           }
-        }, 30000);
+          fetchLiveSyncedData(false);
+        }, 60000);
       }
 
       function triggerOddsHighlight() {
@@ -114490,21 +115418,47 @@ function hydratePayouts(race) {
         activeSheetGate = null;
       }
 
-      // レース切替タブの描画（エリ女以降の全G1レースに対応）
+      // レース切替タブの描画（G1_RACESのstatusに基づき進行中・予定レースと結果確定レースを動的分類）
       function renderPredictionRaceSwitcher() {
         const container = document.getElementById('pred-race-switcher-pills');
         if (!container) return;
-        
+
+        const metaMap = {
+          '16': { label: '📜 天皇賞（秋）', badge: '秋天' },
+          '17': { label: '👑 エリザベス女王杯', badge: 'エリ女' },
+          '18': { label: '⚡ マイルCS (11/22)', badge: 'マイル' },
+          '19': { label: '🇯🇵 ジャパンC (11/29)', badge: 'JC' },
+          '20': { label: '🏜️ チャンピオンズC (12/6)', badge: 'ダート頂上' },
+          '21': { label: '🌸 阪神JF (12/13)', badge: '2歳女王' },
+          '22': { label: '🏇 朝日杯FS (12/20)', badge: '2歳牡馬' },
+          '23': { label: '⭐ ホープフルS (12/26)', badge: '登竜門' },
+          '24': { label: '💎 有馬記念 (12/27)', badge: 'グランプリ' }
+        };
+
+        const nextRace = getNextUpcomingRace();
+        const autumnRaces = G1_RACES.filter(r => Number(r.id) >= 16);
+        const upcomingList = autumnRaces.filter(r => r.status !== 'finished');
+        const finishedList = autumnRaces.filter(r => r.status === 'finished').reverse();
+
         const targetRaces = [
-          { id: '19', label: '🇯🇵 ジャパンC (11/29)', badge: '今週', isNext: true },
-          { id: '20', label: '🏜️ チャンピオンズC (12/6)', badge: 'ダート頂上', isNext: true },
-          { id: '21', label: '🌸 阪神JF (12/13)', badge: '2歳女王', isNext: true },
-          { id: '22', label: '🏇 朝日杯FS (12/20)', badge: '2歳牡馬', isNext: true },
-          { id: '23', label: '⭐ ホープフルS (12/26)', badge: '登竜門', isNext: true },
-          { id: '24', label: '💎 有馬記念 (12/27)', badge: 'グランプリ', isNext: true },
-          { id: '18', label: '⚡ マイルCS (11/22)', badge: '結果回顧', isNext: false },
-          { id: '17', label: '👑 エリザベス女王杯', badge: '結果回顧', isNext: false },
-          { id: '16', label: '📜 天皇賞（秋）', badge: '結果回顧', isNext: false }
+          ...upcomingList.map(r => {
+            const m = metaMap[r.id] || { label: r.name, badge: '予定' };
+            return {
+              id: r.id,
+              label: m.label,
+              badge: (nextRace && nextRace.id === r.id) ? '今週' : m.badge,
+              isNext: true
+            };
+          }),
+          ...finishedList.map(r => {
+            const m = metaMap[r.id] || { label: r.name, badge: '結果' };
+            return {
+              id: r.id,
+              label: m.label,
+              badge: '結果回顧',
+              isNext: false
+            };
+          })
         ];
         
         container.innerHTML = targetRaces.map(r => {
@@ -115144,10 +116098,16 @@ function hydratePayouts(race) {
           let placeVal = s.placeOdds || '-';
           let popVal = s.pop || 99;
 
-          if (oddsMode === 'live' && liveOddsData && liveOddsData[s.gate]) {
-            winVal = liveOddsData[s.gate].win.toFixed(1);
-            placeVal = liveOddsData[s.gate].place;
-            popVal = liveOddsData[s.gate].pop;
+          if (oddsMode === 'estimated') {
+            winVal = s.estimatedOdds || s.odds || '--';
+            popVal = s.estimatedPop || s.pop || 99;
+          } else {
+            const key = s.gate != null ? String(s.gate) : s.horseName;
+            if (liveOddsData && liveOddsData[key] && liveOddsData[key].win != null) {
+              winVal = liveOddsData[key].win.toFixed(1);
+              placeVal = liveOddsData[key].place || placeVal;
+              popVal = liveOddsData[key].pop || popVal;
+            }
           }
 
           let jockeyDisplay = `${s.jockey} / ${venueText}`;
@@ -115624,18 +116584,17 @@ function hydratePayouts(race) {
 
         const btnManualSync = document.getElementById('btn-manual-sync');
         if (btnManualSync) {
-          btnManualSync.addEventListener('click', () => {
+          btnManualSync.addEventListener('click', async () => {
             btnManualSync.classList.add('rotating');
             btnManualSync.innerHTML = '🔄 同期中...';
+            await fetchLiveSyncedData(true);
+            btnManualSync.classList.remove('rotating');
+            btnManualSync.innerHTML = '✓ 最新データ反映済';
+            if (typeof renderPredictionView === 'function') renderPredictionView();
             setTimeout(() => {
-              btnManualSync.classList.remove('rotating');
-              btnManualSync.innerHTML = '✓ 最新データ反映済';
-              if (typeof renderPredictionView === 'function') renderPredictionView();
-              setTimeout(() => {
-                btnManualSync.innerHTML = '<i data-lucide="refresh-cw" style="width: 11px; height: 11px;"></i> 最新データ同期';
-                if (typeof lucide !== 'undefined') lucide.createIcons();
-              }, 2000);
-            }, 600);
+              btnManualSync.innerHTML = '<i data-lucide="refresh-cw" style="width: 11px; height: 11px;"></i> 最新データ同期';
+              if (typeof lucide !== 'undefined') lucide.createIcons();
+            }, 2000);
           });
         }
 
@@ -115650,10 +116609,10 @@ function hydratePayouts(race) {
 
         const btnRefresh = document.getElementById('btn-refresh-odds');
         if (btnRefresh) {
-          btnRefresh.addEventListener('click', () => {
+          btnRefresh.addEventListener('click', async () => {
             btnRefresh.classList.add('rotating');
-            setTimeout(() => btnRefresh.classList.remove('rotating'), 600);
-            refreshLiveOdds(true);
+            await fetchLiveSyncedData(true);
+            btnRefresh.classList.remove('rotating');
           });
         }
 
@@ -115737,7 +116696,16 @@ function hydratePayouts(race) {
       // ========================================================
       // レース回顧＆次回への参考データ ロジック
       // ========================================================
-      let currentReviewRaceId = '18';
+      function getLatestFinishedAutumnRaceId() {
+        if (typeof RACE_REVIEWS_DATA !== 'undefined') {
+          const ids = Object.keys(RACE_REVIEWS_DATA)
+            .filter(id => Number(id) >= 13)
+            .sort((a, b) => Number(b) - Number(a));
+          if (ids.length > 0) return ids[0];
+        }
+        return '19';
+      }
+      let currentReviewRaceId = getLatestFinishedAutumnRaceId();
       let currentReviewFilter = 'all';
 
       function renderReviewPills() {
@@ -115745,14 +116713,38 @@ function hydratePayouts(race) {
         const springContainer = document.getElementById('review-pills-spring');
         if (!autumnContainer || !springContainer) return;
 
-        const autumnRaces = [
-          { id: '18', name: 'マイルCS', num: '第43回' },
-          { id: '17', name: 'エリザベス女王杯', num: '第51回' },
-          { id: '16', name: '天皇賞（秋）', num: '第172回' },
-          { id: '15', name: '菊花賞', num: '第87回' },
-          { id: '14', name: '秋華賞', num: '第31回' },
-          { id: '13', name: 'スプリンターズS', num: '第60回' }
-        ];
+        const editionMeta = {
+          '24': { name: '有馬記念', num: '第71回' },
+          '23': { name: 'ホープフルS', num: '第43回' },
+          '22': { name: '朝日杯FS', num: '第78回' },
+          '21': { name: '阪神JF', num: '第78回' },
+          '20': { name: 'チャンピオンズC', num: '第27回' },
+          '19': { name: 'ジャパンC', num: '第46回' },
+          '18': { name: 'マイルCS', num: '第43回' },
+          '17': { name: 'エリザベス女王杯', num: '第51回' },
+          '16': { name: '天皇賞（秋）', num: '第172回' },
+          '15': { name: '菊花賞', num: '第87回' },
+          '14': { name: '秋華賞', num: '第31回' },
+          '13': { name: 'スプリンターズS', num: '第60回' }
+        };
+
+        const finishedIds = (typeof RACE_REVIEWS_DATA !== 'undefined')
+          ? Object.keys(RACE_REVIEWS_DATA).filter(id => Number(id) >= 13).sort((a, b) => Number(b) - Number(a))
+          : ['18', '17', '16', '15', '14', '13'];
+
+        const autumnRaces = finishedIds.map(id => {
+          const m = editionMeta[id] || {};
+          const rev = (typeof RACE_REVIEWS_DATA !== 'undefined' && RACE_REVIEWS_DATA[id]) ? RACE_REVIEWS_DATA[id] : {};
+          return {
+            id: id,
+            name: m.name || rev.raceName || `G1第${id}戦`,
+            num: m.num || ''
+          };
+        });
+
+        if (!finishedIds.includes(currentReviewRaceId) && autumnRaces.length > 0) {
+          currentReviewRaceId = autumnRaces[0].id;
+        }
 
         const springRaces = [
           { id: '12', name: '宝塚記念', num: '第67回' },

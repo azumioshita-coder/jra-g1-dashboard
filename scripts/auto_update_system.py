@@ -31,13 +31,21 @@ HORSE_JSON = os.path.join(APP_DIR, 'src', 'horse_data.json')
 PRED_JSON = os.path.join(APP_DIR, 'src', 'prediction_data.json')
 REVIEWS_JSON = os.path.join(APP_DIR, 'src', 'race_reviews_data.json')
 RESULTS_JSON = os.path.join(APP_DIR, 'scripts', 'data', 'results_2026_all_17.json')
+PUBLIC_DATA_DIR = os.path.join(APP_DIR, 'public', 'data')
 LOG_FILE = os.path.join(APP_DIR, 'scripts', 'update.log')
+
+JST = datetime.timezone(datetime.timedelta(hours=9))
+
+def now_jst():
+    """常に日本標準時(JST, naive)を返す（GitHub ActionsのUTC環境での9時間ズレを防止）"""
+    return datetime.datetime.now(JST).replace(tzinfo=None)
 
 # JRA 2026 G1 秋季レース NetKeiba レースコード定義
 G1_SCHEDULE = [
     {
         'id': '16',
         'name': '天皇賞（秋）',
+        'englishName': 'Tenno Sho (Autumn)',
         'date': '2026-11-01T15:40:00',
         'netkeiba_id': '202605041111',
         'location': '東京',
@@ -46,6 +54,7 @@ G1_SCHEDULE = [
     {
         'id': '17',
         'name': 'エリザベス女王杯',
+        'englishName': 'Queen Elizabeth II Cup',
         'date': '2026-11-15T15:40:00',
         'netkeiba_id': '202608050411',
         'location': '京都',
@@ -54,6 +63,7 @@ G1_SCHEDULE = [
     {
         'id': '18',
         'name': 'マイルチャンピオンシップ',
+        'englishName': 'Mile Championship',
         'date': '2026-11-22T15:40:00',
         'netkeiba_id': '202608050611',
         'location': '京都',
@@ -62,55 +72,64 @@ G1_SCHEDULE = [
     {
         'id': '19',
         'name': 'ジャパンカップ',
+        'englishName': 'Japan Cup',
         'date': '2026-11-29T15:40:00',
         'netkeiba_id': '202605050812',
+        'special_id': '0122',
         'location': '東京',
         'course': '芝 2400m'
     },
     {
         'id': '20',
         'name': 'チャンピオンズカップ',
+        'englishName': 'Champions Cup',
         'date': '2026-12-06T15:40:00',
         'netkeiba_id': '202607040211',
+        'special_id': '0125',
         'location': '中京',
         'course': 'ダート 1800m'
     },
     {
         'id': '21',
         'name': '阪神ジュベナイルフィリーズ',
+        'englishName': 'Hanshin Juvenile Fillies',
         'date': '2026-12-13T15:40:00',
-        'netkeiba_id': '202608060411',
-        'location': '京都',
+        'netkeiba_id': '202609050411',
+        'special_id': '0128',
+        'location': '阪神',
         'course': '芝 1600m'
     },
     {
         'id': '22',
         'name': '朝日杯フューチュリティステークス',
+        'englishName': 'Asahi Hai Futurity Stakes',
         'date': '2026-12-20T15:40:00',
-        'netkeiba_id': '202608060611',
-        'location': '京都',
+        'netkeiba_id': '202609050611',
+        'location': '阪神',
         'course': '芝 1600m'
     },
     {
         'id': '23',
         'name': 'ホープフルステークス',
+        'englishName': 'Hopeful Stakes',
         'date': '2026-12-26T15:40:00',
-        'netkeiba_id': '202606050811',
+        'netkeiba_id': '202606050711',
         'location': '中山',
         'course': '芝 2000m'
     },
     {
         'id': '24',
         'name': '有馬記念',
+        'englishName': 'Arima Kinen',
         'date': '2026-12-27T15:40:00',
-        'netkeiba_id': '202606050911',
+        'netkeiba_id': '202606050811',
         'location': '中山',
         'course': '芝 2500m'
     }
 ]
 
 def log(msg):
-    ts = datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+    ts = now_jst().strftime('%Y-%m-%d %H:%M:%S JST')
     entry = f"[{ts}] {msg}"
     print(entry)
     try:
@@ -148,8 +167,40 @@ JOCKEY_MAP = {
     'モレイラ': 'J.モレイラ',
     'Ｊ．モレイラ': 'J.モレイラ',
     'Ｃデムーロ': 'C.デムーロ',
+    'Ｃデムー': 'C.デムーロ',
+    'Ｃデム': 'C.デムーロ',
     'Ｃ．デムーロ': 'C.デムーロ',
     'デムーロ': 'C.デムーロ',
+    'Ｍデムーロ': 'M.デムーロ',
+    'Ｍデム': 'M.デムーロ',
+    'ルメール': 'C.ルメール',
+    'ルメー': 'C.ルメール',
+    'Ｃ．ルメール': 'C.ルメール',
+    '戸崎圭': '戸崎圭太',
+    '戸崎': '戸崎圭太',
+    '坂井瑠': '坂井瑠星',
+    '坂井': '坂井瑠星',
+    '川田将': '川田将雅',
+    '川田': '川田将雅',
+    '松山弘': '松山弘平',
+    '松山': '松山弘平',
+    '横山和': '横山和生',
+    '横山武': '横山武史',
+    '横山典': '横山典弘',
+    'ビュイ': 'W.ビュイック',
+    'ビュイック': 'W.ビュイック',
+    'バルザ': 'M.バルザローナ',
+    'マーカ': 'T.マーカンド',
+    'モレイ': 'J.モレイラ',
+    'スミヨ': 'C.スミヨン',
+    'プーシ': 'A.プーシャン',
+    'ムーア': 'R.ムーア',
+    'トーレ': 'L.トーレス',
+    '丹内祐': '丹内祐次',
+    '古川吉': '古川吉洋',
+    '荻野極': '荻野極',
+    '高杉吏': '高杉吏麒',
+    '吉村誠': '吉村誠之助',
     '武豊': '武豊',
     '川田': '川田将雅',
     '川田将雅': '川田将雅',
@@ -262,6 +313,25 @@ HORSE_CONCERNS_DATABASE = {
     "ミックファイア": "南関東三冠馬だが中央の高速砂への適性と、歴戦の中央古馬G1馬との純粋なスピード差・追走スピードの壁。",
     "スレイマン": "重賞・オープンでの実績にとどまり、G1の激流ラップを好位で受け止めるタフネスに疑問符。",
     "テーオードレフォン": "単騎逃げに持ち込めないと脆い逃げ馬。同型馬に競りかけられてハナを譲った場合の失速。",
+    "ミッキーファイト": "1番人気候補として他馬から徹底マークを受ける立場。中京ダート1800mの3〜4コーナーから急坂にかけて早めに動かされた際、外を回るロスをねじ伏せ切れるかが課題。",
+    "ダブルハートボンド": "牝馬として牡馬一線級と斤量56kg・タフな中京ダート1800mで真っ向勝負するパワー比べ。前走までのリズムを崩さず砂を被っても怯まないメンタル面の維持が鍵。",
+    "シルバーレシオ": "古馬ダートG1の最高峰メンバー相手にキャリア・実績面で一気の相手強化。C.デムーロ騎手の手腕で好位を取り切れるか、勝負どころのギアチェンジに追走できるかが試される。",
+    "ロードクロンヌ": "重賞戦線で堅実な走りを見せる一方、G1タイトル奪取へはもう一皮剥ける決め手が必要。先行〜好位勢が揃ったメンバー構成で終いの伸び脚を維持できるかが課題。",
+    "ムルソー": "逃げて持ち味を発揮するタイプだけに、同型先行馬との兼ね合いと中京1800mの厳しいラップ配分が焦点。道中で他馬に競りかけられた際のスタミナ消耗に警戒。",
+    "ペリエール": "東京ダート1600m寄りのスピード型で、1800mへの距離延長と中京の急坂2回越えによる持久力勝負への対応力が課題。折り合いを欠くと直線で甘くなるリスク。",
+    "ダノンフィーゴ": "短距離〜マイル戦のスピード適性が中心で、1800mのタフなダートG1で道中の溜めが利くかどうか。岩田望来騎手がロスなく脚を温存できる進路取りが求められる。",
+    "パイロマンサー": "3歳馬ながら大舞台へ挑む勢いはあるが、歴戦の古馬ダートG1級とのフィジカル差と厳しいハイペース追走がハードル。揉まれずスムーズに運べるかがポイント。",
+    "ルヴァレドクール": "重賞級の力量は秘めるものの、G1の厳しいペースになった際の追走スピードと直線でのもうひと伸びが課題。上位勢を逆転するには展開の助けが欲しい。",
+    "ラムジェット": "極端な追い込み〜差し脚質のため、前が止まりにくい良馬場の中京ダートで直線だけで届くかどうかの展開待ち。3〜4コーナーでのスムーズな加速が生命線。",
+    "ハピ": "善戦は多いが勝ち切る決定打に欠ける傾向。中京コースの適性はあるものの、近走の一線級との差を詰めるには内を突くなどロスのない立ち回りが必須。",
+    "シゲルショウグン": "逃げ・先行でしぶとさを発揮するタイプで、G1の強力先行馬たちとハナ争いになった際に脚を温存できるかが焦点。控える形になった場合の脆さも懸念。",
+    "アウトレンジ": "重賞勝ちの実績はあるが、中京の急坂とトップレベルの持続力勝負で最後まで踏ん張れるか。外枠に入った際の距離ロスや砂被りへの対応が課題。",
+    "テンカジョウ": "牝馬限定の交流重賞で実績を積んできたが、今回は一線級のJRA牡馬が相手。男子G1のタフなラップと斤量差の中で直線どこまで食い下がれるか。",
+    "カズタンジャー": "キャリア浅く格上挑戦の色合いが濃い。一線級の厳しいプレッシャーを受けながら砂を被る展開になった際、直線勝負で余力を残せるかが懸念材料。",
+    "ヴァルツァーシャル": "追い込み一辺倒になりやすく、自身の脚を使えても前が止まらない展開だと掲示板止まりになりやすい。ハイペースで前が崩れる展開利が絶対条件。",
+    "ナルカミ": "相手関係の大幅な強化に加え、大舞台特有のタイトな流れへの順応が課題。スタートを決めて中団前目で流れに乗れないと直線で差し届かない懸念。",
+    "ルシュヴァルドール": "近走充実しているもののG1初挑戦で壁は厚い。ハイペースの消耗戦になった際、3〜4コーナーの勝負どころで置かれず追走できるかが鍵。",
+    "シックスペンス": "芝マイル〜中距離からのダートG1参戦という異色の挑戦で、キックバックへの適性とダート特有のパワー勝負への対応力そのものが最大の未知数。",
     "グロリアムンディ": "近走の大敗続きでピーク時の推進力が戻っていない点。精神面での前向きさと調子の波。",
     "アーテルアストレア": "牡馬の一線級と斤量56kgで戦うパワーの差。揉まれ弱い面があり、内枠で砂を被った際の嫌気。",
 
@@ -488,7 +558,13 @@ def compute_contender_ranking(race_id, starters_list, horse_db_data, race_meta=N
             elif tr_comment:
                 str_parts.append(tr_comment)
             else:
-                str_parts.append("順調な仕上がり。")
+                j_name = s.get('jockey') or '鞍上'
+                if odds_f <= 5.0:
+                    str_parts.append(f"【上位評価({odds_f}倍)】{j_name}騎手とのコンビで{loc}{crs}の頂点を目指す実力上位馬。地力と総合力で堂々主役候補。")
+                elif odds_f <= 15.0:
+                    str_parts.append(f"【伏兵一角({odds_f}倍)】{j_name}騎手を配し一発の気配十分。{loc}{crs}の舞台条件が噛み合えば好勝負必至。")
+                else:
+                    str_parts.append(f"{j_name}騎手のエスコートでロスなく脚を溜め、{loc}{crs}の大舞台で一発上位食い込みを狙う。")
             strengths_text = " ".join(str_parts)
 
         if s.get('concerns'):
@@ -501,6 +577,8 @@ def compute_contender_ranking(race_id, starters_list, horse_db_data, race_meta=N
             con_parts = []
             if has_gate and waku in [7, 8]:
                 con_parts.append(f"外枠{waku}枠{gate}番から終始外々を回らされる距離ロスが課題。")
+            elif has_gate and waku == 1:
+                con_parts.append(f"最内{waku}枠{gate}番に入ったため、道中で馬群に包まれて進路が塞がるリスク。")
             if wt_diff:
                 try:
                     diff_n = int(wt_diff)
@@ -511,7 +589,15 @@ def compute_contender_ranking(race_id, starters_list, horse_db_data, race_meta=N
                 except ValueError:
                     pass
             if not con_parts:
-                con_parts.append("枠順と展開に左右される可能性。")
+                if 'ダート' in crs:
+                    if odds_f <= 8.0:
+                        con_parts.append(f"上位人気としてマークが厳しくなる中、{loc}{crs}の急坂・コーナーワークでスムーズに捌けるかが懸念。")
+                    else:
+                        con_parts.append(f"ダートG1の厳しいペースで砂を被りながらの追走と、一線級相手の直線での瞬発力比較が課題。")
+                elif '3' in str(s.get('sexAge', '')):
+                    con_parts.append(f"キャリア浅くG1のタイトな流れへの順応と、{loc}{crs}での折り合い・経験値の差が試金石。")
+                else:
+                    con_parts.append(f"{loc}{crs}の頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。")
             concerns_text = " ".join(con_parts)
         
         # stars calculation
@@ -599,10 +685,79 @@ def compute_contender_ranking(race_id, starters_list, horse_db_data, race_meta=N
             
     return items
 
+def get_finished_race_ids():
+    """結果確定済み(results_2026_all_17.json等に登録済み、または発走経過)のレースID集合を取得"""
+    finished = {'16', '17', '18'}
+    try:
+        if os.path.exists(RESULTS_JSON):
+            with open(RESULTS_JSON, 'r', encoding='utf-8') as f:
+                res = json.load(f)
+                for k, v in res.items():
+                    if v and len(v) >= 3:
+                        finished.add(str(k))
+    except Exception:
+        pass
+    now = now_jst()
+    for r in G1_SCHEDULE:
+        try:
+            if datetime.datetime.fromisoformat(r['date']) <= now:
+                finished.add(str(r['id']))
+        except Exception:
+            pass
+    return finished
+
+def resolve_netkeiba_id(race):
+    """レースのNetKeiba race_idを検証・解決（未確定開催回にも対応）"""
+    primary_id = race['netkeiba_id']
+    url = f"https://race.netkeiba.com/race/shutuba.html?race_id={primary_id}"
+    html = fetch_html(url)
+    if html and ('HorseList' in html or race['name'][:4] in html):
+        return primary_id, html
+
+    # special_idが定義されていれば特集ページから2026年の該当race_idを探索
+    special_id = race.get('special_id')
+    if special_id:
+        sp_html = fetch_html(f"https://race.netkeiba.com/special/index.html?id={special_id}")
+        if sp_html:
+            candidates = sorted(set(re.findall(r'race_id=(2026\d{8})', sp_html)), reverse=True)
+            for cid in candidates:
+                c_html = fetch_html(f"https://race.netkeiba.com/race/shutuba.html?race_id={cid}")
+                if c_html and race['name'][:4] in c_html:
+                    log(f"Resolved NetKeiba race_id for {race['name']} via special page: {cid}")
+                    return cid, c_html
+    return primary_id, html
+
+def fetch_netkeiba_odds(netkeiba_id):
+    """
+    NetKeiba公式オッズAPI (api_get_jra_odds.html) から単勝・複勝オッズ、人気、発表ステータスを取得。
+    戻り値: (api_status, official_datetime, win_map, place_map)
+      api_status: 'yoso'(想定オッズ) | 'middle'(発売中ライブオッズ) | 'result'(確定オッズ) | None
+    """
+    url = f"https://race.netkeiba.com/api/api_get_jra_odds.html?race_id={netkeiba_id}&type=1&action=init&output=json"
+    headers = {
+        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+        'Referer': f'https://race.netkeiba.com/odds/index.html?race_id={netkeiba_id}'
+    }
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            raw = resp.read().decode('utf-8', errors='replace')
+            payload = json.loads(raw)
+            api_status = payload.get('status')
+            data = payload.get('data') or {}
+            official_dt = data.get('official_datetime') or ''
+            odds_obj = data.get('odds') or {}
+            win_map = odds_obj.get('1') or {}
+            place_map = odds_obj.get('2') or {}
+            return api_status, official_dt, win_map, place_map
+    except Exception as e:
+        log(f"Odds API fetch note for {netkeiba_id}: {e}")
+        return None, '', {}, {}
+
 def update_all_contender_rankings(pred_data, horse_db):
     """
     全予定G1レースの出走予定馬・枠順・調教・馬体重に基づいて
-    好走ランキングを一括動的再計算・同期（確定済過去レース16-18は保存）
+    好走ランキングを一括動的再計算・同期（確定済・終了済レースは戦前評価を保存）
     """
     if not pred_data or 'races' not in pred_data:
         return False
@@ -610,10 +765,11 @@ def update_all_contender_rankings(pred_data, horse_db):
     updated = False
     schedule_map = {r['id']: r for r in G1_SCHEDULE}
     active_id = str(pred_data.get('activeRaceId', '19'))
+    finished_ids = get_finished_race_ids()
     
     for r_id, r_data in pred_data['races'].items():
-        # 過去確定済レース(16, 17, 18)の好走ランクは回顧比較用に当時のものを保持
-        if str(r_id) in ['16', '17', '18']:
+        # 終了済・結果確定済レースの好走ランクは回顧比較用にレース直前の評価を保持
+        if str(r_id) in finished_ids or r_data.get('status') == 'finished':
             continue
             
         starters = r_data.get('starters', [])
@@ -628,15 +784,20 @@ def update_all_contender_rankings(pred_data, horse_db):
             
     return updated
 
-def parse_shutuba(html):
-    """NetKeiba出馬表HTMLから枠番、馬番、馬名、性齢、斤量、騎手、厩舎、オッズ、人気、馬体重を抽出"""
+def parse_shutuba(html, netkeiba_id=None):
+    """NetKeiba出馬表HTML + 公式オッズAPIから枠番、馬番、馬名、性齢、斤量、騎手、厩舎、オッズ、人気、馬体重を抽出"""
     starters = []
     rows = re.findall(r'<tr[^>]*class=\"[^\"]*HorseList[^\"]*\"[^>]*>([\s\S]*?)</tr>', html)
     if not rows:
         rows = re.findall(r'<tr[^>]*>([\s\S]*?)</tr>', html)
 
+    api_status, official_dt, win_map, place_map = (None, '', {}, {})
+    if netkeiba_id:
+        api_status, official_dt, win_map, place_map = fetch_netkeiba_odds(netkeiba_id)
+
     has_gates = True
     for row in rows:
+        # 取消・除外行のスキップまたは判定
         waku_m = re.search(r'class=\"[^\"]*Waku(\d)[^\"]*\"', row)
         gate_m = re.search(r'class=\"[^\"]*Umaban\d*[^\"]*\"[^>]*>(\d+)</td>', row)
         name_m = re.search(r'<span class=\"Horse_?Name\"[^>]*>[\s\S]*?<a[^>]*title=\"([^\"]+)\"', row)
@@ -653,11 +814,12 @@ def parse_shutuba(html):
         if not trainer_m:
             trainer_m = re.search(r'<td class=\"Trainer\"[^>]*>[\s\S]*?<a[^>]*>([^<]+)</a>', row)
 
-        loc_m = re.search(r'<td class=\"Trainer\"[^>]*>[\s\S]*?<span class=\"Label2\">([^<]+)</span>', row)
+        loc_m = re.search(r'<td class=\"Trainer\"[^>]*>[\s\S]*?<span class=\"Label\d*\">([^<]+)</span>', row)
         barei_m = re.search(r'<td class=\"Barei[^\"]*\"[^>]*>([^<]+)</td>', row)
         load_m = re.search(r'<td class=\"Txt_C\">([\d\.]+)</td>', row)
-        odds_m = re.search(r'id=\"odds-\d+_\d+\"[^>]*>([\d\.]+)</span>', row)
-        pop_m = re.search(r'id=\"ninki-\d+_\d+\"[^>]*>(\d+)</span>', row)
+        odds_id_m = re.search(r'id=\"odds-\d+_([^\"]+)\"', row)
+        odds_m = re.search(r'id=\"odds-\d+_[^\"]+\"[^>]*>([\d\.]+)</span>', row)
+        pop_m = re.search(r'id=\"ninki-\d+_[^\"]+\"[^>]*>(\d+)</span>', row)
         weight_m = re.search(r'<td class=\"Weight\"[^>]*>([\s\S]*?)</td>', row)
 
         if name_m:
@@ -683,8 +845,38 @@ def parse_shutuba(html):
             loc = loc_m.group(1).strip() if loc_m else ''
             stable = f"{trainer} ({loc})" if loc and f"({loc})" not in trainer else trainer
 
+            # 1) HTMLからフォールバック抽出
             odds = odds_m.group(1).strip() if odds_m and odds_m.group(1) != '---.-' else None
             pop = int(pop_m.group(1).strip()) if pop_m and pop_m.group(1).isdigit() else None
+            place_odds = None
+
+            # 2) 公式オッズAPI (api_get_jra_odds.html) からの高精度取得（yoso / live / result全対応）
+            oid = odds_id_m.group(1).strip() if odds_id_m else None
+            gate_key = f"{gate:02d}" if gate is not None else None
+            w_info = None
+            p_info = None
+            if gate_key and gate_key in win_map:
+                w_info = win_map[gate_key]
+            elif oid and oid in win_map:
+                w_info = win_map[oid]
+
+            if gate_key and gate_key in place_map:
+                p_info = place_map[gate_key]
+            elif oid and oid in place_map:
+                p_info = place_map[oid]
+
+            if w_info and isinstance(w_info, list) and len(w_info) >= 1:
+                w_val = str(w_info[0]).strip()
+                if w_val and w_val not in ('---.-', '0.0', ''):
+                    odds = w_val
+                if len(w_info) >= 3 and str(w_info[2]).isdigit():
+                    pop = int(w_info[2])
+
+            if p_info and isinstance(p_info, list) and len(p_info) >= 2:
+                p_min = str(p_info[0]).strip()
+                p_max = str(p_info[1]).strip()
+                if p_min and p_max and p_min not in ('---.-', '') and p_max not in ('---.-', ''):
+                    place_odds = f"{p_min} - {p_max}"
 
             # Horse weight if available on race day (handles NetKeiba <small>(+6)</small> etc.)
             weight_text = weight_m.group(1).strip() if weight_m else ''
@@ -706,6 +898,7 @@ def parse_shutuba(html):
                 'jockey': jockey,
                 'stable': stable,
                 'odds': odds,
+                'placeOdds': place_odds,
                 'pop': pop,
                 'confirmedWeight': confirmed_wt,
                 'weightDiff': diff_wt
@@ -719,10 +912,18 @@ def parse_shutuba(html):
         starters.sort(key=lambda x: x['horseName'])
         stage = 'starters_confirmed' if len(starters) <= 18 and len(starters) > 0 else 'entry_scheduled'
 
-    return starters, stage
+    # Normalize odds_status
+    if api_status == 'result':
+        odds_status = 'final'
+    elif api_status and api_status != 'yoso' and any(s.get('odds') for s in starters):
+        odds_status = 'live'
+    else:
+        odds_status = 'estimated'
+
+    return starters, stage, odds_status, official_dt
 
 def check_and_update_entries():
-    """今後のレースの出馬表（出馬予定 ➔ 出走馬確定 ➔ 枠順確定）を自動検知して更新"""
+    """今後のレースの出馬表（出馬予定 ➔ 出走馬確定 ➔ 枠順確定・リアルタイムオッズ・確定馬体重）を自動検知して更新"""
     try:
         with open(ENTRIES_JSON, 'r', encoding='utf-8') as f:
             entries_data = json.load(f)
@@ -742,22 +943,25 @@ def check_and_update_entries():
         horse_db = {}
 
     updated = False
-    now = datetime.datetime.now()
+    now = now_jst()
+    finished_ids = get_finished_race_ids()
 
     for race in G1_SCHEDULE:
         r_id = race['id']
         race_dt = datetime.datetime.fromisoformat(race['date'])
+
+        # 発走済み・結果確定済みのレースは出馬表再更新をスキップ（過去の予想データを保護）
+        if str(r_id) in finished_ids or now >= race_dt:
+            continue
         
-        # 枠順・出馬表はレースの14日前〜当日に公開される
+        # 枠順・出馬表はレースの10日前〜発走直前まで監視
         days_until = (race_dt - now).total_seconds() / 86400
         
-        # レースまで10日以内の場合、NetKeibaから最新出馬表状態を取得
-        if -1 <= days_until <= 10:
-            log(f"Checking NetKeiba shutuba for Race {r_id}: {race['name']}...")
-            url = f"https://race.netkeiba.com/race/shutuba.html?race_id={race['netkeiba_id']}"
-            html = fetch_html(url)
+        if 0 <= days_until <= 10:
+            log(f"Checking NetKeiba shutuba & odds for Race {r_id}: {race['name']}...")
+            resolved_id, html = resolve_netkeiba_id(race)
             if html:
-                starters, stage = parse_shutuba(html)
+                starters, stage, odds_status, official_dt = parse_shutuba(html, resolved_id)
                 if len(starters) >= 5:
                     if stage != 'gate_confirmed':
                         if days_until <= 3.5: # 木曜午後以降なら出走投票完了・出走馬確定
@@ -765,7 +969,8 @@ def check_and_update_entries():
                         else:
                             stage = 'entry_scheduled'
 
-                    log(f"Found {len(starters)} starters for {race['name']} [Stage: {stage}]!")
+                    odds_count = sum(1 for s in starters if s.get('odds'))
+                    log(f"Found {len(starters)} starters for {race['name']} [Stage: {stage}, Odds: {odds_status} ({odds_count}/{len(starters)}), Updated: {official_dt}]!")
                     
                     # Refine jockey and stable names from HORSE_DATABASE if available
                     for s in starters:
@@ -794,6 +999,11 @@ def check_and_update_entries():
                     
                     if 'races' in pred_data and r_id in pred_data['races']:
                         pred_data['races'][r_id]['entryStatus'] = stage
+                        pred_data['races'][r_id]['oddsStatus'] = odds_status
+                        if official_dt:
+                            pred_data['races'][r_id]['oddsUpdatedAt'] = official_dt
+                        else:
+                            pred_data['races'][r_id]['oddsUpdatedAt'] = now.strftime('%Y-%m-%d %H:%M:%S')
                         pred_starters = pred_data['races'][r_id].get('starters', [])
                         
                         # Filter to only actual runners
@@ -811,29 +1021,44 @@ def check_and_update_entries():
                                 ps['sexAge'] = s['sexAge']
                                 ps['load'] = s['load']
                                 if s.get('odds'):
+                                    if odds_status == 'estimated':
+                                        ps['estimatedOdds'] = s['odds']
+                                    elif not ps.get('estimatedOdds') and ps.get('odds'):
+                                        ps['estimatedOdds'] = ps['odds']
                                     ps['odds'] = s['odds']
+                                if s.get('placeOdds'):
+                                    ps['placeOdds'] = s['placeOdds']
                                 if s.get('pop'):
+                                    if odds_status == 'estimated':
+                                        ps['estimatedPop'] = s['pop']
+                                    elif not ps.get('estimatedPop') and ps.get('pop'):
+                                        ps['estimatedPop'] = ps['pop']
                                     ps['pop'] = s['pop']
                                 if s.get('confirmedWeight'):
+                                    if ps.get('confirmedWeight') != s['confirmedWeight']:
+                                        log(f"⚡ Confirmed weight detected for {hname}: {s['confirmedWeight']}kg ({s.get('weightDiff')})")
                                     ps['confirmedWeight'] = s['confirmedWeight']
                                     ps['weightDiff'] = s.get('weightDiff')
-                                    log(f"⚡ Confirmed weight detected for {hname}: {s['confirmedWeight']}kg ({s.get('weightDiff')})")
                                 if not ps.get('concerns'):
                                     ps['concerns'] = HORSE_CONCERNS_DATABASE.get(hname, horse_db.get(hname, {}).get('concerns', ''))
                                 new_pred_starters.append(ps)
                             else:
+                                if s.get('odds') and odds_status == 'estimated':
+                                    s['estimatedOdds'] = s['odds']
+                                if s.get('pop') and odds_status == 'estimated':
+                                    s['estimatedPop'] = s['pop']
                                 if not s.get('concerns'):
                                     s['concerns'] = HORSE_CONCERNS_DATABASE.get(hname, horse_db.get(hname, {}).get('concerns', ''))
                                 new_pred_starters.append(s)
 
-                        # Re-calculate sequential popularity for estimated odds if not yet open
+                        # Re-calculate sequential popularity for estimated odds if pop missing
                         def safe_odds(val):
                             try:
                                 return float(val) if val is not None else 999.0
                             except (ValueError, TypeError):
                                 return 999.0
 
-                        if not any(s.get('odds') for s in starters):
+                        if any(item.get('odds') and not item.get('pop') for item in new_pred_starters):
                             sorted_by_odds = sorted(new_pred_starters, key=lambda x: safe_odds(x.get('odds')))
                             for idx, item in enumerate(sorted_by_odds):
                                 item['pop'] = idx + 1
@@ -843,7 +1068,7 @@ def check_and_update_entries():
                         else:
                             pred_data['races'][r_id]['starters'] = sorted(new_pred_starters, key=lambda x: x['horseName'])
 
-                        # Recalculate Contender Ranking whenever starters, gates, weights or workouts are updated
+                        # Recalculate Contender Ranking whenever starters, gates, weights or odds are updated
                         new_ranking = compute_contender_ranking(r_id, pred_data['races'][r_id]['starters'], horse_db, race)
                         pred_data['races'][r_id]['contenderRanking'] = new_ranking
 
@@ -852,6 +1077,8 @@ def check_and_update_entries():
                         if r_id == active_id:
                             pred_data['starters'] = pred_data['races'][r_id]['starters']
                             pred_data['entryStatus'] = stage
+                            pred_data['oddsStatus'] = odds_status
+                            pred_data['oddsUpdatedAt'] = pred_data['races'][r_id]['oddsUpdatedAt']
                             pred_data['contenderRanking'] = new_ranking
 
                         log(f"Auto-recalculated contender ranking for Race {r_id} ({race['name']}) [Starters: {len(new_ranking)}]")
@@ -875,9 +1102,362 @@ def check_and_update_entries():
         log("No new entries updates required at this time.")
         return False
 
+def parse_netkeiba_result(html, race_meta, existing_pred_race=None, horse_db=None):
+    """NetKeiba結果ページ (result.html) から着順・タイム・騎手・オッズ・払戻金・天気馬場・ラップ・コーナー通過順を完全抽出"""
+    if not html or 'HorseList' not in html:
+        return None
+
+    horse_db = horse_db or {}
+    pred_starters_map = {}
+    if existing_pred_race and existing_pred_race.get('starters'):
+        for ps in existing_pred_race['starters']:
+            pred_starters_map[ps.get('horseName')] = ps
+
+    # 1. Weather & Track Condition
+    weather = '晴'
+    w_m = re.search(r'class=\"Icon_Weather[^\"]*\"[^>]*(?:title|aria-label)=\"([^\"]+)\"', html)
+    if w_m:
+        weather = w_m.group(1).strip()
+
+    track_condition = '良'
+    tc_m = re.search(r'<span class=\"Item03\">\s*([^<\s]+)\s*</span>', html)
+    if tc_m:
+        track_condition = tc_m.group(1).strip()
+
+    # 2. Finishing Results Rows
+    rows = re.findall(r'<tr[^>]*class=\"HorseList[^\"]*\"[^>]*>([\s\S]*?)</tr>', html)
+    results_list = []
+    for row in rows:
+        rank_m = re.search(r'<div class=\"Rank\">([^<]+)</div>', row)
+        gate_m = re.search(r'<td class=\"Num Txt_C\">\s*<div>(\d+)</div>', row)
+        name_m = re.search(r'<span class=\"HorseNameSpan\">([^<]+)</span>', row)
+        if not name_m:
+            name_m = re.search(r'Horse_?Name[\s\S]*?<a[^>]*title=\"([^\"]+)\"', row)
+        sex_m = re.search(r'<span class=\"Lgt_Txt[^\"]*\">\s*([^\s<]+)', row)
+        load_m = re.search(r'<span class=\"JockeyWeight\">([\d\.]+)</span>', row)
+        jockey_title_m = re.search(r'<td class=\"Jockey\"[^>]*>[\s\S]*?<a[^>]*title=\"([^\"]+)\"', row)
+        jockey_span_m = re.search(r'<span class=\"JockeyNameSpan\">\s*([^<\s]+)', row)
+        times = re.findall(r'<span class=\"RaceTime\">([^<]*)</span>', row)
+        pop_m = re.search(r'<span class=\"OddsPeople\">(\d+)</span>', row)
+        odds_m = re.search(r'<td class=\"Odds Txt_R\"[^>]*>\s*<span[^>]*>([\d\.]+)</span>', row)
+        # Last 3F sits right after Odds Txt_R
+        l3f_m = re.search(r'<td class=\"Odds Txt_R\"[\s\S]*?</td>\s*<td class=\"Time[^\"]*\"[^>]*>\s*([\d\.]+)\s*</td>', row)
+        pass_m = re.search(r'<td class=\"PassageRate\">\s*([^<\s]+)', row)
+        tr_loc_m = re.search(r'<td class=\"Trainer\">[\s\S]*?<span[^>]*>([^<]+)</span>', row)
+        tr_name_m = re.search(r'<span class=\"TrainerNameSpan\">\s*([^<\s]+)', row)
+        wt_m = re.search(r'<td class=\"Weight\">\s*([\s\S]*?)</td>', row)
+
+        if not name_m or not rank_m:
+            continue
+
+        hname = name_m.group(1).strip()
+        r_txt = rank_m.group(1).strip()
+        rank = int(r_txt) if r_txt.isdigit() else r_txt
+        gate = int(gate_m.group(1)) if gate_m else 0
+
+        ps = pred_starters_map.get(hname, {})
+        h_db = horse_db.get(hname, {})
+
+        sex_age = sex_m.group(1).strip() if sex_m else (ps.get('sexAge') or '牡4')
+        try:
+            load_v = float(load_m.group(1)) if load_m else float(ps.get('load') or 58)
+            if load_v.is_integer():
+                load_v = int(load_v)
+        except Exception:
+            load_v = 58
+
+        raw_jockey = jockey_title_m.group(1).strip() if jockey_title_m else (jockey_span_m.group(1).strip() if jockey_span_m else '')
+        jockey = KNOWN_STARTER_JOCKEYS.get(hname) or ps.get('jockey') or clean_jockey_name(raw_jockey)
+
+        time_s = times[0].strip() if len(times) > 0 and times[0].strip() else '-'
+        margin_s = times[1].strip() if len(times) > 1 and times[1].strip() else '-'
+        passing_s = pass_m.group(1).strip() if pass_m else '-'
+        l3f_s = l3f_m.group(1).strip() if l3f_m else '-'
+        odds_s = odds_m.group(1).strip() if odds_m else (ps.get('odds') or '-')
+        pop_v = int(pop_m.group(1)) if pop_m else (ps.get('pop') or 99)
+
+        wt_raw = re.sub(r'<[^>]+>', '', wt_m.group(1)).strip() if wt_m else ''
+        wm = re.match(r'(\d{3})\s*(?:\(([^)]+)\))?', wt_raw)
+        wt_s = wm.group(1) if wm else '-'
+        diff_s = wm.group(2).strip() if (wm and wm.group(2)) else '-'
+
+        if ps.get('stable'):
+            stable_s = ps['stable']
+        elif h_db.get('stable'):
+            stable_s = h_db['stable']
+        else:
+            loc_s = tr_loc_m.group(1).strip() if tr_loc_m else ''
+            tr_s = tr_name_m.group(1).strip() if tr_name_m else ''
+            stable_s = f"{tr_s} ({loc_s})" if loc_s else tr_s
+
+        results_list.append([
+            rank, gate, hname, sex_age, load_v, jockey,
+            time_s, margin_s, passing_s, l3f_s, odds_s, pop_v,
+            wt_s, diff_s, stable_s
+        ])
+
+    # 着順1〜3着が揃っていなければまだ確定前と判定
+    numeric_ranks = [r[0] for r in results_list if isinstance(r[0], int)]
+    if len(results_list) < 5 or 1 not in numeric_ranks or 2 not in numeric_ranks or 3 not in numeric_ranks:
+        return None
+
+    # 3. Payouts Table
+    payouts_list = []
+    pay_tables = re.findall(r'<table[^>]*class=\"Payout_Detail_Table\"[^>]*>([\s\S]*?)</table>', html)
+    for pt in pay_tables:
+        trs = re.findall(r'<tr[^>]*>([\s\S]*?)</tr>', pt)
+        for tr in trs:
+            th = re.search(r'<th>([^<]+)</th>', tr)
+            if not th:
+                continue
+            ptype = th.group(1).strip().replace('3連複', '三連複').replace('3連単', '三連単')
+            res_td = re.search(r'<td class=\"Result\">([\s\S]*?)</td>', tr)
+            pay_td = re.search(r'<td class=\"Payout\">([\s\S]*?)</td>', tr)
+            pop_td = re.search(r'<td class=\"Ninki\">([\s\S]*?)</td>', tr)
+            if not (res_td and pay_td and pop_td):
+                continue
+
+            rhtml = res_td.group(1)
+            if '<ul>' in rhtml:
+                uls = re.findall(r'<ul>([\s\S]*?)</ul>', rhtml)
+                sep = '→' if ptype in ('馬単', '三連単') else '-'
+                combs = []
+                for ul in uls:
+                    nums = [s.strip() for s in re.findall(r'<span>([^<]+)</span>', ul) if s.strip()]
+                    if nums:
+                        combs.append(sep.join(nums))
+                comb_str = '<br>'.join(combs)
+            else:
+                divs = re.findall(r'<div><span>([^<]*)</span></div>', rhtml)
+                nums = [d.strip() for d in divs if d.strip()]
+                comb_str = '<br>'.join(nums)
+
+            pay_raw = re.sub(r'<br\s*/?>', '\n', pay_td.group(1))
+            pay_raw = re.sub(r'<[^>]+>', '', pay_raw).strip()
+            vals = ['¥' + v.replace('円', '').strip() for v in pay_raw.splitlines() if v.strip()]
+            val_str = '<br>'.join(vals)
+
+            pops = [p.replace('人気', '').strip() for p in re.findall(r'<span>([^<]+)</span>', pop_td.group(1)) if p.strip()]
+            pop_str = '<br>'.join(pops)
+
+            payouts_list.append({
+                'type': ptype,
+                'comb': comb_str,
+                'val': val_str,
+                'pop': pop_str
+            })
+
+    # 単勝払戻金が出ていなければまだ配当確定前
+    if not any(p['type'] == '単勝' and p['val'] for p in payouts_list):
+        return None
+
+    # 4. Pace & Laps
+    pace_code_m = re.search(r'class=\"RapPace_Title\"[^>]*>[\s\S]*?<span>([^<]+)</span>', html)
+    pace_code = pace_code_m.group(1).strip() if pace_code_m else 'M'
+    pace_label = {'H': 'ハイペース', 'S': 'スローペース'}.get(pace_code, '平均ペース (ミドル)')
+
+    def parse_sec(val):
+        if ':' in val:
+            parts = val.split(':')
+            return float(parts[0]) * 60.0 + float(parts[1])
+        return float(val)
+
+    lap_times = []
+    lap_m = re.search(r'<table[^>]*Race_HaronTime[^>]*>([\s\S]*?)</table>', html)
+    if lap_m:
+        # 区間ラップ（すべて20秒前後の値）を優先し、無ければ累積行を使用
+        lap_trs = re.findall(r'<tr[^>]*>([\s\S]*?)</tr>', lap_m.group(1))
+        for ltr in lap_trs:
+            cells = [re.sub(r'<[^>]+>', '', c).strip() for c in re.findall(r'<td[^>]*>([\s\S]*?)</td>', ltr)]
+            if cells and all(re.match(r'^(?:\d+:)?[\d\.]+$', c) for c in cells[:5]):
+                vals = [parse_sec(c) for c in cells]
+                if not lap_times or (len(vals) >= 2 and vals[1] < 20.0):
+                    lap_times = vals
+                    if vals[1] < 20.0:
+                        break
+
+    front_1000m = '-'
+    back_1000m = '-'
+    lap_str_list = [f"{v:.1f}" for v in lap_times] if lap_times and len(lap_times) >= 2 and lap_times[1] < 20.0 else []
+    if len(lap_times) >= 5:
+        if lap_times[1] < 20.0:
+            front_1000m = f"{sum(lap_times[:5]):.1f}"
+            if len(lap_times) >= 10:
+                back_1000m = f"{sum(lap_times[-5:]):.1f}"
+            elif len(lap_times) >= 3:
+                back_1000m = f"{sum(lap_times[-3:]):.1f}"
+        else:
+            front_1000m = f"{lap_times[4]:.1f}"
+
+    return {
+        'results': results_list,
+        'payouts': payouts_list,
+        'weather': weather,
+        'trackCondition': track_condition,
+        'paceLabel': pace_label,
+        'front1000m': front_1000m,
+        'back1000m': back_1000m,
+        'lapTimes': lap_str_list,
+    }
+
+def build_race_review(race_meta, parsed_res, existing_pred_race=None):
+    """確定した着順・払戻・ラップ・戦前評価からレース回顧データを自動生成（UI完全準拠スキーマ）"""
+    r_id = str(race_meta['id'])
+    results_list = parsed_res['results']
+    w_row = results_list[0]
+    s_row = results_list[1]
+    t_row = results_list[2]
+
+    race_num_map = {
+        '19': '第46回 ジャパンカップ',
+        '20': '第27回 チャンピオンズカップ',
+        '21': '第78回 阪神ジュベナイルフィリーズ',
+        '22': '第78回 朝日杯フューチュリティステークス',
+        '23': '第43回 ホープフルステークス',
+        '24': '第71回 有馬記念',
+    }
+    full_name = race_num_map.get(r_id, race_meta['name'])
+    date_str = race_meta['date'][:10]
+
+    # Pre-race contender lookup for enriched comments
+    pred_map = {}
+    if existing_pred_race and existing_pred_race.get('starters'):
+        for ps in existing_pred_race['starters']:
+            pred_map[ps.get('horseName')] = ps
+
+    # Analyze passing order of winner
+    corner_parts = [p for p in str(w_row[8]).split('-') if p.isdigit()]
+    last_corner_pos = int(corner_parts[-1]) if corner_parts else 5
+    style_desc = '先行抜け出し' if last_corner_pos <= 4 else ('中団待機からの正攻法' if last_corner_pos <= 9 else '後方一気の末脚勝負')
+
+    summary = (
+        f"{race_meta['location']}・{race_meta['course']}（馬場:{parsed_res['trackCondition']}・天候:{parsed_res['weather']}）で行われた{full_name}。"
+        f"{w_row[11]}番人気の{w_row[2]}（{w_row[5]}騎手）が{style_desc}から上がり3F {w_row[9]}秒の脚で突き抜け、勝ちタイム{w_row[6]}で快勝した。"
+        f"2着には{s_row[7]}馬身差で{s_row[11]}番人気{s_row[2]}（{s_row[5]}騎手）、3着には{t_row[11]}番人気{t_row[2]}（{t_row[5]}騎手）が入線した。"
+    )
+
+    # Track bias & position insight
+    top3_gates = [w_row[1], s_row[1], t_row[1]]
+    avg_gate = sum(top3_gates) / 3.0
+    gate_bias = (
+        '内枠・経済コースを通った馬が優勢な立ち回り決着。'
+        if avg_gate <= 6
+        else ('中〜外枠からの伸びが目立つフラット〜外差し有利なトラックバイアス。' if avg_gate >= 11 else '内外の極端な有利不利が少なく、地力と決め手がストレートに問われた公正な馬場状態。')
+    )
+
+    # Compute agari ranking across all runners
+    agari_vals = []
+    for r in results_list:
+        if re.match(r'^[\d\.]+$', str(r[9])):
+            agari_vals.append(float(r[9]))
+    sorted_agari = sorted(agari_vals)
+
+    horse_reviews = []
+    for r in results_list:
+        hname = r[2]
+        rk = r[0]
+        ps = pred_map.get(hname, {})
+        c_pos = r[8]
+        is_good = isinstance(rk, int) and rk <= 3
+        a_rank = None
+        if re.match(r'^[\d\.]+$', str(r[9])):
+            a_rank = sorted_agari.index(float(r[9])) + 1
+
+        if rk == 1:
+            factor_txt = f"【勝因】{c_pos}の位置取りから上がり{r[9]}秒の鋭い末脚を発揮し、{w_row[6]}で完勝。"
+            review_txt = f"{c_pos}の中団からスムーズに折り合い、直線で力強く抜け出して優勝。{ps.get('strengths', '')}".strip()
+            next_cond = "次走の国内外王道G1でも中心的存在。"
+        elif is_good:
+            factor_txt = f"【好走要因】{c_pos}から上がり{r[9]}秒（{a_rank or '-'}位）の脚を使い{rk}着に粘り込み・強襲。"
+            review_txt = f"{c_pos}から上がり{r[9]}秒の決め手を繰り出し{rk}着（勝ち馬と{r[7]}差）。能力の高さを改めて証明。"
+            next_cond = "次戦でも同距離・同格G1で勝ち負け必至。"
+        else:
+            concern_note = ps.get('concerns', '')
+            factor_txt = f"道中{c_pos}から上がり{r[9]}秒で{rk}着（{r[7] if r[7] != '-' else ''}差）。{concern_note}".strip()
+            review_txt = factor_txt
+            next_cond = "条件替わりや展開・枠順の噛み合いがあれば巻き返し可能。"
+
+        horse_reviews.append({
+            'rank': rk,
+            'sortRank': rk if isinstance(rk, int) else 99,
+            'gate': r[1],
+            'name': hname,
+            'sexAge': r[3],
+            'load': r[4],
+            'jockey': r[5],
+            'time': r[6],
+            'margin': r[7],
+            'passing': c_pos,
+            'agari': r[9],
+            'agariRank': a_rank,
+            'pop': r[11],
+            'odds': r[10],
+            'stable': r[14],
+            'type': 'good' if is_good else 'poor',
+            'factor': factor_txt[:140],
+            'review': review_txt,
+            'nextCondition': next_cond,
+        })
+
+    target_horses = []
+    for idx, row in enumerate([w_row, s_row, t_row]):
+        rk_label = f"{idx + 1}着"
+        target_horses.append({
+            'gate': row[1],
+            'name': row[2],
+            'finishRank': rk_label,
+            'tag': 'G1制覇・王道主役' if idx == 0 else ('G1好走・地力証明' if idx == 1 else '上位健闘・次戦注目'),
+            'badgeType': 'pickup',
+            'reason': f"通過順{row[8]}から上がり{row[9]}秒で{rk_label}入線。{row[10]}倍({row[11]}番人気)の評価に応える高いパフォーマンス。",
+            'nextTargetCondition': f"{race_meta['location']}・同等距離または次期王道G1戦線。",
+            'recommendedRace': '次走主要G1 / 有馬記念戦線',
+        })
+
+    return {
+        'raceId': r_id,
+        'raceName': full_name,
+        'englishName': race_meta.get('englishName', race_meta['name']),
+        'date': date_str,
+        'venue': race_meta['location'],
+        'course': race_meta['course'],
+        'weather': parsed_res['weather'],
+        'trackCondition': parsed_res['trackCondition'],
+        'cushionValue': existing_pred_race.get('cushionValue', '-') if existing_pred_race else '-',
+        'winningTime': w_row[6],
+        'winner': {
+            'name': w_row[2],
+            'gate': w_row[1],
+            'jockey': w_row[5],
+            'pop': w_row[11],
+            'odds': w_row[10],
+        },
+        'summary': summary,
+        'raceLevel': {
+            'rating': 5,
+            'label': 'S級（公式結果確定・即時解析）',
+            'comment': f"勝ち時計{w_row[6]}（{parsed_res['paceLabel']}）。上位馬の完成度・パフォーマンスともG1に相応しいハイレベルな一戦。"
+        },
+        'pace': {
+            'front1000m': parsed_res['front1000m'],
+            'back1000m': parsed_res['back1000m'],
+            'paceType': parsed_res['paceLabel'],
+            'lapTimes': parsed_res['lapTimes'],
+            'comment': f"{parsed_res['paceLabel']}で推移。勝ち馬{w_row[2]}は{w_row[8]}の隊列から上がり{w_row[9]}秒の脚を使って押し切り・差し切りを決めた。"
+        },
+        'trackBias': {
+            'courseCondition': f"{race_meta['location']}{race_meta['course']}（天候:{parsed_res['weather']} / 馬場:{parsed_res['trackCondition']}）。",
+            'advantage': f"{gate_bias} 3着内馬番は{top3_gates[0]}-{top3_gates[1]}-{top3_gates[2]}（4角通過 {w_row[8]} / {s_row[8]} / {t_row[8]}）。"
+        },
+        'nextRaceInsights': {
+            'targetHorses': target_horses,
+            'pedigreeInsights': f"勝ち馬{w_row[2]}の持続力と上がり{w_row[9]}秒の瞬発力が噛み合った決着。"
+        },
+        'horseReviews': horse_reviews,
+    }
+
 def check_and_update_finished_races(now=None):
-    """発走時刻を経過したG1レースの公式結果・払戻金・回顧レビューを自動検知して更新"""
-    now = now or datetime.datetime.now()
+    """発走時刻を経過したG1レースの公式結果・払戻金・回顧レビューをNetKeibaから自動取得して即時反映"""
+    now = now or now_jst()
     log("Checking for concluded G1 races to finalize results, payouts and race reviews...")
 
     try:
@@ -904,28 +1484,58 @@ def check_and_update_finished_races(now=None):
     except Exception:
         pred_data = {}
 
+    try:
+        with open(HORSE_JSON, 'r', encoding='utf-8') as f:
+            horse_db = json.load(f)
+    except Exception:
+        horse_db = {}
+
     updated = False
 
     for race in G1_SCHEDULE:
         r_id = race['id']
         race_dt = datetime.datetime.fromisoformat(race['date'])
 
-        # 発走時刻を経過しているか確認
+        # 発走時刻を経過しているか確認（JST基準）
         if now >= race_dt:
             needs_update = (r_id not in reviews_data or r_id not in payouts_data or r_id not in results_data)
             if needs_update:
-                log(f"Race {r_id} ({race['name']}) has concluded! Automatically fetching and processing official results and review...")
-                
-                # Fetch NetKeiba result
-                url = f"https://race.netkeiba.com/race/result.html?race_id={race['netkeiba_id']}"
+                log(f"Race {r_id} ({race['name']}) past post time ({race['date']} JST)! Fetching official results from NetKeiba...")
+                resolved_id, _ = resolve_netkeiba_id(race)
+                url = f"https://race.netkeiba.com/race/result.html?race_id={resolved_id}"
                 html = fetch_html(url)
-                
-                # If race results are present or already synthesized in results_data:
-                if r_id in results_data:
-                    log(f"Race {r_id} official finishing results verified ({len(results_data[r_id])} runners).")
-                    updated = True
+                existing_pred_race = pred_data.get('races', {}).get(r_id)
+                parsed_res = parse_netkeiba_result(html, race, existing_pred_race, horse_db)
 
-    # Check next upcoming race for activeRaceId
+                if parsed_res:
+                    results_data[r_id] = parsed_res['results']
+                    payouts_data[r_id] = parsed_res['payouts']
+                    reviews_data[r_id] = build_race_review(race, parsed_res, existing_pred_race)
+
+                    if existing_pred_race is not None:
+                        existing_pred_race['status'] = 'finished'
+                        existing_pred_race['oddsStatus'] = 'final'
+                        # Sync final result odds & confirmed weights back onto pre-race starters snapshot
+                        res_by_name = {row[2]: row for row in parsed_res['results']}
+                        for s in existing_pred_race.get('starters', []):
+                            r_row = res_by_name.get(s.get('horseName'))
+                            if r_row:
+                                if r_row[10] != '-':
+                                    s['odds'] = r_row[10]
+                                if isinstance(r_row[11], int) and r_row[11] < 99:
+                                    s['pop'] = r_row[11]
+                                if r_row[12] != '-' and r_row[12].isdigit():
+                                    s['confirmedWeight'] = int(r_row[12])
+                                    if r_row[13] != '-':
+                                        s['weightDiff'] = r_row[13]
+
+                    w = parsed_res['results'][0]
+                    log(f"🏆 Finalized Race {r_id} ({race['name']}): 1着 {w[1]}番 {w[2]} ({w[5]}, {w[6]}, {w[10]}倍) [{len(parsed_res['results'])} runners, {len(parsed_res['payouts'])} payouts]")
+                    updated = True
+                else:
+                    log(f"⏳ Official results/payouts for Race {r_id} ({race['name']}) not yet finalized on NetKeiba; will retry next cycle.")
+
+    # Check next upcoming race for activeRaceId (JST基準)
     upcoming = [r for r in G1_SCHEDULE if datetime.datetime.fromisoformat(r['date']) > now]
     if upcoming:
         next_race_id = upcoming[0]['id']
@@ -963,9 +1573,29 @@ def check_and_update_finished_races(now=None):
         log("No finished race updates required at this time.")
         return False
 
+def mirror_public_data():
+    """ブラウザがリロード不要で最新JSONを取得できるよう public/data/ に全データJSONをミラーリング"""
+    os.makedirs(PUBLIC_DATA_DIR, exist_ok=True)
+    copies = [
+        (PRED_JSON, 'prediction_data.json'),
+        (ENTRIES_JSON, 'entries_data.json'),
+        (PAYOUTS_JSON, 'payouts_data.json'),
+        (REVIEWS_JSON, 'race_reviews_data.json'),
+        (RESULTS_JSON, 'results_data.json'),
+    ]
+    for src_path, dst_name in copies:
+        if os.path.exists(src_path):
+            with open(src_path, 'r', encoding='utf-8') as rf:
+                content = rf.read()
+            with open(os.path.join(PUBLIC_DATA_DIR, dst_name), 'w', encoding='utf-8') as wf:
+                wf.write(content)
+    log(f"Mirrored {len(copies)} JSON feeds to public/data/.")
+
 def sync_all():
-    """index.html、src/main.jsを同期し、ViteでビルドしてGitへコミット＆プッシュ"""
+    """public/data、index.html、src/main.jsを同期し、Viteでビルドして変更があればGitへコミット＆プッシュ"""
     log("Running master synchronization across the codebase...")
+    mirror_public_data()
+
     gen_script = os.path.join(APP_DIR, 'scripts', 'build_clean_v11.py')
     if os.path.exists(gen_script):
         subprocess.run([sys.executable, gen_script], cwd=APP_DIR, check=True)
@@ -976,6 +1606,13 @@ def sync_all():
         log("Vite build succeeded!")
     else:
         log(f"Vite build error: {res.stderr}")
+        return
+
+    # Check if there are actual tracked/untracked changes before committing
+    st_res = subprocess.run(['git', 'status', '--porcelain'], cwd=APP_DIR, capture_output=True, text=True)
+    changed_files = [line for line in st_res.stdout.splitlines() if not line.endswith('scripts/update.log')]
+    if not changed_files:
+        log("No meaningful repository diff detected; skipping redundant commit/push.")
         return
 
     # Git commit & push
@@ -1015,7 +1652,7 @@ def main():
         return
 
     if len(sys.argv) > 1 and sys.argv[1] == '--daemon':
-        log("Daemon mode started. Checking every 1 hour...")
+        log("Daemon mode started. Checking every 15 minutes...")
         while True:
             try:
                 has_entries = check_and_update_entries()
@@ -1024,7 +1661,7 @@ def main():
                     sync_all()
             except Exception as e:
                 log(f"Unexpected error in daemon loop: {e}")
-            time.sleep(3600)
+            time.sleep(900)
     else:
         # One-shot check & sync
         has_entries = check_and_update_entries()
