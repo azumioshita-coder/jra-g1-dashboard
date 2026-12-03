@@ -969,6 +969,58 @@ def parse_shutuba(html, netkeiba_id=None):
 
     return starters, stage, odds_status, official_dt
 
+def fetch_shutuba_past_info(netkeiba_id):
+    """NetKeiba過去走付き出馬表(shutuba_past.html)から各馬の前走馬体重・父馬名を自動抽出"""
+    info = {}
+    url = f"https://race.netkeiba.com/race/shutuba_past.html?race_id={netkeiba_id}"
+    html = fetch_html(url)
+    if not html:
+        return info
+    rows = re.findall(r'<tr[^>]*class=\"HorseList[^\"]*\"[^>]*>([\s\S]*?)</tr>', html)
+    for r in rows:
+        nm = re.search(r'<div class=\"Horse02\"[^>]*>[\s\S]*?<a[^>]*>([^<]+)</a>', r)
+        if not nm:
+            continue
+        hname = nm.group(1).strip()
+        father_m = re.search(r'<div class=\"Horse01[^\"]*\">([^<]+)</div>', r)
+        past = re.search(r'<td class=\"Past[^\"]*\"[^>]*>([\s\S]*?)</td>', r)
+        wm = re.search(r'(\d{3})\([\+\-]?\d+\)', past.group(1)) if past else None
+        if not wm:
+            wm = re.search(r'(\d{3})\([\+\-]?\d+\)', r)
+        info[hname] = {
+            'lastRaceWeight': int(wm.group(1)) if wm else None,
+            'father': father_m.group(1).strip() if father_m else None
+        }
+    return info
+
+def fetch_post_training_weights(race_meta, horse_names):
+    """JRA公式発表(木曜夕方〜金曜)の調教後馬体重ニュースから各馬の調教後馬体重を自動抽出"""
+    weights = {}
+    if not race_meta or not horse_names:
+        return weights
+    race_kw = race_meta['name'].replace('ステークス', '').replace('ジュベナイルフィリーズ', '').replace('フューチュリティ', '')[:5]
+    headers = {'User-Agent': 'Mozilla/5.0'}
+    for list_url, domain in [('https://www.sanspo.com/race/', 'https://www.sanspo.com'), ('https://www.nikkansports.com/keiba/', '')]:
+        try:
+            req = urllib.request.Request(list_url, headers=headers)
+            html = urllib.request.urlopen(req, timeout=8).read().decode('utf-8', errors='replace')
+            links = re.findall(r'<a[^>]*href="([^"]+)"[^>]*>([\s\S]{0,180}?)</a>', html)
+            for href, txt in links:
+                clean = re.sub(r'<[^>]+>', ' ', txt).strip()
+                if race_kw in clean and '調教後馬体重' in clean:
+                    full_u = (domain + href) if href.startswith('/') else href
+                    art_html = urllib.request.urlopen(urllib.request.Request(full_u, headers=headers), timeout=8).read().decode('utf-8', errors='replace')
+                    plain = re.sub(r'<[^>]+>', ' ', art_html)
+                    for hn in horse_names:
+                        m = re.search(re.escape(hn) + r'[^\d]{0,30}(\d{3})\s*(?:キロ|kg)', plain)
+                        if m:
+                            weights[hn] = int(m.group(1))
+                    if weights:
+                        return weights
+        except Exception:
+            continue
+    return weights
+
 def check_and_update_entries():
     """今後のレースの出馬表（出馬予定 ➔ 出走馬確定 ➔ 枠順確定・リアルタイムオッズ・確定馬体重）を自動検知して更新"""
     try:
@@ -1055,10 +1107,13 @@ def check_and_update_entries():
                         
                         # Filter to only actual runners
                         existing_map = {p['horseName']: p for p in pred_starters}
+                        past_info_map = fetch_shutuba_past_info(resolved_id)
+                        post_train_weights = fetch_post_training_weights(race, [s['horseName'] for s in starters])
                         
                         new_pred_starters = []
                         for s in starters:
                             hname = s['horseName']
+                            p_meta = past_info_map.get(hname, {})
                             if hname in existing_map:
                                 ps = dict(existing_map[hname])
                                 ps['gate'] = s['gate']
@@ -1067,6 +1122,15 @@ def check_and_update_entries():
                                 ps['stable'] = s['stable']
                                 ps['sexAge'] = s['sexAge']
                                 ps['load'] = s['load']
+                                if p_meta.get('lastRaceWeight'):
+                                    ps['lastRaceWeight'] = p_meta['lastRaceWeight']
+                                if p_meta.get('father') and not ps.get('father'):
+                                    ps['father'] = p_meta['father']
+                                if hname in post_train_weights:
+                                    ps['trainingWeight'] = post_train_weights[hname]
+                                elif ps.get('trainingWeight') == 490 and r_id != '19':
+                                    # 未発表段階の旧プレースホルダ490kgを除去し、実発表までは前走馬体重を表示
+                                    ps.pop('trainingWeight', None)
                                 if s.get('odds'):
                                     if odds_status == 'estimated':
                                         ps['estimatedOdds'] = s['odds']
@@ -1090,6 +1154,12 @@ def check_and_update_entries():
                                     ps['concerns'] = HORSE_CONCERNS_DATABASE.get(hname, horse_db.get(hname, {}).get('concerns', ''))
                                 new_pred_starters.append(ps)
                             else:
+                                if p_meta.get('lastRaceWeight'):
+                                    s['lastRaceWeight'] = p_meta['lastRaceWeight']
+                                if p_meta.get('father'):
+                                    s['father'] = p_meta['father']
+                                if hname in post_train_weights:
+                                    s['trainingWeight'] = post_train_weights[hname]
                                 if s.get('odds') and odds_status == 'estimated':
                                     s['estimatedOdds'] = s['odds']
                                 if s.get('pop') and odds_status == 'estimated':
