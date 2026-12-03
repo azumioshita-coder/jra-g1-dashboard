@@ -20,6 +20,16 @@ import subprocess
 import urllib.request
 import urllib.error
 
+try:
+    from workout_camp_updater import enrich_race_workouts_and_camp
+except ImportError:
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from workout_camp_updater import enrich_race_workouts_and_camp
+    except ImportError:
+        def enrich_race_workouts_and_camp(*args, **kwargs):
+            return 0
+
 APP_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_DIR = os.path.join(APP_DIR, 'src')
 INDEX_HTML = os.path.join(APP_DIR, 'index.html')
@@ -231,6 +241,15 @@ JOCKEY_MAP = {
     '横山和': '横山和生',
     '戸崎': '戸崎圭太',
     '鮫島駿': '鮫島克駿',
+    '池添': '池添謙一',
+    '池添謙': '池添謙一',
+    '斎藤': '斎藤新',
+    '石川': '石川裕紀人',
+    '石川裕': '石川裕紀人',
+    '原優': '原優介',
+    '原': '原優介',
+    '田山': '田山旺佑',
+    '田山旺': '田山旺佑',
 }
 
 # Starter to authentic confirmed jockey override map
@@ -272,7 +291,9 @@ JOCKEY_BASE_SCORES = {
     '岩田望': 92, '岩田望来': 92, '西村淳': 91, '西村淳也': 91, '菅原明': 91, '菅原明良': 91,
     'ビュイック': 95, 'W.ビュイック': 95, 'マーカンド': 94, 'T.マーカンド': 94,
     '横山典': 91, '横山典弘': 91, '田口': 88, '田口貫太': 88, '三浦': 89, '三浦皇成': 89,
-    '荻野極': 86, '古川吉': 85, 'トーレス': 92, 'L.トーレス': 92, '丹内': 90, '丹内祐次': 90
+    '荻野極': 86, '古川吉': 85, 'トーレス': 92, 'L.トーレス': 92, '丹内': 90, '丹内祐次': 90,
+    '池添': 93, '池添謙一': 93, '横山和生': 93, '石川': 89, '石川裕紀人': 89,
+    '斎藤新': 89, '斎藤': 89, '原優介': 87, '田山旺佑': 84
 }
 
 TRAIN_BASE_SCORES = {'S': 97, 'A+': 95, 'A': 92, 'B+': 88, 'B': 84, 'C': 78}
@@ -364,9 +385,24 @@ def compute_contender_ranking(race_id, starters_list, horse_db_data, race_meta=N
         hname = s.get('horseName', '')
         h_info = horse_db_data.get(hname, {})
         
-        # 1. 調教評価 (Training: 20%)
+        # 1. 調教評価 (Training: 20%) — 一週前追い切り＋最終追い切り＋陣営トーン統合評価
         tr_grade = s.get('trainingGrade') or h_info.get('trainingGrade') or 'B'
-        tr_base = TRAIN_BASE_SCORES.get(tr_grade, 85)
+        tr_base = float(TRAIN_BASE_SCORES.get(tr_grade, 85))
+
+        w1_grade = (s.get('workoutOneWeek') or {}).get('grade')
+        wf_grade = (s.get('workoutFinal') or {}).get('grade')
+        if w1_grade and wf_grade:
+            s1 = TRAIN_BASE_SCORES.get(w1_grade, 85)
+            sf = TRAIN_BASE_SCORES.get(wf_grade, 85)
+            tr_base = tr_base * 0.5 + (sf * 0.6 + s1 * 0.4) * 0.5
+
+        camp_rating = (s.get('campComment') or {}).get('rating')
+        if camp_rating == 'S':
+            tr_base += 1.5
+        elif camp_rating == 'A+':
+            tr_base += 1.0
+        elif camp_rating == 'A':
+            tr_base += 0.5
         
         # 当日確定馬体重・増減補正
         wt_diff = s.get('weightDiff')
@@ -644,10 +680,20 @@ def compute_contender_ranking(race_id, starters_list, horse_db_data, race_meta=N
             item_entry['trainingWeight'] = s['trainingWeight']
         if s.get('lastRaceWeight'):
             item_entry['lastRaceWeight'] = s['lastRaceWeight']
+        if s.get('trainingGrade'):
+            item_entry['trainingGrade'] = s['trainingGrade']
+        if s.get('trainingCourse'):
+            item_entry['trainingCourse'] = s['trainingCourse']
+        if s.get('trainingTime'):
+            item_entry['trainingTime'] = s['trainingTime']
+        if s.get('trainingComment'):
+            item_entry['trainingComment'] = s['trainingComment']
         if 'workoutOneWeek' in s:
             item_entry['workoutOneWeek'] = s['workoutOneWeek']
         if 'workoutFinal' in s:
             item_entry['workoutFinal'] = s['workoutFinal']
+        if 'campComment' in s:
+            item_entry['campComment'] = s['campComment']
             
         items.append(item_entry)
         
@@ -775,6 +821,7 @@ def update_all_contender_rankings(pred_data, horse_db):
         starters = r_data.get('starters', [])
         if starters and len(starters) >= 5:
             race_meta = schedule_map.get(str(r_id))
+            enrich_race_workouts_and_camp(r_id, race_meta, starters, horse_db)
             new_ranking = compute_contender_ranking(r_id, starters, horse_db, race_meta)
             r_data['contenderRanking'] = new_ranking
             if str(r_id) == active_id:
@@ -1068,7 +1115,12 @@ def check_and_update_entries():
                         else:
                             pred_data['races'][r_id]['starters'] = sorted(new_pred_starters, key=lambda x: x['horseName'])
 
-                        # Recalculate Contender Ranking whenever starters, gates, weights or odds are updated
+                        # Enrich 1-week/final workouts & trainer/jockey camp comments from vetted DB & live news
+                        wc_count = enrich_race_workouts_and_camp(r_id, race, pred_data['races'][r_id]['starters'], horse_db)
+                        if wc_count:
+                            log(f"Enriched 1-week/final workouts & camp comments for Race {r_id} ({wc_count} horses)")
+
+                        # Recalculate Contender Ranking whenever starters, gates, weights, workouts or camp comments are updated
                         new_ranking = compute_contender_ranking(r_id, pred_data['races'][r_id]['starters'], horse_db, race)
                         pred_data['races'][r_id]['contenderRanking'] = new_ranking
 

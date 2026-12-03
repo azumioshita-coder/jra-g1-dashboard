@@ -28,6 +28,7 @@ on:
       - main
     paths:
       - 'scripts/auto_update_system.py'
+      - 'scripts/workout_camp_updater.py'
 
 permissions:
   contents: write

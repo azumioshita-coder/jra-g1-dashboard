@@ -114170,76 +114170,53 @@ function hydratePayouts(race) {
           <!-- 2. JRA-VAN公式 フォトパドック (馬体写真＆前走比較) -->
           ${paddocksHtml}
 
-          <!-- 2.5 調教追い切りセクション（一週前 ＆ 最終追い切り） -->
+          <!-- 2.5 調教追い切り（一週前 ＆ 最終）＆ 陣営評価コメント -->
           ${(() => {
             let wo = horse.workouts;
-            if (!wo && typeof PREDICTION_DATA !== 'undefined') {
-              const starters = (typeof getActivePredictionStarters === 'function') 
-                ? getActivePredictionStarters() 
+            let campObj = horse.campComment || null;
+            let targetRaceName = (wo && wo.race) ? wo.race : '';
+
+            if (typeof PREDICTION_DATA !== 'undefined') {
+              let matched = null;
+              const starters = (typeof getActivePredictionStarters === 'function')
+                ? getActivePredictionStarters()
                 : ((PREDICTION_DATA.starters) || []);
-              const matched = starters.find(s => s.horseName === horse.name || horse.name.includes(s.horseName));
-              if (matched && (matched.workoutOneWeek || matched.workoutFinal)) {
-                wo = {
-                  race: 'ジャパンカップ(G1)',
-                  oneWeekPrior: matched.workoutOneWeek,
-                  final: matched.workoutFinal
-                };
+              matched = starters.find(s => s.horseName === horse.name || horse.name.includes(s.horseName));
+              if (matched) {
+                const curRaceObj = (typeof G1_RACES !== 'undefined') ? G1_RACES.find(r => r.id === currentPredictionRaceId) : null;
+                if (!targetRaceName) targetRaceName = curRaceObj ? `${curRaceObj.name}(G1)` : '対象G1';
+              } else if (PREDICTION_DATA.races) {
+                const rIds = Object.keys(PREDICTION_DATA.races).sort((a, b) => Number(b) - Number(a));
+                for (const rid of rIds) {
+                  const rs = PREDICTION_DATA.races[rid].starters || [];
+                  const f = rs.find(s => s.horseName === horse.name || horse.name.includes(s.horseName));
+                  if (f && (f.workoutOneWeek || f.workoutFinal || f.campComment)) {
+                    matched = f;
+                    const rObj = (typeof G1_RACES !== 'undefined') ? G1_RACES.find(r => r.id === rid) : null;
+                    if (!targetRaceName) targetRaceName = rObj ? `${rObj.name}(G1)` : 'G1';
+                    break;
+                  }
+                }
+              }
+              if (matched) {
+                if (!wo && (matched.workoutOneWeek || matched.workoutFinal)) {
+                  wo = { race: targetRaceName, oneWeekPrior: matched.workoutOneWeek, final: matched.workoutFinal };
+                }
+                if (!campObj && matched.campComment) campObj = matched.campComment;
               }
             }
-            if (!wo || (!wo.oneWeekPrior && !wo.final)) return '';
-            const wOne = wo.oneWeekPrior;
-            const wFinal = wo.final;
+
+            if ((!wo || (!wo.oneWeekPrior && !wo.final)) && !campObj) return '';
+            const wOne = wo ? wo.oneWeekPrior : null;
+            const wFinal = wo ? wo.final : null;
             return `
               <div class="hd-section-box" style="margin-top: 24px;">
                 <div class="hd-section-title" style="display: flex; justify-content: space-between; align-items: center;">
-                  <span>🏃 直近G1調教・追い切りタイム（一週前 ＆ 最終追い切り）</span>
-                  <span style="font-size: 11px; color: #38bdf8; font-weight: normal;">対象: ${wo.race || '次走'}</span>
+                  <span>🏃 直近G1調教・追い切りタイム ＆ 陣営コメント</span>
+                  <span style="font-size: 11px; color: #38bdf8; font-weight: normal;">対象: ${targetRaceName || '次走'}</span>
                 </div>
-                <div class="nh-workout-cards-grid" style="margin-top: 12px;">
-                  ${wOne ? `
-                    <div class="nh-workout-card oneweek">
-                      <div class="nh-workout-card-head">
-                        <span class="nh-workout-type-tag oneweek">【一週前追い切り】</span>
-                        <span class="nh-workout-date">📅 ${wOne.date}</span>
-                        <span class="nh-workout-grade-badge grade-${wOne.grade}">【${wOne.grade}】</span>
-                      </div>
-                      <div class="nh-workout-meta-row">
-                        <span>🏟️ ${wOne.course}</span>
-                        <span>🏇 ${wOne.jockey}</span>
-                        <span class="nh-workout-state-pill">${wOne.state}</span>
-                      </div>
-                      <div class="nh-workout-time-row">
-                        <span class="nh-time-label">⏱️ 計時:</span>
-                        <span class="nh-time-val">${wOne.time}</span>
-                      </div>
-                      <div class="nh-workout-comment">
-                        ${wOne.comment}
-                      </div>
-                    </div>
-                  ` : ''}
-
-                  ${wFinal ? `
-                    <div class="nh-workout-card final">
-                      <div class="nh-workout-card-head">
-                        <span class="nh-workout-type-tag final">【最終追い切り】</span>
-                        <span class="nh-workout-date">📅 ${wFinal.date}</span>
-                        <span class="nh-workout-grade-badge grade-${wFinal.grade}">【${wFinal.grade}】</span>
-                      </div>
-                      <div class="nh-workout-meta-row">
-                        <span>🏟️ ${wFinal.course}</span>
-                        <span>🏇 ${wFinal.jockey}</span>
-                        <span class="nh-workout-state-pill">${wFinal.state}</span>
-                      </div>
-                      <div class="nh-workout-time-row">
-                        <span class="nh-time-label">⏱️ 計時:</span>
-                        <span class="nh-time-val">${wFinal.time}</span>
-                      </div>
-                      <div class="nh-workout-comment">
-                        ${wFinal.comment}
-                      </div>
-                    </div>
-                  ` : ''}
-                </div>
+                ${buildWorkoutCardsHtml(wOne, wFinal, '栗東・美浦トレセン（公式計時）')}
+                ${buildCampCommentHtml(campObj)}
               </div>
             `;
           })()}
@@ -115592,6 +115569,91 @@ function hydratePayouts(race) {
         }
       }
 
+      function buildWorkoutCardsHtml(wOne, wFinal, sourceBadgeText = '栗東・美浦トレセン ＆ 当該競馬場（公式計時）') {
+        if (!wOne && !wFinal) return '';
+        return `
+          <div class="nh-workout-section">
+            <div class="nh-workout-header">
+              <span>🏃 調教追い切りタイム（一週前 ＆ 最終）</span>
+              <span class="nh-workout-source-badge">${sourceBadgeText}</span>
+            </div>
+            <div class="nh-workout-cards-grid">
+              ${wOne ? `
+                <div class="nh-workout-card oneweek">
+                  <div class="nh-workout-card-head">
+                    <span class="nh-workout-type-tag oneweek">【一週前追い切り】</span>
+                    <span class="nh-workout-date">📅 ${wOne.date}</span>
+                    <span class="nh-workout-grade-badge grade-${wOne.grade}">【${wOne.grade}】</span>
+                  </div>
+                  <div class="nh-workout-meta-row">
+                    <span>🏟️ ${wOne.course}</span>
+                    <span>🏇 ${wOne.jockey}</span>
+                    <span class="nh-workout-state-pill">${wOne.state}</span>
+                  </div>
+                  <div class="nh-workout-time-row">
+                    <span class="nh-time-label">⏱️ 計時:</span>
+                    <span class="nh-time-val">${wOne.time}</span>
+                  </div>
+                  <div class="nh-workout-comment">
+                    ${wOne.comment}
+                  </div>
+                </div>
+              ` : ''}
+
+              ${wFinal ? `
+                <div class="nh-workout-card final">
+                  <div class="nh-workout-card-head">
+                    <span class="nh-workout-type-tag final">【最終追い切り】</span>
+                    <span class="nh-workout-date">📅 ${wFinal.date}</span>
+                    <span class="nh-workout-grade-badge grade-${wFinal.grade}">【${wFinal.grade}】</span>
+                  </div>
+                  <div class="nh-workout-meta-row">
+                    <span>🏟️ ${wFinal.course}</span>
+                    <span>🏇 ${wFinal.jockey}</span>
+                    <span class="nh-workout-state-pill">${wFinal.state}</span>
+                  </div>
+                  <div class="nh-workout-time-row">
+                    <span class="nh-time-label">⏱️ 計時:</span>
+                    <span class="nh-time-val">${wFinal.time}</span>
+                  </div>
+                  <div class="nh-workout-comment">
+                    ${wFinal.comment}
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+        `;
+      }
+
+      function buildCampCommentHtml(camp) {
+        if (!camp || (!camp.trainerComment && !camp.jockeyComment)) return '';
+        const rating = camp.rating || 'A';
+        const label = camp.confidenceLabel || '順調・状態キープ';
+        return `
+          <div class="camp-comment-section">
+            <div class="camp-comment-header">
+              <span>🎙️ 陣営評価・コメント（調教師 ＆ 騎手）</span>
+              <span class="camp-rating-pill grade-${rating}">陣営評価【${rating}】 ${label}</span>
+            </div>
+            <div class="camp-comment-grid">
+              ${camp.trainerComment ? `
+                <div class="camp-comment-card trainer">
+                  <div class="camp-role-label">👔 <span>調教師:</span> <strong>${camp.trainer || '厩舎'}</strong></div>
+                  <div class="camp-quote-text">${camp.trainerComment}</div>
+                </div>
+              ` : ''}
+              ${camp.jockeyComment ? `
+                <div class="camp-comment-card jockey">
+                  <div class="camp-role-label">🏇 <span>騎手:</span> <strong>${camp.jockey || '鞍上'}</strong></div>
+                  <div class="camp-quote-text">${camp.jockeyComment}</div>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+        `;
+      }
+
       let currentRankingSort = 'composite';
 
       function renderContenderRanking() {
@@ -115725,9 +115787,27 @@ function hydratePayouts(race) {
                 </div>
               </div>
 
+              ${(h.workoutOneWeek || h.workoutFinal) ? `
+                <div class="podium-workout-strip">
+                  ${h.workoutOneWeek ? `<span class="podium-wo-chip">🏃 1週前【${h.workoutOneWeek.grade}】</span>` : ''}
+                  ${h.workoutFinal ? `<span class="podium-wo-chip final">🔥 最終追【${h.workoutFinal.grade}】</span>` : ''}
+                  ${h.campComment && h.campComment.rating ? `<span class="podium-wo-chip" style="border-color: rgba(245,158,11,0.4); color: #fcd34d;">🎙️ 陣営【${h.campComment.rating}】</span>` : ''}
+                </div>
+              ` : ''}
+
               <div class="podium-analysis-box">
                 ${h.strengths}
               </div>
+
+              ${h.campComment && (h.campComment.trainerComment || h.campComment.jockeyComment) ? `
+                <div class="podium-camp-box">
+                  <div class="podium-camp-box-head">
+                    <span>🎙️ 陣営コメント (${h.campComment.trainer || h.stable})</span>
+                    <span>${h.campComment.confidenceLabel || ''}</span>
+                  </div>
+                  <div>${h.campComment.trainerComment || h.campComment.jockeyComment}</div>
+                </div>
+              ` : ''}
 
               <div class="podium-concerns-box">
                 ⚠️ 死角・懸念材料: ${h.concerns}
@@ -115836,6 +115916,12 @@ function hydratePayouts(race) {
                     </div>
                   </div>
 
+                  <!-- 追い切りタイム（一週前 ＆ 最終） -->
+                  ${buildWorkoutCardsHtml(h.workoutOneWeek, h.workoutFinal, `${raceLocDisp}・トレセン（公式計時）`)}
+
+                  <!-- 陣営評価・コメント（調教師 ＆ 騎手） -->
+                  ${buildCampCommentHtml(h.campComment)}
+
                   <!-- 下部アクションバー: 印割当 & 競走馬詳細リンク -->
                   <div class="drawer-action-bar">
                     <div class="drawer-marks-group">
@@ -115864,7 +115950,7 @@ function hydratePayouts(race) {
               <div class="ranking-title-group">
                 <div style="display: flex; align-items: center; gap: 6px;">
                   <span style="font-size: 11px; font-weight: 700; color: var(--gold); background: rgba(245, 158, 11, 0.15); border: 1px solid rgba(245, 158, 11, 0.3); padding: 2px 8px; border-radius: 4px;">AI×データ多変量解析</span>
-                  <span style="font-size: 11px; color: var(--text-muted);">全18頭 徹底スコアリング</span>
+                  <span style="font-size: 11px; color: var(--text-muted);">全${list.length}頭 徹底スコアリング</span>
                 </div>
                 <h2>🏆 ${raceNameDisp} 好走期待度ランキング</h2>
                 <div class="ranking-subtitle">
@@ -115908,7 +115994,7 @@ function hydratePayouts(race) {
             <div class="ranking-table-container">
               <div class="ranking-table-header">
                 <div style="display: flex; align-items: center; gap: 8px;">
-                  <span>4位〜18位 好走期待度一覧（クリックで詳細閲覧）</span>
+                  <span>4位〜${list.length}位 好走期待度一覧（クリックで詳細閲覧）</span>
                   <button class="btn-ranking-toggle-all" onclick="toggleAllRankingDrawers();" id="btn-toggle-all-ranking">全て展開 ▾</button>
                 </div>
                 <span style="font-size: 11px; color: var(--text-muted);">総合スコア / 100点満点</span>
@@ -116314,65 +116400,9 @@ function hydratePayouts(race) {
                     ` : ''}
                   </div>
 
-                  <!-- 1.5 調教追い切りタイム（一週前 ＆ 最終追い切り） -->
-                  ${(() => {
-                    const wOne = s.workoutOneWeek;
-                    const wFinal = s.workoutFinal;
-                    if (!wOne && !wFinal) return '';
-                    return `
-                      <div class="nh-workout-section">
-                        <div class="nh-workout-header">
-                          <span>🏃 調教追い切りタイム（一週前 ＆ 最終）</span>
-                          <span class="nh-workout-source-badge">栗東・美浦トレセン ＆ 東京競馬場（公式計時）</span>
-                        </div>
-                        <div class="nh-workout-cards-grid">
-                          ${wOne ? `
-                            <div class="nh-workout-card oneweek">
-                              <div class="nh-workout-card-head">
-                                <span class="nh-workout-type-tag oneweek">【一週前追い切り】</span>
-                                <span class="nh-workout-date">📅 ${wOne.date}</span>
-                                <span class="nh-workout-grade-badge grade-${wOne.grade}">【${wOne.grade}】</span>
-                              </div>
-                              <div class="nh-workout-meta-row">
-                                <span>🏟️ ${wOne.course}</span>
-                                <span>🏇 ${wOne.jockey}</span>
-                                <span class="nh-workout-state-pill">${wOne.state}</span>
-                              </div>
-                              <div class="nh-workout-time-row">
-                                <span class="nh-time-label">⏱️ 計時:</span>
-                                <span class="nh-time-val">${wOne.time}</span>
-                              </div>
-                              <div class="nh-workout-comment">
-                                ${wOne.comment}
-                              </div>
-                            </div>
-                          ` : ''}
-
-                          ${wFinal ? `
-                            <div class="nh-workout-card final">
-                              <div class="nh-workout-card-head">
-                                <span class="nh-workout-type-tag final">【最終追い切り】</span>
-                                <span class="nh-workout-date">📅 ${wFinal.date}</span>
-                                <span class="nh-workout-grade-badge grade-${wFinal.grade}">【${wFinal.grade}】</span>
-                              </div>
-                              <div class="nh-workout-meta-row">
-                                <span>🏟️ ${wFinal.course}</span>
-                                <span>🏇 ${wFinal.jockey}</span>
-                                <span class="nh-workout-state-pill">${wFinal.state}</span>
-                              </div>
-                              <div class="nh-workout-time-row">
-                                <span class="nh-time-label">⏱️ 計時:</span>
-                                <span class="nh-time-val">${wFinal.time}</span>
-                              </div>
-                              <div class="nh-workout-comment">
-                                ${wFinal.comment}
-                              </div>
-                            </div>
-                          ` : ''}
-                        </div>
-                      </div>
-                    `;
-                  })()}
+                  <!-- 1.5 調教追い切りタイム（一週前 ＆ 最終追い切り）＋ 陣営評価コメント -->
+                  ${buildWorkoutCardsHtml(s.workoutOneWeek, s.workoutFinal, `${raceObj ? raceObj.location : '栗東・美浦'}トレセン・開催場（公式計時）`)}
+                  ${buildCampCommentHtml(s.campComment)}
 
                   <!-- 2. マルチソース調教評価（YouTube / Xトラックマン / 競馬専門紙） -->
                   ${(() => {
