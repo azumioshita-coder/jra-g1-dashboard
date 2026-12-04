@@ -889,7 +889,7 @@ export const ENTRIES_DATA = {
       "horseName": "サルーミアモール",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "加藤士",
+      "jockey": "幸英明",
       "stable": "加藤士 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -944,7 +944,7 @@ export const ENTRIES_DATA = {
       "horseName": "タプティ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "小沢",
+      "jockey": "岡田",
       "stable": "岡田稲男 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -999,7 +999,7 @@ export const ENTRIES_DATA = {
       "horseName": "フェリチタ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "鈴木孝",
+      "jockey": "キング",
       "stable": "鈴木孝 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1010,7 +1010,7 @@ export const ENTRIES_DATA = {
       "horseName": "プリンキピッサ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "高野",
+      "jockey": "田口貫太",
       "stable": "高野 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1043,7 +1043,7 @@ export const ENTRIES_DATA = {
       "horseName": "ラムラベイ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "東田",
+      "jockey": "松若",
       "stable": "東田 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1054,7 +1054,7 @@ export const ENTRIES_DATA = {
       "horseName": "リサナウト",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "黒岩",
+      "jockey": "坂井瑠星",
       "stable": "黒岩 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
