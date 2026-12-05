@@ -5684,8 +5684,8 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "斎藤新",
           "stable": "高木登 (美浦)",
-          "odds": "29.2",
-          "pop": 9,
+          "odds": "39.9",
+          "pop": 10,
           "confirmedWeight": null,
           "weightDiff": null,
           "concerns": "G1のトップクラス相手では決め手比べでワンパンチ見劣るため、1番枠から砂を被って怯まずインで脚を溜められるかが条件。",
@@ -5724,7 +5724,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 510,
           "father": "マクフィ",
-          "placeOdds": "4.4 - 7.4"
+          "placeOdds": "4.8 - 8.7"
         },
         {
           "waku": 1,
@@ -5734,8 +5734,8 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "荻野極",
           "stable": "今野貞一 (栗東)",
-          "odds": "33.2",
-          "pop": 10,
+          "odds": "36.4",
+          "pop": 9,
           "confirmedWeight": null,
           "weightDiff": null,
           "concerns": "中間の追い切り内容が全体的に軽めで、古馬ダートG1の最高峰メンバーを相手に一変までの迫力はやや物足りない。",
@@ -5774,7 +5774,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 536,
           "father": "アジアエクスプレス",
-          "placeOdds": "6.0 - 10.1"
+          "placeOdds": "4.4 - 7.9"
         },
         {
           "waku": 2,
@@ -5784,8 +5784,8 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "池添謙一",
           "stable": "岡田稲男 (栗東)",
-          "odds": "79.9",
-          "pop": 13,
+          "odds": "80.6",
+          "pop": 14,
           "confirmedWeight": null,
           "weightDiff": null,
           "concerns": "JRA牡馬の一線級相手では力量面で一歩譲る上、ゲート難が課題。内枠3番で出遅れるとリカバリーが厳しくなる。",
@@ -5824,7 +5824,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 493,
           "father": "サンダースノー",
-          "placeOdds": "10.3 - 17.7"
+          "placeOdds": "10.9 - 20.1"
         },
         {
           "waku": 2,
@@ -5834,7 +5834,7 @@ export const PREDICTION_DATA = {
           "load": 57,
           "jockey": "C.ルメール",
           "stable": "吉村圭司 (栗東)",
-          "odds": "26.1",
+          "odds": "24.2",
           "pop": 7,
           "confirmedWeight": null,
           "weightDiff": null,
@@ -5874,7 +5874,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 521,
           "father": "パイロ",
-          "placeOdds": "4.0 - 6.7"
+          "placeOdds": "4.8 - 8.6"
         },
         {
           "waku": 3,
@@ -5884,7 +5884,7 @@ export const PREDICTION_DATA = {
           "load": 57,
           "jockey": "C.デムーロ",
           "stable": "野中賢二 (栗東)",
-          "odds": "6.9",
+          "odds": "6.8",
           "pop": 3,
           "confirmedWeight": null,
           "weightDiff": null,
@@ -5924,7 +5924,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 516,
           "father": "ルヴァンスレーヴ",
-          "placeOdds": "2.0 - 3.2"
+          "placeOdds": "2.1 - 3.5"
         },
         {
           "waku": 3,
@@ -5934,7 +5934,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "田山旺佑",
           "stable": "新谷功一 (栗東)",
-          "odds": "160.2",
+          "odds": "143.8",
           "pop": 16,
           "confirmedWeight": null,
           "weightDiff": null,
@@ -5974,7 +5974,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 514,
           "father": "ドレフォン",
-          "placeOdds": "23.2 - 39.8"
+          "placeOdds": "30.5 - 56.4"
         },
         {
           "waku": 4,
@@ -5984,7 +5984,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "三浦皇成",
           "stable": "松永幹夫 (栗東)",
-          "odds": "45.1",
+          "odds": "48.6",
           "pop": 11,
           "confirmedWeight": null,
           "weightDiff": null,
@@ -6024,7 +6024,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 538,
           "father": "マジェスティックウォリアー",
-          "placeOdds": "5.9 - 9.9"
+          "placeOdds": "6.3 - 11.4"
         },
         {
           "waku": 4,
@@ -6034,7 +6034,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "武豊",
           "stable": "黒岩陽一 (美浦)",
-          "odds": "11.4",
+          "odds": "16.2",
           "pop": 6,
           "confirmedWeight": null,
           "weightDiff": null,
@@ -6074,7 +6074,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 482,
           "father": "ヘニーヒューズ",
-          "placeOdds": "6.3 - 10.6"
+          "placeOdds": "6.2 - 11.3"
         },
         {
           "waku": 5,
@@ -6084,7 +6084,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "原優介",
           "stable": "高木登 (美浦)",
-          "odds": "143.3",
+          "odds": "128.1",
           "pop": 15,
           "confirmedWeight": null,
           "weightDiff": null,
@@ -6124,7 +6124,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 512,
           "father": "イスラボニータ",
-          "placeOdds": "11.1 - 19"
+          "placeOdds": "15.2 - 28"
         },
         {
           "waku": 5,
@@ -6134,7 +6134,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "横山和生",
           "stable": "四位洋文 (栗東)",
-          "odds": "11.2",
+          "odds": "10.9",
           "pop": 5,
           "confirmedWeight": null,
           "weightDiff": null,
@@ -6174,7 +6174,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 502,
           "father": "リオンディーズ",
-          "placeOdds": "2.2 - 3.5"
+          "placeOdds": "2.4 - 4.1"
         },
         {
           "waku": 6,
@@ -6184,7 +6184,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "戸崎圭太",
           "stable": "田中博康 (美浦)",
-          "odds": "2.3",
+          "odds": "2.2",
           "pop": 1,
           "confirmedWeight": null,
           "weightDiff": null,
@@ -6224,7 +6224,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 552,
           "father": "ドレフォン",
-          "placeOdds": "1.2 - 1.5"
+          "placeOdds": "1.1 - 1.3"
         },
         {
           "waku": 6,
@@ -6234,8 +6234,8 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "川田将雅",
           "stable": "高木登 (美浦)",
-          "odds": "7.9",
-          "placeOdds": "1.5 - 2",
+          "odds": "8.2",
+          "placeOdds": "1.7 - 2.8",
           "pop": 4,
           "trainingGrade": "A",
           "trainingCourse": "美浦W",
@@ -6285,7 +6285,7 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "坂井瑠星",
           "stable": "大久保龍 (栗東)",
-          "odds": "5.6",
+          "odds": "5.8",
           "pop": 2,
           "confirmedWeight": null,
           "weightDiff": null,
@@ -6325,7 +6325,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 484,
           "father": "キズナ",
-          "placeOdds": "1.9 - 3"
+          "placeOdds": "1.5 - 2.4"
         },
         {
           "waku": 7,
@@ -6335,8 +6335,8 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "岩田望来",
           "stable": "大久保龍 (栗東)",
-          "odds": "89.5",
-          "pop": 14,
+          "odds": "74.9",
+          "pop": 13,
           "confirmedWeight": null,
           "weightDiff": null,
           "concerns": "7枠14番の外枠に入った上、近走の決定力不足。展開が向いて消耗戦になり内を突けるかどうか。",
@@ -6375,7 +6375,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 486,
           "father": "キズナ",
-          "placeOdds": "7.1 - 12.1"
+          "placeOdds": "10.0 - 18.3"
         },
         {
           "waku": 8,
@@ -6385,7 +6385,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "石川裕紀人",
           "stable": "手塚貴徳 (美浦)",
-          "odds": "71.2",
+          "odds": "58.9",
           "pop": 12,
           "confirmedWeight": null,
           "weightDiff": null,
@@ -6425,7 +6425,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 508,
           "father": "ルヴァンスレーヴ",
-          "placeOdds": "6.8 - 11.5"
+          "placeOdds": "8.4 - 15.3"
         },
         {
           "waku": 8,
@@ -6435,7 +6435,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "松山弘平",
           "stable": "池江泰寿 (栗東)",
-          "odds": "28.6",
+          "odds": "27.6",
           "pop": 8,
           "confirmedWeight": null,
           "weightDiff": null,
@@ -6475,7 +6475,7 @@ export const PREDICTION_DATA = {
           },
           "lastRaceWeight": 518,
           "father": "レイデオロ",
-          "placeOdds": "5.1 - 8.6"
+          "placeOdds": "3.8 - 6.8"
         }
       ],
       "occultSigns": [
@@ -6506,7 +6506,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "戸崎圭太",
           "stable": "田中博康 (美浦)",
-          "odds": "2.3",
+          "odds": "2.2",
           "pop": 1,
           "scores": {
             "training": 98,
@@ -6574,7 +6574,7 @@ export const PREDICTION_DATA = {
           "load": 57,
           "jockey": "C.デムーロ",
           "stable": "野中賢二 (栗東)",
-          "odds": "6.9",
+          "odds": "6.8",
           "pop": 3,
           "scores": {
             "training": 96,
@@ -6642,7 +6642,7 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "坂井瑠星",
           "stable": "大久保龍 (栗東)",
-          "odds": "5.6",
+          "odds": "5.8",
           "pop": 2,
           "scores": {
             "training": 96,
@@ -6710,7 +6710,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "横山和生",
           "stable": "四位洋文 (栗東)",
-          "odds": "11.2",
+          "odds": "10.9",
           "pop": 5,
           "scores": {
             "training": 99,
@@ -6778,7 +6778,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "川田将雅",
           "stable": "高木登 (美浦)",
-          "odds": "7.9",
+          "odds": "8.2",
           "pop": 4,
           "scores": {
             "training": 92,
@@ -6846,7 +6846,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "松山弘平",
           "stable": "池江泰寿 (栗東)",
-          "odds": "28.6",
+          "odds": "27.6",
           "pop": 8,
           "scores": {
             "training": 98,
@@ -6914,26 +6914,26 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "武豊",
           "stable": "黒岩陽一 (美浦)",
-          "odds": "11.4",
+          "odds": "16.2",
           "pop": 6,
           "scores": {
             "training": 89,
             "jockey": 96,
             "course": 92,
-            "distance": 92,
-            "prevRace": 91,
+            "distance": 88,
+            "prevRace": 88,
             "pedigree": 89
           },
           "factors": {
             "workout": 89,
             "jockey": 96,
             "course": 92,
-            "distance": 92,
-            "lastRace": 91,
+            "distance": 88,
+            "lastRace": 88,
             "pedigree": 89
           },
-          "compositeScore": 91.6,
-          "totalScore": 91.6,
+          "compositeScore": 90.5,
+          "totalScore": 90.5,
           "stars": "★★★★☆",
           "strengths": "【調教B+・名手武豊騎手との新コンビ】1週前W11.7秒・最終も全体81.0秒と入念に乗り込まれ立て直し完了。4枠8番の真ん中枠から距離延長で新味発揮。",
           "comment": "【調教B+・名手武豊騎手との新コンビ】1週前W11.7秒・最終も全体81.0秒と入念に乗り込まれ立て直し完了。4枠8番の真ん中枠から距離延長で新味発揮。",
@@ -6975,74 +6975,6 @@ export const PREDICTION_DATA = {
           "gradeTag": "伏兵一考"
         },
         {
-          "gate": 1,
-          "waku": 1,
-          "horseName": "ヴァルツァーシャル",
-          "sexAge": "牡7",
-          "load": 58,
-          "jockey": "斎藤新",
-          "stable": "高木登 (美浦)",
-          "odds": "29.2",
-          "pop": 9,
-          "scores": {
-            "training": 92,
-            "jockey": 89,
-            "course": 93,
-            "distance": 88,
-            "prevRace": 92,
-            "pedigree": 89
-          },
-          "factors": {
-            "workout": 92,
-            "jockey": 89,
-            "course": 93,
-            "distance": 88,
-            "lastRace": 92,
-            "pedigree": 89
-          },
-          "compositeScore": 90.5,
-          "totalScore": 90.5,
-          "stars": "★★★★☆",
-          "strengths": "【調教A・坂路12.1秒＆絶好の最内1番枠】夏から使われつつ全く疲れを見せず最終は自己流の鋭い伸び。東京V実績ある左回り×イン経済コースで展開がハマれば。",
-          "comment": "【調教A・坂路12.1秒＆絶好の最内1番枠】夏から使われつつ全く疲れを見せず最終は自己流の鋭い伸び。東京V実績ある左回り×イン経済コースで展開がハマれば。",
-          "concerns": "G1のトップクラス相手では決め手比べでワンパンチ見劣るため、1番枠から砂を被って怯まずインで脚を溜められるかが条件。",
-          "lastRaceWeight": 510,
-          "trainingGrade": "A",
-          "trainingCourse": "美浦坂路",
-          "trainingTime": "53.2 - 38.7 - 25.0 - 12.1 (馬なり)",
-          "trainingComment": "【調教A・坂路終い12.1秒の一直線加速】1週前に坂路53.9-12.5併せ同入、最終は坂路単走で1週前を上回る53.2-12.1を馬なりマーク。7歳でも衰え知らずで最内1番枠から一発を狙う。",
-          "workoutOneWeek": {
-            "date": "11/26(水)",
-            "course": "美浦坂路 (良)",
-            "jockey": "助手",
-            "time": "53.9 - 39.6 - 25.7 - 12.5",
-            "state": "馬なり・併せ同入",
-            "grade": "B+",
-            "comment": "美浦坂路で無理なくリズム重視の併せ馬。12.5秒でスムーズに登坂し、連戦の疲れを見せない安定感。"
-          },
-          "workoutFinal": {
-            "date": "12/02(水)",
-            "course": "美浦坂路 (良)",
-            "jockey": "助手",
-            "time": "53.2 - 38.7 - 25.0 - 12.1",
-            "state": "馬なり・単走",
-            "grade": "A",
-            "comment": "真一文字に坂路を駆け上がり余力残しのままラスト12.1秒の加速ラップ。好調キープかつ左回り得意な1枠1番を活かす態勢。"
-          },
-          "campComment": {
-            "rating": "A",
-            "confidenceLabel": "好調維持・内枠ロスなく一発",
-            "trainer": "高木登 調教師",
-            "trainerComment": "「夏場からコンスタントに使っていて疲れをケアしながらですが順調そのもの。最終の坂路も軽快な加速で状態は引き続き良好。左回りは得意だし展開ひとつで上位食い込みを狙いたい」",
-            "jockey": "斎藤新 騎手",
-            "jockeyComment": "「手応えも悪くなく順調に調整できた。最内1番枠を引けたのでロスなく立ち回って直線の末脚に賭けたい」"
-          },
-          "rank": 8,
-          "recommendedMark": "-",
-          "grade": "A",
-          "gradeTag": "伏兵一考"
-        },
-        {
           "gate": 4,
           "waku": 2,
           "horseName": "パイロマンサー",
@@ -7050,7 +6982,7 @@ export const PREDICTION_DATA = {
           "load": 57,
           "jockey": "C.ルメール",
           "stable": "吉村圭司 (栗東)",
-          "odds": "26.1",
+          "odds": "24.2",
           "pop": 7,
           "scores": {
             "training": 84,
@@ -7105,6 +7037,74 @@ export const PREDICTION_DATA = {
             "jockey": "C.ルメール 騎手",
             "jockeyComment": "「良い2枠4番に入れたのでリズム良く内々を立ち回りたい。3歳馬ですが能力は高いのでスムーズなら楽しみです」"
           },
+          "rank": 8,
+          "recommendedMark": "-",
+          "grade": "A",
+          "gradeTag": "伏兵一考"
+        },
+        {
+          "gate": 1,
+          "waku": 1,
+          "horseName": "ヴァルツァーシャル",
+          "sexAge": "牡7",
+          "load": 58,
+          "jockey": "斎藤新",
+          "stable": "高木登 (美浦)",
+          "odds": "39.9",
+          "pop": 10,
+          "scores": {
+            "training": 92,
+            "jockey": 89,
+            "course": 93,
+            "distance": 84,
+            "prevRace": 92,
+            "pedigree": 89
+          },
+          "factors": {
+            "workout": 92,
+            "jockey": 89,
+            "course": 93,
+            "distance": 84,
+            "lastRace": 92,
+            "pedigree": 89
+          },
+          "compositeScore": 89.9,
+          "totalScore": 89.9,
+          "stars": "★★★☆☆",
+          "strengths": "【調教A・坂路12.1秒＆絶好の最内1番枠】夏から使われつつ全く疲れを見せず最終は自己流の鋭い伸び。東京V実績ある左回り×イン経済コースで展開がハマれば。",
+          "comment": "【調教A・坂路12.1秒＆絶好の最内1番枠】夏から使われつつ全く疲れを見せず最終は自己流の鋭い伸び。東京V実績ある左回り×イン経済コースで展開がハマれば。",
+          "concerns": "G1のトップクラス相手では決め手比べでワンパンチ見劣るため、1番枠から砂を被って怯まずインで脚を溜められるかが条件。",
+          "lastRaceWeight": 510,
+          "trainingGrade": "A",
+          "trainingCourse": "美浦坂路",
+          "trainingTime": "53.2 - 38.7 - 25.0 - 12.1 (馬なり)",
+          "trainingComment": "【調教A・坂路終い12.1秒の一直線加速】1週前に坂路53.9-12.5併せ同入、最終は坂路単走で1週前を上回る53.2-12.1を馬なりマーク。7歳でも衰え知らずで最内1番枠から一発を狙う。",
+          "workoutOneWeek": {
+            "date": "11/26(水)",
+            "course": "美浦坂路 (良)",
+            "jockey": "助手",
+            "time": "53.9 - 39.6 - 25.7 - 12.5",
+            "state": "馬なり・併せ同入",
+            "grade": "B+",
+            "comment": "美浦坂路で無理なくリズム重視の併せ馬。12.5秒でスムーズに登坂し、連戦の疲れを見せない安定感。"
+          },
+          "workoutFinal": {
+            "date": "12/02(水)",
+            "course": "美浦坂路 (良)",
+            "jockey": "助手",
+            "time": "53.2 - 38.7 - 25.0 - 12.1",
+            "state": "馬なり・単走",
+            "grade": "A",
+            "comment": "真一文字に坂路を駆け上がり余力残しのままラスト12.1秒の加速ラップ。好調キープかつ左回り得意な1枠1番を活かす態勢。"
+          },
+          "campComment": {
+            "rating": "A",
+            "confidenceLabel": "好調維持・内枠ロスなく一発",
+            "trainer": "高木登 調教師",
+            "trainerComment": "「夏場からコンスタントに使っていて疲れをケアしながらですが順調そのもの。最終の坂路も軽快な加速で状態は引き続き良好。左回りは得意だし展開ひとつで上位食い込みを狙いたい」",
+            "jockey": "斎藤新 騎手",
+            "jockeyComment": "「手応えも悪くなく順調に調整できた。最内1番枠を引けたのでロスなく立ち回って直線の末脚に賭けたい」"
+          },
           "rank": 9,
           "recommendedMark": "-",
           "grade": "A",
@@ -7118,7 +7118,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "石川裕紀人",
           "stable": "手塚貴徳 (美浦)",
-          "odds": "71.2",
+          "odds": "58.9",
           "pop": 12,
           "scores": {
             "training": 92,
@@ -7186,8 +7186,8 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "岩田望来",
           "stable": "大久保龍 (栗東)",
-          "odds": "89.5",
-          "pop": 14,
+          "odds": "74.9",
+          "pop": 13,
           "scores": {
             "training": 88,
             "jockey": 92,
@@ -7254,7 +7254,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "三浦皇成",
           "stable": "松永幹夫 (栗東)",
-          "odds": "45.1",
+          "odds": "48.6",
           "pop": 11,
           "scores": {
             "training": 96,
@@ -7322,8 +7322,8 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "池添謙一",
           "stable": "岡田稲男 (栗東)",
-          "odds": "79.9",
-          "pop": 13,
+          "odds": "80.6",
+          "pop": 14,
           "scores": {
             "training": 88,
             "jockey": 95,
@@ -7390,7 +7390,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "原優介",
           "stable": "高木登 (美浦)",
-          "odds": "143.3",
+          "odds": "128.1",
           "pop": 15,
           "scores": {
             "training": 95,
@@ -7458,26 +7458,26 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "荻野極",
           "stable": "今野貞一 (栗東)",
-          "odds": "33.2",
-          "pop": 10,
+          "odds": "36.4",
+          "pop": 9,
           "scores": {
             "training": 84,
             "jockey": 86,
             "course": 93,
-            "distance": 88,
-            "prevRace": 88,
+            "distance": 84,
+            "prevRace": 84,
             "pedigree": 89
           },
           "factors": {
             "workout": 84,
             "jockey": 86,
             "course": 93,
-            "distance": 88,
-            "lastRace": 88,
+            "distance": 84,
+            "lastRace": 84,
             "pedigree": 89
           },
-          "compositeScore": 87.7,
-          "totalScore": 87.7,
+          "compositeScore": 86.5,
+          "totalScore": 86.5,
           "stars": "★★★☆☆",
           "strengths": "【調教B・1枠2番＆レパードS制覇の1800m巧者】武蔵野S大敗から得意の1800mへ距離延長。1枠2番の内枠からロスなく立ち回っての巻き返しを狙う。",
           "comment": "【調教B・1枠2番＆レパードS制覇の1800m巧者】武蔵野S大敗から得意の1800mへ距離延長。1枠2番の内枠からロスなく立ち回っての巻き返しを狙う。",
@@ -7516,7 +7516,7 @@ export const PREDICTION_DATA = {
           "rank": 15,
           "recommendedMark": "-",
           "grade": "B+",
-          "gradeTag": "伏兵一考"
+          "gradeTag": "連下候補"
         },
         {
           "gate": 6,
@@ -7526,7 +7526,7 @@ export const PREDICTION_DATA = {
           "load": 58,
           "jockey": "田山旺佑",
           "stable": "新谷功一 (栗東)",
-          "odds": "160.2",
+          "odds": "143.8",
           "pop": 16,
           "scores": {
             "training": 80,
@@ -7588,7 +7588,7 @@ export const PREDICTION_DATA = {
         }
       ],
       "oddsStatus": "live",
-      "oddsUpdatedAt": "2026-12-05 08:35:45"
+      "oddsUpdatedAt": "2026-12-05 12:35:35"
     },
     "21": {
       "raceId": "21",
@@ -7623,14 +7623,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "佐々木",
           "stable": "菊川 (美浦)",
-          "odds": "47.6",
+          "odds": "47.4",
           "placeOdds": null,
           "pop": 14,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 424,
           "father": "ウインブライト",
-          "estimatedOdds": "47.6",
+          "estimatedOdds": "47.4",
           "estimatedPop": 14,
           "concerns": "",
           "campComment": {
@@ -7648,14 +7648,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "幸英明",
           "stable": "加藤士 (美浦)",
-          "odds": "115.0",
+          "odds": "114.7",
           "placeOdds": null,
           "pop": 24,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 440,
           "father": "ドレフォン",
-          "estimatedOdds": "115.0",
+          "estimatedOdds": "114.7",
           "estimatedPop": 24,
           "concerns": ""
         },
@@ -7686,14 +7686,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "浜中俊",
           "stable": "松永幹 (栗東)",
-          "odds": "16.5",
+          "odds": "16.4",
           "placeOdds": null,
           "pop": 4,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 460,
           "father": "キタサンブラック",
-          "estimatedOdds": "16.5",
+          "estimatedOdds": "16.4",
           "estimatedPop": 4,
           "concerns": ""
         },
@@ -7724,14 +7724,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "河嶋",
           "stable": "河嶋 (栗東)",
-          "odds": "66.1",
+          "odds": "65.9",
           "placeOdds": null,
           "pop": 18,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 434,
           "father": "オルフェーヴル",
-          "estimatedOdds": "66.1",
+          "estimatedOdds": "65.9",
           "estimatedPop": 18,
           "concerns": ""
         },
@@ -7743,14 +7743,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "岡田",
           "stable": "岡田稲男 (栗東)",
-          "odds": "101.8",
+          "odds": "101.5",
           "placeOdds": null,
           "pop": 23,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 452,
           "father": "ダノンスマッシュ",
-          "estimatedOdds": "101.8",
+          "estimatedOdds": "101.5",
           "estimatedPop": 23,
           "concerns": ""
         },
@@ -7762,14 +7762,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "吉村",
           "stable": "手塚徳 (美浦)",
-          "odds": "44.9",
+          "odds": "44.7",
           "placeOdds": null,
           "pop": 13,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 444,
           "father": "エフフォーリア",
-          "estimatedOdds": "44.9",
+          "estimatedOdds": "44.7",
           "estimatedPop": 13,
           "concerns": ""
         },
@@ -7781,14 +7781,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "小栗",
           "stable": "小栗 (栗東)",
-          "odds": "79.2",
+          "odds": "78.9",
           "placeOdds": null,
           "pop": 21,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 472,
           "father": "シスキン",
-          "estimatedOdds": "79.2",
+          "estimatedOdds": "78.9",
           "estimatedPop": 21,
           "concerns": ""
         },
@@ -7800,14 +7800,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "田山旺佑",
           "stable": "辻野 (栗東)",
-          "odds": "60.7",
+          "odds": "60.5",
           "placeOdds": null,
           "pop": 16,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 476,
           "father": "キタサンブラック",
-          "estimatedOdds": "60.7",
+          "estimatedOdds": "60.5",
           "estimatedPop": 16,
           "concerns": ""
         },
@@ -7819,14 +7819,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "西村淳也",
           "stable": "田島 (美浦)",
-          "odds": "27.6",
+          "odds": "27.5",
           "placeOdds": null,
           "pop": 10,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 470,
           "father": "エピファネイア",
-          "estimatedOdds": "27.6",
+          "estimatedOdds": "27.5",
           "estimatedPop": 10,
           "concerns": "",
           "campComment": {
@@ -7863,14 +7863,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "田口貫太",
           "stable": "高野 (栗東)",
-          "odds": "94.9",
+          "odds": "94.6",
           "placeOdds": null,
           "pop": 22,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 454,
           "father": "エフフォーリア",
-          "estimatedOdds": "94.9",
+          "estimatedOdds": "94.6",
           "estimatedPop": 22,
           "concerns": ""
         },
@@ -7901,14 +7901,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "西園翔",
           "stable": "西園翔 (栗東)",
-          "odds": "62.5",
+          "odds": "62.3",
           "placeOdds": null,
           "pop": 17,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 476,
           "father": "エフフォーリア",
-          "estimatedOdds": "62.5",
+          "estimatedOdds": "62.3",
           "estimatedPop": 17,
           "concerns": ""
         },
@@ -7920,14 +7920,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "松若",
           "stable": "東田 (栗東)",
-          "odds": "32.6",
+          "odds": "32.5",
           "placeOdds": null,
           "pop": 11,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 444,
           "father": "リアルインパクト",
-          "estimatedOdds": "32.6",
+          "estimatedOdds": "32.5",
           "estimatedPop": 11,
           "concerns": ""
         },
@@ -7939,15 +7939,15 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "坂井瑠星",
           "stable": "黒岩 (美浦)",
-          "odds": "17.0",
+          "odds": "18.3",
           "placeOdds": null,
-          "pop": 5,
+          "pop": 6,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 436,
           "father": "リオンディーズ",
-          "estimatedOdds": "17.0",
-          "estimatedPop": 5,
+          "estimatedOdds": "18.3",
+          "estimatedPop": 6,
           "concerns": "",
           "campComment": {
             "trainer": "なに強くない」と黒岩調教師",
@@ -7964,14 +7964,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "昆",
           "stable": "昆 (栗東)",
-          "odds": "68.4",
+          "odds": "68.2",
           "placeOdds": null,
           "pop": 19,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 424,
           "father": "スワーヴリチャード",
-          "estimatedOdds": "68.4",
+          "estimatedOdds": "68.2",
           "estimatedPop": 19,
           "concerns": ""
         },
@@ -7983,15 +7983,15 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "津村",
           "stable": "手塚久 (美浦)",
-          "odds": "17.5",
+          "odds": "17.4",
           "placeOdds": null,
-          "pop": 6,
+          "pop": 5,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 444,
           "father": "Too Darn Hot",
-          "estimatedOdds": "17.5",
-          "estimatedPop": 6,
+          "estimatedOdds": "17.4",
+          "estimatedPop": 5,
           "concerns": "",
           "campComment": {
             "trainer": "手塚久調教師",
@@ -8008,14 +8008,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "松永幹",
           "stable": "松永幹 (栗東)",
-          "odds": "57.1",
+          "odds": "56.9",
           "placeOdds": null,
           "pop": 15,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 432,
           "father": "Saxon Warrior",
-          "estimatedOdds": "57.1",
+          "estimatedOdds": "56.9",
           "estimatedPop": 15,
           "concerns": ""
         },
@@ -8027,14 +8027,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "中村",
           "stable": "中村 (栗東)",
-          "odds": "78.5",
+          "odds": "78.3",
           "placeOdds": null,
           "pop": 20,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 420,
           "father": "グレーターロンドン",
-          "estimatedOdds": "78.5",
+          "estimatedOdds": "78.3",
           "estimatedPop": 20,
           "concerns": "",
           "campComment": {
@@ -8052,14 +8052,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "小林美",
           "stable": "松永康利 (美浦)",
-          "odds": "38.4",
+          "odds": "38.2",
           "placeOdds": null,
           "pop": 12,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 460,
           "father": "ロジャーバローズ",
-          "estimatedOdds": "38.4",
+          "estimatedOdds": "38.2",
           "estimatedPop": 12,
           "concerns": "",
           "campComment": {
@@ -8077,14 +8077,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "斎藤新",
           "stable": "斎藤誠 (美浦)",
-          "odds": "23.2",
+          "odds": "23.1",
           "placeOdds": null,
           "pop": 9,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 488,
           "father": "キタサンブラック",
-          "estimatedOdds": "23.2",
+          "estimatedOdds": "23.1",
           "estimatedPop": 9,
           "concerns": ""
         }
@@ -8231,7 +8231,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "西村淳也",
           "stable": "田島 (美浦)",
-          "odds": "27.6",
+          "odds": "27.5",
           "pop": 10,
           "scores": {
             "training": 84,
@@ -8275,8 +8275,8 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "坂井瑠星",
           "stable": "黒岩 (美浦)",
-          "odds": "17.0",
-          "pop": 5,
+          "odds": "18.3",
+          "pop": 6,
           "scores": {
             "training": 84,
             "jockey": 96,
@@ -8319,7 +8319,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "斎藤新",
           "stable": "斎藤誠 (美浦)",
-          "odds": "23.2",
+          "odds": "23.1",
           "pop": 9,
           "scores": {
             "training": 84,
@@ -8357,7 +8357,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "浜中俊",
           "stable": "松永幹 (栗東)",
-          "odds": "16.5",
+          "odds": "16.4",
           "pop": 4,
           "scores": {
             "training": 84,
@@ -8395,7 +8395,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "小林美",
           "stable": "松永康利 (美浦)",
-          "odds": "38.4",
+          "odds": "38.2",
           "pop": 12,
           "scores": {
             "training": 84,
@@ -8439,8 +8439,8 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "津村",
           "stable": "手塚久 (美浦)",
-          "odds": "17.5",
-          "pop": 6,
+          "odds": "17.4",
+          "pop": 5,
           "scores": {
             "training": 84,
             "jockey": 88,
@@ -8559,7 +8559,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "松若",
           "stable": "東田 (栗東)",
-          "odds": "32.6",
+          "odds": "32.5",
           "pop": 11,
           "scores": {
             "training": 84,
@@ -8597,7 +8597,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "岡田",
           "stable": "岡田稲男 (栗東)",
-          "odds": "101.8",
+          "odds": "101.5",
           "pop": 23,
           "scores": {
             "training": 84,
@@ -8635,7 +8635,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "昆",
           "stable": "昆 (栗東)",
-          "odds": "68.4",
+          "odds": "68.2",
           "pop": 19,
           "scores": {
             "training": 84,
@@ -8673,7 +8673,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "田口貫太",
           "stable": "高野 (栗東)",
-          "odds": "94.9",
+          "odds": "94.6",
           "pop": 22,
           "scores": {
             "training": 84,
@@ -8711,7 +8711,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "吉村",
           "stable": "手塚徳 (美浦)",
-          "odds": "44.9",
+          "odds": "44.7",
           "pop": 13,
           "scores": {
             "training": 84,
@@ -8749,7 +8749,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "佐々木",
           "stable": "菊川 (美浦)",
-          "odds": "47.6",
+          "odds": "47.4",
           "pop": 14,
           "scores": {
             "training": 84,
@@ -8793,7 +8793,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "松永幹",
           "stable": "松永幹 (栗東)",
-          "odds": "57.1",
+          "odds": "56.9",
           "pop": 15,
           "scores": {
             "training": 84,
@@ -8831,7 +8831,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "田山旺佑",
           "stable": "辻野 (栗東)",
-          "odds": "60.7",
+          "odds": "60.5",
           "pop": 16,
           "scores": {
             "training": 84,
@@ -8869,7 +8869,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "西園翔",
           "stable": "西園翔 (栗東)",
-          "odds": "62.5",
+          "odds": "62.3",
           "pop": 17,
           "scores": {
             "training": 84,
@@ -8907,7 +8907,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "河嶋",
           "stable": "河嶋 (栗東)",
-          "odds": "66.1",
+          "odds": "65.9",
           "pop": 18,
           "scores": {
             "training": 84,
@@ -8945,7 +8945,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "中村",
           "stable": "中村 (栗東)",
-          "odds": "78.5",
+          "odds": "78.3",
           "pop": 20,
           "scores": {
             "training": 84,
@@ -8989,7 +8989,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "小栗",
           "stable": "小栗 (栗東)",
-          "odds": "79.2",
+          "odds": "78.9",
           "pop": 21,
           "scores": {
             "training": 84,
@@ -9027,7 +9027,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "幸英明",
           "stable": "加藤士 (美浦)",
-          "odds": "115.0",
+          "odds": "114.7",
           "pop": 24,
           "scores": {
             "training": 84,
@@ -9059,7 +9059,7 @@ export const PREDICTION_DATA = {
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-05 09:16:21"
+      "oddsUpdatedAt": "2026-12-05 12:31:22"
     },
     "22": {
       "raceId": "22",
@@ -10822,8 +10822,8 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "斎藤新",
       "stable": "高木登 (美浦)",
-      "odds": "29.2",
-      "pop": 9,
+      "odds": "39.9",
+      "pop": 10,
       "confirmedWeight": null,
       "weightDiff": null,
       "concerns": "G1のトップクラス相手では決め手比べでワンパンチ見劣るため、1番枠から砂を被って怯まずインで脚を溜められるかが条件。",
@@ -10862,7 +10862,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 510,
       "father": "マクフィ",
-      "placeOdds": "4.4 - 7.4"
+      "placeOdds": "4.8 - 8.7"
     },
     {
       "waku": 1,
@@ -10872,8 +10872,8 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "荻野極",
       "stable": "今野貞一 (栗東)",
-      "odds": "33.2",
-      "pop": 10,
+      "odds": "36.4",
+      "pop": 9,
       "confirmedWeight": null,
       "weightDiff": null,
       "concerns": "中間の追い切り内容が全体的に軽めで、古馬ダートG1の最高峰メンバーを相手に一変までの迫力はやや物足りない。",
@@ -10912,7 +10912,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 536,
       "father": "アジアエクスプレス",
-      "placeOdds": "6.0 - 10.1"
+      "placeOdds": "4.4 - 7.9"
     },
     {
       "waku": 2,
@@ -10922,8 +10922,8 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "池添謙一",
       "stable": "岡田稲男 (栗東)",
-      "odds": "79.9",
-      "pop": 13,
+      "odds": "80.6",
+      "pop": 14,
       "confirmedWeight": null,
       "weightDiff": null,
       "concerns": "JRA牡馬の一線級相手では力量面で一歩譲る上、ゲート難が課題。内枠3番で出遅れるとリカバリーが厳しくなる。",
@@ -10962,7 +10962,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 493,
       "father": "サンダースノー",
-      "placeOdds": "10.3 - 17.7"
+      "placeOdds": "10.9 - 20.1"
     },
     {
       "waku": 2,
@@ -10972,7 +10972,7 @@ export const PREDICTION_DATA = {
       "load": 57,
       "jockey": "C.ルメール",
       "stable": "吉村圭司 (栗東)",
-      "odds": "26.1",
+      "odds": "24.2",
       "pop": 7,
       "confirmedWeight": null,
       "weightDiff": null,
@@ -11012,7 +11012,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 521,
       "father": "パイロ",
-      "placeOdds": "4.0 - 6.7"
+      "placeOdds": "4.8 - 8.6"
     },
     {
       "waku": 3,
@@ -11022,7 +11022,7 @@ export const PREDICTION_DATA = {
       "load": 57,
       "jockey": "C.デムーロ",
       "stable": "野中賢二 (栗東)",
-      "odds": "6.9",
+      "odds": "6.8",
       "pop": 3,
       "confirmedWeight": null,
       "weightDiff": null,
@@ -11062,7 +11062,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 516,
       "father": "ルヴァンスレーヴ",
-      "placeOdds": "2.0 - 3.2"
+      "placeOdds": "2.1 - 3.5"
     },
     {
       "waku": 3,
@@ -11072,7 +11072,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "田山旺佑",
       "stable": "新谷功一 (栗東)",
-      "odds": "160.2",
+      "odds": "143.8",
       "pop": 16,
       "confirmedWeight": null,
       "weightDiff": null,
@@ -11112,7 +11112,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 514,
       "father": "ドレフォン",
-      "placeOdds": "23.2 - 39.8"
+      "placeOdds": "30.5 - 56.4"
     },
     {
       "waku": 4,
@@ -11122,7 +11122,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "三浦皇成",
       "stable": "松永幹夫 (栗東)",
-      "odds": "45.1",
+      "odds": "48.6",
       "pop": 11,
       "confirmedWeight": null,
       "weightDiff": null,
@@ -11162,7 +11162,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 538,
       "father": "マジェスティックウォリアー",
-      "placeOdds": "5.9 - 9.9"
+      "placeOdds": "6.3 - 11.4"
     },
     {
       "waku": 4,
@@ -11172,7 +11172,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "武豊",
       "stable": "黒岩陽一 (美浦)",
-      "odds": "11.4",
+      "odds": "16.2",
       "pop": 6,
       "confirmedWeight": null,
       "weightDiff": null,
@@ -11212,7 +11212,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 482,
       "father": "ヘニーヒューズ",
-      "placeOdds": "6.3 - 10.6"
+      "placeOdds": "6.2 - 11.3"
     },
     {
       "waku": 5,
@@ -11222,7 +11222,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "原優介",
       "stable": "高木登 (美浦)",
-      "odds": "143.3",
+      "odds": "128.1",
       "pop": 15,
       "confirmedWeight": null,
       "weightDiff": null,
@@ -11262,7 +11262,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 512,
       "father": "イスラボニータ",
-      "placeOdds": "11.1 - 19"
+      "placeOdds": "15.2 - 28"
     },
     {
       "waku": 5,
@@ -11272,7 +11272,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "横山和生",
       "stable": "四位洋文 (栗東)",
-      "odds": "11.2",
+      "odds": "10.9",
       "pop": 5,
       "confirmedWeight": null,
       "weightDiff": null,
@@ -11312,7 +11312,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 502,
       "father": "リオンディーズ",
-      "placeOdds": "2.2 - 3.5"
+      "placeOdds": "2.4 - 4.1"
     },
     {
       "waku": 6,
@@ -11322,7 +11322,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "戸崎圭太",
       "stable": "田中博康 (美浦)",
-      "odds": "2.3",
+      "odds": "2.2",
       "pop": 1,
       "confirmedWeight": null,
       "weightDiff": null,
@@ -11362,7 +11362,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 552,
       "father": "ドレフォン",
-      "placeOdds": "1.2 - 1.5"
+      "placeOdds": "1.1 - 1.3"
     },
     {
       "waku": 6,
@@ -11372,8 +11372,8 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "川田将雅",
       "stable": "高木登 (美浦)",
-      "odds": "7.9",
-      "placeOdds": "1.5 - 2",
+      "odds": "8.2",
+      "placeOdds": "1.7 - 2.8",
       "pop": 4,
       "trainingGrade": "A",
       "trainingCourse": "美浦W",
@@ -11423,7 +11423,7 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "坂井瑠星",
       "stable": "大久保龍 (栗東)",
-      "odds": "5.6",
+      "odds": "5.8",
       "pop": 2,
       "confirmedWeight": null,
       "weightDiff": null,
@@ -11463,7 +11463,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 484,
       "father": "キズナ",
-      "placeOdds": "1.9 - 3"
+      "placeOdds": "1.5 - 2.4"
     },
     {
       "waku": 7,
@@ -11473,8 +11473,8 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "岩田望来",
       "stable": "大久保龍 (栗東)",
-      "odds": "89.5",
-      "pop": 14,
+      "odds": "74.9",
+      "pop": 13,
       "confirmedWeight": null,
       "weightDiff": null,
       "concerns": "7枠14番の外枠に入った上、近走の決定力不足。展開が向いて消耗戦になり内を突けるかどうか。",
@@ -11513,7 +11513,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 486,
       "father": "キズナ",
-      "placeOdds": "7.1 - 12.1"
+      "placeOdds": "10.0 - 18.3"
     },
     {
       "waku": 8,
@@ -11523,7 +11523,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "石川裕紀人",
       "stable": "手塚貴徳 (美浦)",
-      "odds": "71.2",
+      "odds": "58.9",
       "pop": 12,
       "confirmedWeight": null,
       "weightDiff": null,
@@ -11563,7 +11563,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 508,
       "father": "ルヴァンスレーヴ",
-      "placeOdds": "6.8 - 11.5"
+      "placeOdds": "8.4 - 15.3"
     },
     {
       "waku": 8,
@@ -11573,7 +11573,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "松山弘平",
       "stable": "池江泰寿 (栗東)",
-      "odds": "28.6",
+      "odds": "27.6",
       "pop": 8,
       "confirmedWeight": null,
       "weightDiff": null,
@@ -11613,7 +11613,7 @@ export const PREDICTION_DATA = {
       },
       "lastRaceWeight": 518,
       "father": "レイデオロ",
-      "placeOdds": "5.1 - 8.6"
+      "placeOdds": "3.8 - 6.8"
     }
   ],
   "jockeysCompatibility": [
@@ -11787,7 +11787,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "戸崎圭太",
       "stable": "田中博康 (美浦)",
-      "odds": "2.3",
+      "odds": "2.2",
       "pop": 1,
       "scores": {
         "training": 98,
@@ -11855,7 +11855,7 @@ export const PREDICTION_DATA = {
       "load": 57,
       "jockey": "C.デムーロ",
       "stable": "野中賢二 (栗東)",
-      "odds": "6.9",
+      "odds": "6.8",
       "pop": 3,
       "scores": {
         "training": 96,
@@ -11923,7 +11923,7 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "坂井瑠星",
       "stable": "大久保龍 (栗東)",
-      "odds": "5.6",
+      "odds": "5.8",
       "pop": 2,
       "scores": {
         "training": 96,
@@ -11991,7 +11991,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "横山和生",
       "stable": "四位洋文 (栗東)",
-      "odds": "11.2",
+      "odds": "10.9",
       "pop": 5,
       "scores": {
         "training": 99,
@@ -12059,7 +12059,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "川田将雅",
       "stable": "高木登 (美浦)",
-      "odds": "7.9",
+      "odds": "8.2",
       "pop": 4,
       "scores": {
         "training": 92,
@@ -12127,7 +12127,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "松山弘平",
       "stable": "池江泰寿 (栗東)",
-      "odds": "28.6",
+      "odds": "27.6",
       "pop": 8,
       "scores": {
         "training": 98,
@@ -12195,26 +12195,26 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "武豊",
       "stable": "黒岩陽一 (美浦)",
-      "odds": "11.4",
+      "odds": "16.2",
       "pop": 6,
       "scores": {
         "training": 89,
         "jockey": 96,
         "course": 92,
-        "distance": 92,
-        "prevRace": 91,
+        "distance": 88,
+        "prevRace": 88,
         "pedigree": 89
       },
       "factors": {
         "workout": 89,
         "jockey": 96,
         "course": 92,
-        "distance": 92,
-        "lastRace": 91,
+        "distance": 88,
+        "lastRace": 88,
         "pedigree": 89
       },
-      "compositeScore": 91.6,
-      "totalScore": 91.6,
+      "compositeScore": 90.5,
+      "totalScore": 90.5,
       "stars": "★★★★☆",
       "strengths": "【調教B+・名手武豊騎手との新コンビ】1週前W11.7秒・最終も全体81.0秒と入念に乗り込まれ立て直し完了。4枠8番の真ん中枠から距離延長で新味発揮。",
       "comment": "【調教B+・名手武豊騎手との新コンビ】1週前W11.7秒・最終も全体81.0秒と入念に乗り込まれ立て直し完了。4枠8番の真ん中枠から距離延長で新味発揮。",
@@ -12256,74 +12256,6 @@ export const PREDICTION_DATA = {
       "gradeTag": "伏兵一考"
     },
     {
-      "gate": 1,
-      "waku": 1,
-      "horseName": "ヴァルツァーシャル",
-      "sexAge": "牡7",
-      "load": 58,
-      "jockey": "斎藤新",
-      "stable": "高木登 (美浦)",
-      "odds": "29.2",
-      "pop": 9,
-      "scores": {
-        "training": 92,
-        "jockey": 89,
-        "course": 93,
-        "distance": 88,
-        "prevRace": 92,
-        "pedigree": 89
-      },
-      "factors": {
-        "workout": 92,
-        "jockey": 89,
-        "course": 93,
-        "distance": 88,
-        "lastRace": 92,
-        "pedigree": 89
-      },
-      "compositeScore": 90.5,
-      "totalScore": 90.5,
-      "stars": "★★★★☆",
-      "strengths": "【調教A・坂路12.1秒＆絶好の最内1番枠】夏から使われつつ全く疲れを見せず最終は自己流の鋭い伸び。東京V実績ある左回り×イン経済コースで展開がハマれば。",
-      "comment": "【調教A・坂路12.1秒＆絶好の最内1番枠】夏から使われつつ全く疲れを見せず最終は自己流の鋭い伸び。東京V実績ある左回り×イン経済コースで展開がハマれば。",
-      "concerns": "G1のトップクラス相手では決め手比べでワンパンチ見劣るため、1番枠から砂を被って怯まずインで脚を溜められるかが条件。",
-      "lastRaceWeight": 510,
-      "trainingGrade": "A",
-      "trainingCourse": "美浦坂路",
-      "trainingTime": "53.2 - 38.7 - 25.0 - 12.1 (馬なり)",
-      "trainingComment": "【調教A・坂路終い12.1秒の一直線加速】1週前に坂路53.9-12.5併せ同入、最終は坂路単走で1週前を上回る53.2-12.1を馬なりマーク。7歳でも衰え知らずで最内1番枠から一発を狙う。",
-      "workoutOneWeek": {
-        "date": "11/26(水)",
-        "course": "美浦坂路 (良)",
-        "jockey": "助手",
-        "time": "53.9 - 39.6 - 25.7 - 12.5",
-        "state": "馬なり・併せ同入",
-        "grade": "B+",
-        "comment": "美浦坂路で無理なくリズム重視の併せ馬。12.5秒でスムーズに登坂し、連戦の疲れを見せない安定感。"
-      },
-      "workoutFinal": {
-        "date": "12/02(水)",
-        "course": "美浦坂路 (良)",
-        "jockey": "助手",
-        "time": "53.2 - 38.7 - 25.0 - 12.1",
-        "state": "馬なり・単走",
-        "grade": "A",
-        "comment": "真一文字に坂路を駆け上がり余力残しのままラスト12.1秒の加速ラップ。好調キープかつ左回り得意な1枠1番を活かす態勢。"
-      },
-      "campComment": {
-        "rating": "A",
-        "confidenceLabel": "好調維持・内枠ロスなく一発",
-        "trainer": "高木登 調教師",
-        "trainerComment": "「夏場からコンスタントに使っていて疲れをケアしながらですが順調そのもの。最終の坂路も軽快な加速で状態は引き続き良好。左回りは得意だし展開ひとつで上位食い込みを狙いたい」",
-        "jockey": "斎藤新 騎手",
-        "jockeyComment": "「手応えも悪くなく順調に調整できた。最内1番枠を引けたのでロスなく立ち回って直線の末脚に賭けたい」"
-      },
-      "rank": 8,
-      "recommendedMark": "-",
-      "grade": "A",
-      "gradeTag": "伏兵一考"
-    },
-    {
       "gate": 4,
       "waku": 2,
       "horseName": "パイロマンサー",
@@ -12331,7 +12263,7 @@ export const PREDICTION_DATA = {
       "load": 57,
       "jockey": "C.ルメール",
       "stable": "吉村圭司 (栗東)",
-      "odds": "26.1",
+      "odds": "24.2",
       "pop": 7,
       "scores": {
         "training": 84,
@@ -12386,6 +12318,74 @@ export const PREDICTION_DATA = {
         "jockey": "C.ルメール 騎手",
         "jockeyComment": "「良い2枠4番に入れたのでリズム良く内々を立ち回りたい。3歳馬ですが能力は高いのでスムーズなら楽しみです」"
       },
+      "rank": 8,
+      "recommendedMark": "-",
+      "grade": "A",
+      "gradeTag": "伏兵一考"
+    },
+    {
+      "gate": 1,
+      "waku": 1,
+      "horseName": "ヴァルツァーシャル",
+      "sexAge": "牡7",
+      "load": 58,
+      "jockey": "斎藤新",
+      "stable": "高木登 (美浦)",
+      "odds": "39.9",
+      "pop": 10,
+      "scores": {
+        "training": 92,
+        "jockey": 89,
+        "course": 93,
+        "distance": 84,
+        "prevRace": 92,
+        "pedigree": 89
+      },
+      "factors": {
+        "workout": 92,
+        "jockey": 89,
+        "course": 93,
+        "distance": 84,
+        "lastRace": 92,
+        "pedigree": 89
+      },
+      "compositeScore": 89.9,
+      "totalScore": 89.9,
+      "stars": "★★★☆☆",
+      "strengths": "【調教A・坂路12.1秒＆絶好の最内1番枠】夏から使われつつ全く疲れを見せず最終は自己流の鋭い伸び。東京V実績ある左回り×イン経済コースで展開がハマれば。",
+      "comment": "【調教A・坂路12.1秒＆絶好の最内1番枠】夏から使われつつ全く疲れを見せず最終は自己流の鋭い伸び。東京V実績ある左回り×イン経済コースで展開がハマれば。",
+      "concerns": "G1のトップクラス相手では決め手比べでワンパンチ見劣るため、1番枠から砂を被って怯まずインで脚を溜められるかが条件。",
+      "lastRaceWeight": 510,
+      "trainingGrade": "A",
+      "trainingCourse": "美浦坂路",
+      "trainingTime": "53.2 - 38.7 - 25.0 - 12.1 (馬なり)",
+      "trainingComment": "【調教A・坂路終い12.1秒の一直線加速】1週前に坂路53.9-12.5併せ同入、最終は坂路単走で1週前を上回る53.2-12.1を馬なりマーク。7歳でも衰え知らずで最内1番枠から一発を狙う。",
+      "workoutOneWeek": {
+        "date": "11/26(水)",
+        "course": "美浦坂路 (良)",
+        "jockey": "助手",
+        "time": "53.9 - 39.6 - 25.7 - 12.5",
+        "state": "馬なり・併せ同入",
+        "grade": "B+",
+        "comment": "美浦坂路で無理なくリズム重視の併せ馬。12.5秒でスムーズに登坂し、連戦の疲れを見せない安定感。"
+      },
+      "workoutFinal": {
+        "date": "12/02(水)",
+        "course": "美浦坂路 (良)",
+        "jockey": "助手",
+        "time": "53.2 - 38.7 - 25.0 - 12.1",
+        "state": "馬なり・単走",
+        "grade": "A",
+        "comment": "真一文字に坂路を駆け上がり余力残しのままラスト12.1秒の加速ラップ。好調キープかつ左回り得意な1枠1番を活かす態勢。"
+      },
+      "campComment": {
+        "rating": "A",
+        "confidenceLabel": "好調維持・内枠ロスなく一発",
+        "trainer": "高木登 調教師",
+        "trainerComment": "「夏場からコンスタントに使っていて疲れをケアしながらですが順調そのもの。最終の坂路も軽快な加速で状態は引き続き良好。左回りは得意だし展開ひとつで上位食い込みを狙いたい」",
+        "jockey": "斎藤新 騎手",
+        "jockeyComment": "「手応えも悪くなく順調に調整できた。最内1番枠を引けたのでロスなく立ち回って直線の末脚に賭けたい」"
+      },
       "rank": 9,
       "recommendedMark": "-",
       "grade": "A",
@@ -12399,7 +12399,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "石川裕紀人",
       "stable": "手塚貴徳 (美浦)",
-      "odds": "71.2",
+      "odds": "58.9",
       "pop": 12,
       "scores": {
         "training": 92,
@@ -12467,8 +12467,8 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "岩田望来",
       "stable": "大久保龍 (栗東)",
-      "odds": "89.5",
-      "pop": 14,
+      "odds": "74.9",
+      "pop": 13,
       "scores": {
         "training": 88,
         "jockey": 92,
@@ -12535,7 +12535,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "三浦皇成",
       "stable": "松永幹夫 (栗東)",
-      "odds": "45.1",
+      "odds": "48.6",
       "pop": 11,
       "scores": {
         "training": 96,
@@ -12603,8 +12603,8 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "池添謙一",
       "stable": "岡田稲男 (栗東)",
-      "odds": "79.9",
-      "pop": 13,
+      "odds": "80.6",
+      "pop": 14,
       "scores": {
         "training": 88,
         "jockey": 95,
@@ -12671,7 +12671,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "原優介",
       "stable": "高木登 (美浦)",
-      "odds": "143.3",
+      "odds": "128.1",
       "pop": 15,
       "scores": {
         "training": 95,
@@ -12739,26 +12739,26 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "荻野極",
       "stable": "今野貞一 (栗東)",
-      "odds": "33.2",
-      "pop": 10,
+      "odds": "36.4",
+      "pop": 9,
       "scores": {
         "training": 84,
         "jockey": 86,
         "course": 93,
-        "distance": 88,
-        "prevRace": 88,
+        "distance": 84,
+        "prevRace": 84,
         "pedigree": 89
       },
       "factors": {
         "workout": 84,
         "jockey": 86,
         "course": 93,
-        "distance": 88,
-        "lastRace": 88,
+        "distance": 84,
+        "lastRace": 84,
         "pedigree": 89
       },
-      "compositeScore": 87.7,
-      "totalScore": 87.7,
+      "compositeScore": 86.5,
+      "totalScore": 86.5,
       "stars": "★★★☆☆",
       "strengths": "【調教B・1枠2番＆レパードS制覇の1800m巧者】武蔵野S大敗から得意の1800mへ距離延長。1枠2番の内枠からロスなく立ち回っての巻き返しを狙う。",
       "comment": "【調教B・1枠2番＆レパードS制覇の1800m巧者】武蔵野S大敗から得意の1800mへ距離延長。1枠2番の内枠からロスなく立ち回っての巻き返しを狙う。",
@@ -12797,7 +12797,7 @@ export const PREDICTION_DATA = {
       "rank": 15,
       "recommendedMark": "-",
       "grade": "B+",
-      "gradeTag": "伏兵一考"
+      "gradeTag": "連下候補"
     },
     {
       "gate": 6,
@@ -12807,7 +12807,7 @@ export const PREDICTION_DATA = {
       "load": 58,
       "jockey": "田山旺佑",
       "stable": "新谷功一 (栗東)",
-      "odds": "160.2",
+      "odds": "143.8",
       "pop": 16,
       "scores": {
         "training": 80,
@@ -12869,5 +12869,5 @@ export const PREDICTION_DATA = {
     }
   ],
   "oddsStatus": "live",
-  "oddsUpdatedAt": "2026-12-05 08:35:45"
+  "oddsUpdatedAt": "2026-12-05 12:35:35"
 };
