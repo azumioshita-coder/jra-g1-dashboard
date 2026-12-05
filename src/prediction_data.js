@@ -9059,7 +9059,7 @@ export const PREDICTION_DATA = {
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-06 01:45:41"
+      "oddsUpdatedAt": "2026-12-06 02:30:41"
     },
     "22": {
       "raceId": "22",
