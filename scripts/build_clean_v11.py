@@ -268,6 +268,7 @@ race_reviews_data_str = "const RACE_REVIEWS_DATA = " + json.dumps(reviews_data, 
 
 
 # Add anti-flicker early route detector script in <head>
+default_pred_race_id = str(pred_data.get('activeRaceId') or '21')
 anti_flicker_script = """
     <!-- Anti-flicker route restoration & reload scroll fix -->
     <script>
@@ -276,9 +277,10 @@ anti_flicker_script = """
           if ('scrollRestoration' in history) {
             history.scrollRestoration = 'manual';
           }
+          var defaultPredId = '__DEFAULT_PRED_RACE_ID__';
           var h = window.location.hash || '';
           if (h.startsWith('#sec-')) {
-            var targetId = '19';
+            var targetId = defaultPredId;
             try {
               var savedRoute = localStorage.getItem('keiba_active_route') || '';
               var m = savedRoute.match(/#prediction-(\\d+)/);
@@ -305,14 +307,14 @@ anti_flicker_script = """
           try {
             var s = localStorage.getItem('keiba_active_route');
             if (s && s.startsWith('#sec-')) {
-              localStorage.setItem('keiba_active_route', '#prediction-19');
+              localStorage.setItem('keiba_active_route', '#prediction-' + defaultPredId);
             }
           } catch(e) {}
           window.scrollTo(0, 0);
         } catch (e) {}
       })();
     </script>
-"""
+""".replace('__DEFAULT_PRED_RACE_ID__', default_pred_race_id)
 
 with open(style_css_path, 'r', encoding='utf-8') as f:
     style_css_content = f.read()
@@ -823,7 +825,26 @@ prediction_js_logic = """
       let lastMainView = 'calendar';
       let predictionSortType = 'gate';
       let activeSheetGate = null;
-      let currentPredictionRaceId = '19'; // デフォルトは次走ジャパンカップ
+      let currentPredictionRaceId = null; // 初期化時にgetDefaultPredictionRaceId()で次回G1を自動設定
+
+      function getDefaultPredictionRaceId() {
+        if (typeof getNextUpcomingRace === 'function' && typeof G1_RACES !== 'undefined') {
+          const nextRace = getNextUpcomingRace();
+          if (nextRace && typeof PREDICTION_DATA !== 'undefined' && PREDICTION_DATA.races && PREDICTION_DATA.races[nextRace.id]) {
+            return nextRace.id;
+          }
+        }
+        if (typeof PREDICTION_DATA !== 'undefined') {
+          if (PREDICTION_DATA.activeRaceId && PREDICTION_DATA.races && PREDICTION_DATA.races[PREDICTION_DATA.activeRaceId]) {
+            return String(PREDICTION_DATA.activeRaceId);
+          }
+          if (PREDICTION_DATA.races) {
+            const keys = Object.keys(PREDICTION_DATA.races).sort((a, b) => Number(a) - Number(b));
+            if (keys.length > 0) return keys[keys.length - 1];
+          }
+        }
+        return '21';
+      }
 
       let oddsMode = 'estimated'; // 'estimated' または 'live'
       let oddsAutoRefreshTimer = null;
@@ -870,7 +891,7 @@ prediction_js_logic = """
 
         // If URL has lingering #sec- anchor, normalize so reload never jumps down to memo/sections
         if (hash.startsWith('#sec-')) {
-          hash = '#prediction-' + (currentPredictionRaceId || '19');
+          hash = '#prediction-' + (currentPredictionRaceId || getDefaultPredictionRaceId());
           if (window.history && window.history.replaceState) {
             window.history.replaceState(null, '', hash);
           }
@@ -896,7 +917,7 @@ prediction_js_logic = """
         if (typeof localStorage !== 'undefined') {
           const saved = localStorage.getItem('keiba_active_route');
           if (saved && saved.startsWith('#sec-')) {
-            localStorage.setItem('keiba_active_route', '#prediction-' + (currentPredictionRaceId || '19'));
+            localStorage.setItem('keiba_active_route', '#prediction-' + (currentPredictionRaceId || getDefaultPredictionRaceId()));
           }
         }
 
@@ -923,16 +944,23 @@ prediction_js_logic = """
           return;
         }
 
-        // 2. 予想ページ ルート (#prediction または #prediction-17 など)
+        // 2. 予想ページ ルート (#prediction または #prediction-21 など)
         if (hash.startsWith('#prediction')) {
           closeModal();
           if (hash.startsWith('#prediction-')) {
             const targetId = hash.replace('#prediction-', '');
             if (typeof PREDICTION_DATA !== 'undefined' && PREDICTION_DATA.races && PREDICTION_DATA.races[targetId]) {
               currentPredictionRaceId = targetId;
+            } else {
+              currentPredictionRaceId = getDefaultPredictionRaceId();
             }
+          } else {
+            currentPredictionRaceId = getDefaultPredictionRaceId();
           }
-          const cleanRoute = '#prediction-' + (currentPredictionRaceId || '19');
+          const cleanRoute = '#prediction-' + (currentPredictionRaceId || getDefaultPredictionRaceId());
+          if (window.history && window.history.replaceState && window.location.hash !== cleanRoute) {
+            window.history.replaceState(null, '', cleanRoute);
+          }
           if (typeof localStorage !== 'undefined') {
             localStorage.setItem('keiba_active_route', cleanRoute);
             localStorage.setItem('keiba_last_main_view', 'prediction');
@@ -972,8 +1000,14 @@ prediction_js_logic = """
       }
 
       function switchView(viewName, shouldScroll = true, updateRoute = false) {
+        const resolvedRoute = (viewName === 'prediction')
+          ? ('#prediction-' + (currentPredictionRaceId || getDefaultPredictionRaceId()))
+          : (viewName === 'review' && typeof currentReviewRaceId !== 'undefined' && currentReviewRaceId)
+            ? ('#review-' + currentReviewRaceId)
+            : ('#' + viewName);
+
         if (updateRoute) {
-          navigateTo('#' + viewName);
+          navigateTo(resolvedRoute);
           return;
         }
 
@@ -981,7 +1015,7 @@ prediction_js_logic = """
         lastMainView = viewName;
         if (typeof localStorage !== 'undefined') {
           localStorage.setItem('keiba_last_main_view', viewName);
-          localStorage.setItem('keiba_active_route', '#' + viewName);
+          localStorage.setItem('keiba_active_route', resolvedRoute);
         }
 
         const calView = document.getElementById('view-calendar');
@@ -2276,6 +2310,7 @@ prediction_js_logic = """
         currentPredictionRaceId = raceId;
         if (typeof localStorage !== 'undefined') {
           localStorage.setItem('keiba_pred_race_id', raceId);
+          localStorage.setItem('keiba_active_route', '#prediction-' + raceId);
         }
         
         try { initOddsState(); } catch(e) { console.error('initOddsState error:', e); }
@@ -2302,8 +2337,7 @@ prediction_js_logic = """
         if (!container) return;
 
         if (!currentPredictionRaceId || !PREDICTION_DATA.races || !PREDICTION_DATA.races[currentPredictionRaceId]) {
-          const nextRace = getNextUpcomingRace();
-          currentPredictionRaceId = (nextRace && PREDICTION_DATA.races && PREDICTION_DATA.races[nextRace.id]) ? nextRace.id : '19';
+          currentPredictionRaceId = getDefaultPredictionRaceId();
         }
 
         try { initOddsState(); } catch(e) { console.error('initOddsState error:', e); }
@@ -4514,7 +4548,7 @@ event_listeners_js = """
           n.addEventListener('click', () => {
             const target = n.getAttribute('data-target');
             if (target === 'prediction') {
-              navigateTo('#prediction-' + currentPredictionRaceId);
+              navigateTo('#prediction-' + (currentPredictionRaceId || getDefaultPredictionRaceId()));
             } else if (target === 'review') {
               navigateTo('#review-' + currentReviewRaceId);
             } else {
@@ -5436,6 +5470,7 @@ init_app_block = """
         initPredictionEventListeners();
 
         if (typeof autoLifecycleEngine === 'function') autoLifecycleEngine();
+        if (!currentPredictionRaceId) currentPredictionRaceId = getDefaultPredictionRaceId();
         renderRaces();
         updateTabCounts();
         startNextRaceCountdown();
