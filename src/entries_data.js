@@ -933,7 +933,7 @@ export const ENTRIES_DATA = {
       "horseName": "セーニョレガーレ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "河嶋",
+      "jockey": "川田将雅",
       "stable": "河嶋 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -944,7 +944,7 @@ export const ENTRIES_DATA = {
       "horseName": "タプティ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "岡田",
+      "jockey": "池添謙一",
       "stable": "岡田稲男 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1098,7 +1098,7 @@ export const ENTRIES_DATA = {
       "horseName": "レイクイーン",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "中村",
+      "jockey": "坂井瑠星",
       "stable": "中村 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
