@@ -9140,7 +9140,7 @@ export const PREDICTION_DATA = {
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-08 23:45:28"
+      "oddsUpdatedAt": "2026-12-09 10:00:29"
     },
     "22": {
       "raceId": "22",
@@ -12581,5 +12581,5 @@ export const PREDICTION_DATA = {
     }
   ],
   "oddsStatus": "estimated",
-  "oddsUpdatedAt": "2026-12-08 23:45:28"
+  "oddsUpdatedAt": "2026-12-09 10:00:29"
 };
