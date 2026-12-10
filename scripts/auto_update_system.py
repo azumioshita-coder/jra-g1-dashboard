@@ -278,19 +278,22 @@ KNOWN_STARTER_JOCKEYS = {
 def clean_jockey_name(j):
     if not j:
         return '未定'
-    j = j.replace('Ｍ．', 'M.').replace('Ｃ．', 'C.').replace('Ａ．', 'A.').replace('Ｊ．', 'J.').replace('・', '.').strip()
+    j = j.replace('Ｍ．', 'M.').replace('Ｃ．', 'C.').replace('Ａ．', 'A.').replace('Ｊ．', 'J.').replace('Ｒ．', 'R.').replace('・', '.').strip()
     return JOCKEY_MAP.get(j, j)
 
 # Contender Ranking Dynamic Scoring Constants
 JOCKEY_BASE_SCORES = {
-    'ルメール': 98, 'C.ルメール': 98, '川田': 97, '川田将雅': 97,
+    'ルメール': 98, 'C.ルメール': 98, 'Ｃ．ルメール': 98, '川田': 97, '川田将雅': 97,
     '武豊': 96, 'C.デムーロ': 96, 'Ｃデムー': 96, 'モレイラ': 97, 'J.モレイラ': 97,
-    'ムーア': 96, 'レーン': 96, 'スミヨン': 96, 'プーシャ': 93, 'A.プーシャン': 93,
+    'ムーア': 96, 'レーン': 96, 'スミヨン': 96, 'キング': 95, 'R.キング': 95, 'プーシャ': 93, 'A.プーシャン': 93,
     '戸崎': 95, '戸崎圭太': 95, '坂井': 94, '坂井瑠星': 94, '松山': 94, '松山弘平': 94,
     'バルザローナ': 95, 'M.バルザローナ': 95, '横山武': 93, '横山武史': 93,
     '岩田望': 92, '岩田望来': 92, '西村淳': 91, '西村淳也': 91, '菅原明': 91, '菅原明良': 91,
     'ビュイック': 95, 'W.ビュイック': 95, 'マーカンド': 94, 'T.マーカンド': 94,
-    '横山典': 91, '横山典弘': 91, '田口': 88, '田口貫太': 88, '三浦': 89, '三浦皇成': 89,
+    '横山典': 91, '横山典弘': 91, '佐々木大輔': 91, '津村明秀': 91, '津村': 91,
+    '浜中俊': 90, '浜中': 90, '幸英明': 90, '幸': 90, '吉村誠之助': 89, '吉村': 89,
+    '松若風馬': 88, '松若': 88, '田口': 88, '田口貫太': 88, '三浦': 89, '三浦皇成': 89,
+    '小林美駒': 86, '国分恭介': 86, '藤懸貴志': 85,
     '荻野極': 86, '古川吉': 85, 'トーレス': 92, 'L.トーレス': 92, '丹内': 90, '丹内祐次': 90,
     '池添': 93, '池添謙一': 93, '横山和生': 93, '石川': 89, '石川裕紀人': 89,
     '斎藤新': 89, '斎藤': 89, '原優介': 87, '田山旺佑': 84
@@ -558,10 +561,15 @@ def compute_contender_ranking(race_id, starters_list, horse_db_data, race_meta=N
         # 6. 血統適性 (Pedigree: 15%)
         ped_base = 89
         father = s.get('father') or (h_info.get('pedigree', {}).get('sire') if isinstance(h_info.get('pedigree'), dict) else '') or (h_info.get('bloodline', {}).get('father') if isinstance(h_info.get('bloodline'), dict) else '') or ''
-        if any(f in father for f in ['スワーヴリチャード', 'キズナ', 'エピファネイア', 'ハーツクライ', 'ドゥラメンテ', 'ディープインパクト', 'Kingman', 'Dubawi', 'Night of Thunder', 'Ya Primo']):
+        dam_sire = (h_info.get('pedigree', {}).get('damSire') if isinstance(h_info.get('pedigree'), dict) else '') or ''
+        if any(f in father for f in ['スワーヴリチャード', 'キズナ', 'エピファネイア', 'ハーツクライ', 'ドゥラメンテ', 'ディープインパクト', 'コントレイル', 'サリオス', 'Too Darn Hot', 'Kingman', 'Dubawi', 'Night of Thunder', 'Ya Primo']):
             ped_base = 94
-        elif any(f in father for f in ['キタサンブラック', 'モーリス', 'ロードカナロア', 'ルーラーシップ', 'Frankel', 'Adlerflug']):
+        elif any(f in father for f in ['キタサンブラック', 'モーリス', 'ロードカナロア', 'ルーラーシップ', 'シスキン', 'リオンディーズ', 'エフフォーリア', 'タワーオブロンドン', 'リアルインパクト', 'Frankel', 'Adlerflug']):
             ped_base = 92
+        elif any(f in father for f in ['ドレフォン', 'ウインブライト', 'グレーターロンドン', 'ロジャーバローズ', 'ダノンスマッシュ']):
+            ped_base = 90
+        if any(d in dam_sire for d in ['ディープインパクト', 'ダイワメジャー', 'キングカメハメハ', 'クロフネ', 'Frankel']):
+            ped_base = min(96, ped_base + 1)
             
         # 総合期待度スコア (compositeScore)
         comp = round(
