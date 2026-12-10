@@ -7605,14 +7605,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "北村友一",
           "stable": "池添 (栗東)",
-          "odds": "25.7",
+          "odds": "25.8",
           "placeOdds": null,
           "pop": 7,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 442,
           "father": "サリオス",
-          "estimatedOdds": "25.7",
+          "estimatedOdds": "25.8",
           "estimatedPop": 7,
           "concerns": "",
           "campComment": {
@@ -7630,14 +7630,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "佐々木",
           "stable": "菊川 (美浦)",
-          "odds": "53.1",
+          "odds": "53.3",
           "placeOdds": null,
           "pop": 16,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 424,
           "father": "ウインブライト",
-          "estimatedOdds": "53.1",
+          "estimatedOdds": "53.3",
           "estimatedPop": 16,
           "concerns": "",
           "campComment": {
@@ -7657,16 +7657,22 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "幸英明",
           "stable": "加藤士 (美浦)",
-          "odds": "107.5",
+          "odds": "108.1",
           "placeOdds": null,
           "pop": 23,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 440,
           "father": "ドレフォン",
-          "estimatedOdds": "107.5",
+          "estimatedOdds": "108.1",
           "estimatedPop": 23,
-          "concerns": ""
+          "concerns": "",
+          "campComment": {
+            "trainer": "ーミアモール・加藤士師",
+            "trainerComment": "「期待していた馬。前走の鞍上は『距離が延びていい』と」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          }
         },
         {
           "waku": null,
@@ -7685,7 +7691,13 @@ export const PREDICTION_DATA = {
           "father": "コントレイル",
           "estimatedOdds": "10.8",
           "estimatedPop": 3,
-          "concerns": ""
+          "concerns": "",
+          "campComment": {
+            "trainer": "ティオブドリーム・昆助手",
+            "trainerComment": "「脚の回転の速さは本当にすごい。前走よりいいと思う」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          }
         },
         {
           "waku": null,
@@ -7695,14 +7707,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "浜中俊",
           "stable": "松永幹 (栗東)",
-          "odds": "21.4",
+          "odds": "21.5",
           "placeOdds": null,
           "pop": 5,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 460,
           "father": "キタサンブラック",
-          "estimatedOdds": "21.4",
+          "estimatedOdds": "21.5",
           "estimatedPop": 5,
           "concerns": ""
         },
@@ -7741,16 +7753,22 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "川田将雅",
           "stable": "河嶋 (栗東)",
-          "odds": "42.8",
+          "odds": "43.0",
           "placeOdds": null,
           "pop": 14,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 434,
           "father": "オルフェーヴル",
-          "estimatedOdds": "42.8",
+          "estimatedOdds": "43.0",
           "estimatedPop": 14,
-          "concerns": ""
+          "concerns": "",
+          "campComment": {
+            "trainer": "ーニョレガーレ・河嶋師",
+            "trainerComment": "「中1週なので半マイルで。騎乗者の感覚だと『使って上向いています』とのこと」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          }
         },
         {
           "waku": null,
@@ -7760,16 +7778,22 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "池添謙一",
           "stable": "岡田稲男 (栗東)",
-          "odds": "126.7",
+          "odds": "127.3",
           "placeOdds": null,
           "pop": 24,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 452,
           "father": "ダノンスマッシュ",
-          "estimatedOdds": "126.7",
+          "estimatedOdds": "127.3",
           "estimatedPop": 24,
-          "concerns": ""
+          "concerns": "",
+          "campComment": {
+            "trainer": "◆タプティ・大林助手",
+            "trainerComment": "「ジョッキーに感触をつかんでもらった。状態はいいです」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          }
         },
         {
           "waku": null,
@@ -7779,14 +7803,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "吉村",
           "stable": "手塚徳 (美浦)",
-          "odds": "50.8",
+          "odds": "51.0",
           "placeOdds": null,
           "pop": 15,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 444,
           "father": "エフフォーリア",
-          "estimatedOdds": "50.8",
+          "estimatedOdds": "51.0",
           "estimatedPop": 15,
           "concerns": "",
           "campComment": {
@@ -7804,14 +7828,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "小栗",
           "stable": "小栗 (栗東)",
-          "odds": "68.6",
+          "odds": "68.9",
           "placeOdds": null,
           "pop": 19,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 472,
           "father": "シスキン",
-          "estimatedOdds": "68.6",
+          "estimatedOdds": "68.9",
           "estimatedPop": 19,
           "concerns": ""
         },
@@ -7823,14 +7847,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "田山旺佑",
           "stable": "辻野 (栗東)",
-          "odds": "53.9",
+          "odds": "54.1",
           "placeOdds": null,
           "pop": 17,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 476,
           "father": "キタサンブラック",
-          "estimatedOdds": "53.9",
+          "estimatedOdds": "54.1",
           "estimatedPop": 17,
           "concerns": ""
         },
@@ -7842,14 +7866,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "西村淳也",
           "stable": "田島 (美浦)",
-          "odds": "26.2",
+          "odds": "26.4",
           "placeOdds": null,
           "pop": 8,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 470,
           "father": "エピファネイア",
-          "estimatedOdds": "26.2",
+          "estimatedOdds": "26.4",
           "estimatedPop": 8,
           "concerns": "",
           "campComment": {
@@ -7867,14 +7891,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "キング",
           "stable": "鈴木孝 (栗東)",
-          "odds": "24.3",
+          "odds": "24.4",
           "placeOdds": null,
           "pop": 6,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 446,
           "father": "タワーオブロンドン",
-          "estimatedOdds": "24.3",
+          "estimatedOdds": "24.4",
           "estimatedPop": 6,
           "concerns": "",
           "campComment": {
@@ -7892,14 +7916,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "田口貫太",
           "stable": "高野 (栗東)",
-          "odds": "72.0",
+          "odds": "72.4",
           "placeOdds": null,
           "pop": 21,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 454,
           "father": "エフフォーリア",
-          "estimatedOdds": "72.0",
+          "estimatedOdds": "72.4",
           "estimatedPop": 21,
           "concerns": ""
         },
@@ -7936,16 +7960,22 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "西園翔",
           "stable": "西園翔 (栗東)",
-          "odds": "90.7",
+          "odds": "91.1",
           "placeOdds": null,
           "pop": 22,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 476,
           "father": "エフフォーリア",
-          "estimatedOdds": "90.7",
+          "estimatedOdds": "91.1",
           "estimatedPop": 22,
-          "concerns": ""
+          "concerns": "",
+          "campComment": {
+            "trainer": "◆ラプチュラス・西園師",
+            "trainerComment": "「予定通りサッと。馬場が悪くても時計をまとめられていた」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          }
         },
         {
           "waku": null,
@@ -7955,14 +7985,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "松若",
           "stable": "東田 (栗東)",
-          "odds": "31.2",
+          "odds": "31.3",
           "placeOdds": null,
           "pop": 10,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 444,
           "father": "リアルインパクト",
-          "estimatedOdds": "31.2",
+          "estimatedOdds": "31.3",
           "estimatedPop": 10,
           "concerns": "",
           "campComment": {
@@ -7980,14 +8010,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "坂井瑠星",
           "stable": "黒岩 (美浦)",
-          "odds": "31.7",
+          "odds": "31.9",
           "placeOdds": null,
           "pop": 11,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 436,
           "father": "リオンディーズ",
-          "estimatedOdds": "31.7",
+          "estimatedOdds": "31.9",
           "estimatedPop": 11,
           "concerns": "",
           "campComment": {
@@ -7995,6 +8025,18 @@ export const PREDICTION_DATA = {
             "trainerComment": "「ゴール過ぎまで楽に走れた。トップスピードはいいものがある。力みもそんなに強くない」",
             "rating": "B+",
             "confidenceLabel": "順調・状態キープ"
+          },
+          "trainingGrade": "A",
+          "trainingCourse": "美浦W",
+          "trainingTime": "85.1-68.2-53.0-38.1-11.9",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "美浦W",
+            "jockey": "騎手/助手",
+            "time": "85.1-68.2-53.0-38.1-11.9",
+            "state": "単走",
+            "grade": "A+",
+            "comment": "トップ中央競馬POG【阪神JF　木曜追い切り】リサナウト豪快ストライドでラスト11秒9　黒岩師「2歳牝馬にしてはかなりの体力」(function() {"
           }
         },
         {
@@ -8005,16 +8047,22 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "昆",
           "stable": "昆 (栗東)",
-          "odds": "69.6",
+          "odds": "69.9",
           "placeOdds": null,
           "pop": 20,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 424,
           "father": "スワーヴリチャード",
-          "estimatedOdds": "69.6",
+          "estimatedOdds": "69.9",
           "estimatedPop": 20,
-          "concerns": ""
+          "concerns": "",
+          "campComment": {
+            "trainer": "♦ルミナレーヌ・昆助手",
+            "trainerComment": "「順調。きゃしゃだけど、芯がしっかりしていて体幹も強いです」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          }
         },
         {
           "waku": null,
@@ -8024,14 +8072,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "津村",
           "stable": "手塚久 (美浦)",
-          "odds": "15.5",
+          "odds": "14.3",
           "placeOdds": null,
           "pop": 4,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 444,
           "father": "Too Darn Hot",
-          "estimatedOdds": "15.5",
+          "estimatedOdds": "14.3",
           "estimatedPop": 4,
           "concerns": "",
           "campComment": {
@@ -8049,14 +8097,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "松永幹",
           "stable": "松永幹 (栗東)",
-          "odds": "60.8",
+          "odds": "61.1",
           "placeOdds": null,
           "pop": 18,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 432,
           "father": "Saxon Warrior",
-          "estimatedOdds": "60.8",
+          "estimatedOdds": "61.1",
           "estimatedPop": 18,
           "concerns": ""
         },
@@ -8068,14 +8116,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "坂井瑠星",
           "stable": "中村 (栗東)",
-          "odds": "40.0",
+          "odds": "40.2",
           "placeOdds": null,
           "pop": 13,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 420,
           "father": "グレーターロンドン",
-          "estimatedOdds": "40.0",
+          "estimatedOdds": "40.2",
           "estimatedPop": 13,
           "concerns": "",
           "campComment": {
@@ -8093,14 +8141,14 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "小林美",
           "stable": "松永康利 (美浦)",
-          "odds": "36.1",
+          "odds": "36.2",
           "placeOdds": null,
           "pop": 12,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 460,
           "father": "ロジャーバローズ",
-          "estimatedOdds": "36.1",
+          "estimatedOdds": "36.2",
           "estimatedPop": 12,
           "concerns": "",
           "campComment": {
@@ -8120,16 +8168,22 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "斎藤新",
           "stable": "斎藤誠 (美浦)",
-          "odds": "29.0",
+          "odds": "29.2",
           "placeOdds": null,
           "pop": 9,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 488,
           "father": "キタサンブラック",
-          "estimatedOdds": "29.0",
+          "estimatedOdds": "29.2",
           "estimatedPop": 9,
-          "concerns": ""
+          "concerns": "",
+          "campComment": {
+            "trainer": "フルワールド・斎藤誠師",
+            "trainerComment": "「折り合い重視。体がフィットしてきた。かなりの上積み」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          }
         }
       ],
       "occultSigns": [
@@ -8150,7 +8204,7 @@ export const PREDICTION_DATA = {
           "targets": []
         }
       ],
-      "entryStatus": "entry_scheduled",
+      "entryStatus": "starters_confirmed",
       "contenderRanking": [
         {
           "gate": null,
@@ -8245,6 +8299,62 @@ export const PREDICTION_DATA = {
         {
           "gate": null,
           "waku": null,
+          "horseName": "リサナウト",
+          "sexAge": "牝2",
+          "load": 55,
+          "jockey": "坂井瑠星",
+          "stable": "黒岩 (美浦)",
+          "odds": "31.9",
+          "pop": 11,
+          "scores": {
+            "training": 92,
+            "jockey": 96,
+            "course": 90,
+            "distance": 88,
+            "prevRace": 88,
+            "pedigree": 89
+          },
+          "factors": {
+            "workout": 92,
+            "jockey": 96,
+            "course": 90,
+            "distance": 88,
+            "lastRace": 88,
+            "pedigree": 89
+          },
+          "compositeScore": 90.9,
+          "totalScore": 90.9,
+          "stars": "★★★★☆",
+          "strengths": "坂井瑠星騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+          "comment": "坂井瑠星騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+          "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
+          "lastRaceWeight": 436,
+          "trainingGrade": "A",
+          "trainingCourse": "美浦W",
+          "trainingTime": "85.1-68.2-53.0-38.1-11.9",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "美浦W",
+            "jockey": "騎手/助手",
+            "time": "85.1-68.2-53.0-38.1-11.9",
+            "state": "単走",
+            "grade": "A+",
+            "comment": "トップ中央競馬POG【阪神JF　木曜追い切り】リサナウト豪快ストライドでラスト11秒9　黒岩師「2歳牝馬にしてはかなりの体力」(function() {"
+          },
+          "campComment": {
+            "trainer": "なに強くない」と黒岩調教師",
+            "trainerComment": "「ゴール過ぎまで楽に走れた。トップスピードはいいものがある。力みもそんなに強くない」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
+          "rank": 3,
+          "recommendedMark": "▲",
+          "grade": "S",
+          "gradeTag": "単穴警戒"
+        },
+        {
+          "gate": null,
+          "waku": null,
           "horseName": "シティオブドリーム",
           "sexAge": "牝2",
           "load": 55,
@@ -8275,10 +8385,16 @@ export const PREDICTION_DATA = {
           "comment": "【伏兵一角(10.8倍)】横山典弘騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 502,
-          "rank": 3,
-          "recommendedMark": "▲",
-          "grade": "S",
-          "gradeTag": "単穴警戒"
+          "campComment": {
+            "trainer": "ティオブドリーム・昆助手",
+            "trainerComment": "「脚の回転の速さは本当にすごい。前走よりいいと思う」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
+          "rank": 4,
+          "recommendedMark": "△",
+          "grade": "A+",
+          "gradeTag": "連下候補"
         },
         {
           "gate": null,
@@ -8288,7 +8404,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "西村淳也",
           "stable": "田島 (美浦)",
-          "odds": "26.2",
+          "odds": "26.4",
           "pop": 8,
           "scores": {
             "training": 84,
@@ -8319,50 +8435,6 @@ export const PREDICTION_DATA = {
             "rating": "B+",
             "confidenceLabel": "順調・状態キープ"
           },
-          "rank": 4,
-          "recommendedMark": "△",
-          "grade": "A+",
-          "gradeTag": "連下候補"
-        },
-        {
-          "gate": null,
-          "waku": null,
-          "horseName": "リサナウト",
-          "sexAge": "牝2",
-          "load": 55,
-          "jockey": "坂井瑠星",
-          "stable": "黒岩 (美浦)",
-          "odds": "31.7",
-          "pop": 11,
-          "scores": {
-            "training": 84,
-            "jockey": 96,
-            "course": 90,
-            "distance": 88,
-            "prevRace": 88,
-            "pedigree": 89
-          },
-          "factors": {
-            "workout": 84,
-            "jockey": 96,
-            "course": 90,
-            "distance": 88,
-            "lastRace": 88,
-            "pedigree": 89
-          },
-          "compositeScore": 89.2,
-          "totalScore": 89.2,
-          "stars": "★★★☆☆",
-          "strengths": "坂井瑠星騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-          "comment": "坂井瑠星騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-          "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-          "lastRaceWeight": 436,
-          "campComment": {
-            "trainer": "なに強くない」と黒岩調教師",
-            "trainerComment": "「ゴール過ぎまで楽に走れた。トップスピードはいいものがある。力みもそんなに強くない」",
-            "rating": "B+",
-            "confidenceLabel": "順調・状態キープ"
-          },
           "rank": 5,
           "recommendedMark": "△",
           "grade": "A+",
@@ -8376,7 +8448,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "池添謙一",
           "stable": "岡田稲男 (栗東)",
-          "odds": "126.7",
+          "odds": "127.3",
           "pop": 24,
           "scores": {
             "training": 84,
@@ -8401,10 +8473,60 @@ export const PREDICTION_DATA = {
           "comment": "池添謙一騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 452,
+          "campComment": {
+            "trainer": "◆タプティ・大林助手",
+            "trainerComment": "「ジョッキーに感触をつかんでもらった。状態はいいです」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
           "rank": 6,
           "recommendedMark": "☆",
           "grade": "A+",
           "gradeTag": "大穴警戒"
+        },
+        {
+          "gate": null,
+          "waku": null,
+          "horseName": "ルークウォーム",
+          "sexAge": "牝2",
+          "load": 55,
+          "jockey": "津村",
+          "stable": "手塚久 (美浦)",
+          "odds": "14.3",
+          "pop": 4,
+          "scores": {
+            "training": 84,
+            "jockey": 88,
+            "course": 90,
+            "distance": 92,
+            "prevRace": 91,
+            "pedigree": 89
+          },
+          "factors": {
+            "workout": 84,
+            "jockey": 88,
+            "course": 90,
+            "distance": 92,
+            "lastRace": 91,
+            "pedigree": 89
+          },
+          "compositeScore": 88.7,
+          "totalScore": 88.7,
+          "stars": "★★★☆☆",
+          "strengths": "【伏兵一角(14.3倍)】津村騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+          "comment": "【伏兵一角(14.3倍)】津村騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+          "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
+          "lastRaceWeight": 444,
+          "campComment": {
+            "trainer": "手塚久調教師",
+            "trainerComment": "「すごい動き。調教は一番動くね」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
+          "rank": 7,
+          "recommendedMark": "-",
+          "grade": "B+",
+          "gradeTag": "伏兵一考"
         },
         {
           "gate": null,
@@ -8414,7 +8536,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "斎藤新",
           "stable": "斎藤誠 (美浦)",
-          "odds": "29.0",
+          "odds": "29.2",
           "pop": 9,
           "scores": {
             "training": 84,
@@ -8439,7 +8561,13 @@ export const PREDICTION_DATA = {
           "comment": "斎藤新騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 488,
-          "rank": 7,
+          "campComment": {
+            "trainer": "フルワールド・斎藤誠師",
+            "trainerComment": "「折り合い重視。体がフィットしてきた。かなりの上積み」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
+          "rank": 8,
           "recommendedMark": "-",
           "grade": "B+",
           "gradeTag": "伏兵一考"
@@ -8452,7 +8580,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "川田将雅",
           "stable": "河嶋 (栗東)",
-          "odds": "42.8",
+          "odds": "43.0",
           "pop": 14,
           "scores": {
             "training": 84,
@@ -8477,7 +8605,13 @@ export const PREDICTION_DATA = {
           "comment": "川田将雅騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 434,
-          "rank": 8,
+          "campComment": {
+            "trainer": "ーニョレガーレ・河嶋師",
+            "trainerComment": "「中1週なので半マイルで。騎乗者の感覚だと『使って上向いています』とのこと」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
+          "rank": 9,
           "recommendedMark": "-",
           "grade": "B+",
           "gradeTag": "伏兵一考"
@@ -8490,7 +8624,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "浜中俊",
           "stable": "松永幹 (栗東)",
-          "odds": "21.4",
+          "odds": "21.5",
           "pop": 5,
           "scores": {
             "training": 84,
@@ -8515,7 +8649,7 @@ export const PREDICTION_DATA = {
           "comment": "浜中俊騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 460,
-          "rank": 9,
+          "rank": 10,
           "recommendedMark": "-",
           "grade": "B+",
           "gradeTag": "伏兵一考"
@@ -8528,7 +8662,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "小林美",
           "stable": "松永康利 (美浦)",
-          "odds": "36.1",
+          "odds": "36.2",
           "pop": 12,
           "scores": {
             "training": 84,
@@ -8561,7 +8695,7 @@ export const PREDICTION_DATA = {
             "trainer": "松永康調教師",
             "trainerComment": "「順調です。前回も放牧先から体重を増やして戻ってきたし、一戦ごとに増えているのは成長力だと思う。すごいよね」"
           },
-          "rank": 10,
+          "rank": 11,
           "recommendedMark": "-",
           "grade": "B+",
           "gradeTag": "伏兵一考"
@@ -8574,7 +8708,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "坂井瑠星",
           "stable": "中村 (栗東)",
-          "odds": "40.0",
+          "odds": "40.2",
           "pop": 13,
           "scores": {
             "training": 84,
@@ -8605,50 +8739,6 @@ export const PREDICTION_DATA = {
             "rating": "B+",
             "confidenceLabel": "順調・状態キープ"
           },
-          "rank": 11,
-          "recommendedMark": "-",
-          "grade": "B+",
-          "gradeTag": "伏兵一考"
-        },
-        {
-          "gate": null,
-          "waku": null,
-          "horseName": "ルークウォーム",
-          "sexAge": "牝2",
-          "load": 55,
-          "jockey": "津村",
-          "stable": "手塚久 (美浦)",
-          "odds": "15.5",
-          "pop": 4,
-          "scores": {
-            "training": 84,
-            "jockey": 88,
-            "course": 90,
-            "distance": 88,
-            "prevRace": 88,
-            "pedigree": 89
-          },
-          "factors": {
-            "workout": 84,
-            "jockey": 88,
-            "course": 90,
-            "distance": 88,
-            "lastRace": 88,
-            "pedigree": 89
-          },
-          "compositeScore": 87.7,
-          "totalScore": 87.7,
-          "stars": "★★★☆☆",
-          "strengths": "津村騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-          "comment": "津村騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-          "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-          "lastRaceWeight": 444,
-          "campComment": {
-            "trainer": "手塚久調教師",
-            "trainerComment": "「すごい動き。調教は一番動くね」",
-            "rating": "B+",
-            "confidenceLabel": "順調・状態キープ"
-          },
           "rank": 12,
           "recommendedMark": "-",
           "grade": "B+",
@@ -8662,7 +8752,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "キング",
           "stable": "鈴木孝 (栗東)",
-          "odds": "24.3",
+          "odds": "24.4",
           "pop": 6,
           "scores": {
             "training": 84,
@@ -8706,7 +8796,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "北村友一",
           "stable": "池添 (栗東)",
-          "odds": "25.7",
+          "odds": "25.8",
           "pop": 7,
           "scores": {
             "training": 84,
@@ -8750,7 +8840,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "松若",
           "stable": "東田 (栗東)",
-          "odds": "31.2",
+          "odds": "31.3",
           "pop": 10,
           "scores": {
             "training": 84,
@@ -8794,7 +8884,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "昆",
           "stable": "昆 (栗東)",
-          "odds": "69.6",
+          "odds": "69.9",
           "pop": 20,
           "scores": {
             "training": 84,
@@ -8819,6 +8909,12 @@ export const PREDICTION_DATA = {
           "comment": "昆騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 424,
+          "campComment": {
+            "trainer": "♦ルミナレーヌ・昆助手",
+            "trainerComment": "「順調。きゃしゃだけど、芯がしっかりしていて体幹も強いです」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
           "rank": 16,
           "recommendedMark": "-",
           "grade": "B+",
@@ -8832,7 +8928,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "田口貫太",
           "stable": "高野 (栗東)",
-          "odds": "72.0",
+          "odds": "72.4",
           "pop": 21,
           "scores": {
             "training": 84,
@@ -8870,7 +8966,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "吉村",
           "stable": "手塚徳 (美浦)",
-          "odds": "50.8",
+          "odds": "51.0",
           "pop": 15,
           "scores": {
             "training": 84,
@@ -8914,7 +9010,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "佐々木",
           "stable": "菊川 (美浦)",
-          "odds": "53.1",
+          "odds": "53.3",
           "pop": 16,
           "scores": {
             "training": 84,
@@ -8960,7 +9056,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "田山旺佑",
           "stable": "辻野 (栗東)",
-          "odds": "53.9",
+          "odds": "54.1",
           "pop": 17,
           "scores": {
             "training": 84,
@@ -8998,7 +9094,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "松永幹",
           "stable": "松永幹 (栗東)",
-          "odds": "60.8",
+          "odds": "61.1",
           "pop": 18,
           "scores": {
             "training": 84,
@@ -9036,7 +9132,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "小栗",
           "stable": "小栗 (栗東)",
-          "odds": "68.6",
+          "odds": "68.9",
           "pop": 19,
           "scores": {
             "training": 84,
@@ -9074,7 +9170,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "西園翔",
           "stable": "西園翔 (栗東)",
-          "odds": "90.7",
+          "odds": "91.1",
           "pop": 22,
           "scores": {
             "training": 84,
@@ -9099,6 +9195,12 @@ export const PREDICTION_DATA = {
           "comment": "西園翔騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 476,
+          "campComment": {
+            "trainer": "◆ラプチュラス・西園師",
+            "trainerComment": "「予定通りサッと。馬場が悪くても時計をまとめられていた」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
           "rank": 23,
           "recommendedMark": "-",
           "grade": "B+",
@@ -9112,7 +9214,7 @@ export const PREDICTION_DATA = {
           "load": 55,
           "jockey": "幸英明",
           "stable": "加藤士 (美浦)",
-          "odds": "107.5",
+          "odds": "108.1",
           "pop": 23,
           "scores": {
             "training": 84,
@@ -9137,6 +9239,12 @@ export const PREDICTION_DATA = {
           "comment": "幸英明騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 440,
+          "campComment": {
+            "trainer": "ーミアモール・加藤士師",
+            "trainerComment": "「期待していた馬。前走の鞍上は『距離が延びていい』と」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
           "rank": 24,
           "recommendedMark": "-",
           "grade": "B+",
@@ -9144,7 +9252,7 @@ export const PREDICTION_DATA = {
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-09 22:46:30"
+      "oddsUpdatedAt": "2026-12-10 13:46:31"
     },
     "22": {
       "raceId": "22",
@@ -10907,14 +11015,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "北村友一",
       "stable": "池添 (栗東)",
-      "odds": "25.7",
+      "odds": "25.8",
       "placeOdds": null,
       "pop": 7,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 442,
       "father": "サリオス",
-      "estimatedOdds": "25.7",
+      "estimatedOdds": "25.8",
       "estimatedPop": 7,
       "concerns": "",
       "campComment": {
@@ -10932,14 +11040,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "佐々木",
       "stable": "菊川 (美浦)",
-      "odds": "53.1",
+      "odds": "53.3",
       "placeOdds": null,
       "pop": 16,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 424,
       "father": "ウインブライト",
-      "estimatedOdds": "53.1",
+      "estimatedOdds": "53.3",
       "estimatedPop": 16,
       "concerns": "",
       "campComment": {
@@ -10959,16 +11067,22 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "幸英明",
       "stable": "加藤士 (美浦)",
-      "odds": "107.5",
+      "odds": "108.1",
       "placeOdds": null,
       "pop": 23,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 440,
       "father": "ドレフォン",
-      "estimatedOdds": "107.5",
+      "estimatedOdds": "108.1",
       "estimatedPop": 23,
-      "concerns": ""
+      "concerns": "",
+      "campComment": {
+        "trainer": "ーミアモール・加藤士師",
+        "trainerComment": "「期待していた馬。前走の鞍上は『距離が延びていい』と」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      }
     },
     {
       "waku": null,
@@ -10987,7 +11101,13 @@ export const PREDICTION_DATA = {
       "father": "コントレイル",
       "estimatedOdds": "10.8",
       "estimatedPop": 3,
-      "concerns": ""
+      "concerns": "",
+      "campComment": {
+        "trainer": "ティオブドリーム・昆助手",
+        "trainerComment": "「脚の回転の速さは本当にすごい。前走よりいいと思う」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      }
     },
     {
       "waku": null,
@@ -10997,14 +11117,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "浜中俊",
       "stable": "松永幹 (栗東)",
-      "odds": "21.4",
+      "odds": "21.5",
       "placeOdds": null,
       "pop": 5,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 460,
       "father": "キタサンブラック",
-      "estimatedOdds": "21.4",
+      "estimatedOdds": "21.5",
       "estimatedPop": 5,
       "concerns": ""
     },
@@ -11043,16 +11163,22 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "川田将雅",
       "stable": "河嶋 (栗東)",
-      "odds": "42.8",
+      "odds": "43.0",
       "placeOdds": null,
       "pop": 14,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 434,
       "father": "オルフェーヴル",
-      "estimatedOdds": "42.8",
+      "estimatedOdds": "43.0",
       "estimatedPop": 14,
-      "concerns": ""
+      "concerns": "",
+      "campComment": {
+        "trainer": "ーニョレガーレ・河嶋師",
+        "trainerComment": "「中1週なので半マイルで。騎乗者の感覚だと『使って上向いています』とのこと」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      }
     },
     {
       "waku": null,
@@ -11062,16 +11188,22 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "池添謙一",
       "stable": "岡田稲男 (栗東)",
-      "odds": "126.7",
+      "odds": "127.3",
       "placeOdds": null,
       "pop": 24,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 452,
       "father": "ダノンスマッシュ",
-      "estimatedOdds": "126.7",
+      "estimatedOdds": "127.3",
       "estimatedPop": 24,
-      "concerns": ""
+      "concerns": "",
+      "campComment": {
+        "trainer": "◆タプティ・大林助手",
+        "trainerComment": "「ジョッキーに感触をつかんでもらった。状態はいいです」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      }
     },
     {
       "waku": null,
@@ -11081,14 +11213,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "吉村",
       "stable": "手塚徳 (美浦)",
-      "odds": "50.8",
+      "odds": "51.0",
       "placeOdds": null,
       "pop": 15,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 444,
       "father": "エフフォーリア",
-      "estimatedOdds": "50.8",
+      "estimatedOdds": "51.0",
       "estimatedPop": 15,
       "concerns": "",
       "campComment": {
@@ -11106,14 +11238,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "小栗",
       "stable": "小栗 (栗東)",
-      "odds": "68.6",
+      "odds": "68.9",
       "placeOdds": null,
       "pop": 19,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 472,
       "father": "シスキン",
-      "estimatedOdds": "68.6",
+      "estimatedOdds": "68.9",
       "estimatedPop": 19,
       "concerns": ""
     },
@@ -11125,14 +11257,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "田山旺佑",
       "stable": "辻野 (栗東)",
-      "odds": "53.9",
+      "odds": "54.1",
       "placeOdds": null,
       "pop": 17,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 476,
       "father": "キタサンブラック",
-      "estimatedOdds": "53.9",
+      "estimatedOdds": "54.1",
       "estimatedPop": 17,
       "concerns": ""
     },
@@ -11144,14 +11276,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "西村淳也",
       "stable": "田島 (美浦)",
-      "odds": "26.2",
+      "odds": "26.4",
       "placeOdds": null,
       "pop": 8,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 470,
       "father": "エピファネイア",
-      "estimatedOdds": "26.2",
+      "estimatedOdds": "26.4",
       "estimatedPop": 8,
       "concerns": "",
       "campComment": {
@@ -11169,14 +11301,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "キング",
       "stable": "鈴木孝 (栗東)",
-      "odds": "24.3",
+      "odds": "24.4",
       "placeOdds": null,
       "pop": 6,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 446,
       "father": "タワーオブロンドン",
-      "estimatedOdds": "24.3",
+      "estimatedOdds": "24.4",
       "estimatedPop": 6,
       "concerns": "",
       "campComment": {
@@ -11194,14 +11326,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "田口貫太",
       "stable": "高野 (栗東)",
-      "odds": "72.0",
+      "odds": "72.4",
       "placeOdds": null,
       "pop": 21,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 454,
       "father": "エフフォーリア",
-      "estimatedOdds": "72.0",
+      "estimatedOdds": "72.4",
       "estimatedPop": 21,
       "concerns": ""
     },
@@ -11238,16 +11370,22 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "西園翔",
       "stable": "西園翔 (栗東)",
-      "odds": "90.7",
+      "odds": "91.1",
       "placeOdds": null,
       "pop": 22,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 476,
       "father": "エフフォーリア",
-      "estimatedOdds": "90.7",
+      "estimatedOdds": "91.1",
       "estimatedPop": 22,
-      "concerns": ""
+      "concerns": "",
+      "campComment": {
+        "trainer": "◆ラプチュラス・西園師",
+        "trainerComment": "「予定通りサッと。馬場が悪くても時計をまとめられていた」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      }
     },
     {
       "waku": null,
@@ -11257,14 +11395,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "松若",
       "stable": "東田 (栗東)",
-      "odds": "31.2",
+      "odds": "31.3",
       "placeOdds": null,
       "pop": 10,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 444,
       "father": "リアルインパクト",
-      "estimatedOdds": "31.2",
+      "estimatedOdds": "31.3",
       "estimatedPop": 10,
       "concerns": "",
       "campComment": {
@@ -11282,14 +11420,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "坂井瑠星",
       "stable": "黒岩 (美浦)",
-      "odds": "31.7",
+      "odds": "31.9",
       "placeOdds": null,
       "pop": 11,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 436,
       "father": "リオンディーズ",
-      "estimatedOdds": "31.7",
+      "estimatedOdds": "31.9",
       "estimatedPop": 11,
       "concerns": "",
       "campComment": {
@@ -11297,6 +11435,18 @@ export const PREDICTION_DATA = {
         "trainerComment": "「ゴール過ぎまで楽に走れた。トップスピードはいいものがある。力みもそんなに強くない」",
         "rating": "B+",
         "confidenceLabel": "順調・状態キープ"
+      },
+      "trainingGrade": "A",
+      "trainingCourse": "美浦W",
+      "trainingTime": "85.1-68.2-53.0-38.1-11.9",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "美浦W",
+        "jockey": "騎手/助手",
+        "time": "85.1-68.2-53.0-38.1-11.9",
+        "state": "単走",
+        "grade": "A+",
+        "comment": "トップ中央競馬POG【阪神JF　木曜追い切り】リサナウト豪快ストライドでラスト11秒9　黒岩師「2歳牝馬にしてはかなりの体力」(function() {"
       }
     },
     {
@@ -11307,16 +11457,22 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "昆",
       "stable": "昆 (栗東)",
-      "odds": "69.6",
+      "odds": "69.9",
       "placeOdds": null,
       "pop": 20,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 424,
       "father": "スワーヴリチャード",
-      "estimatedOdds": "69.6",
+      "estimatedOdds": "69.9",
       "estimatedPop": 20,
-      "concerns": ""
+      "concerns": "",
+      "campComment": {
+        "trainer": "♦ルミナレーヌ・昆助手",
+        "trainerComment": "「順調。きゃしゃだけど、芯がしっかりしていて体幹も強いです」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      }
     },
     {
       "waku": null,
@@ -11326,14 +11482,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "津村",
       "stable": "手塚久 (美浦)",
-      "odds": "15.5",
+      "odds": "14.3",
       "placeOdds": null,
       "pop": 4,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 444,
       "father": "Too Darn Hot",
-      "estimatedOdds": "15.5",
+      "estimatedOdds": "14.3",
       "estimatedPop": 4,
       "concerns": "",
       "campComment": {
@@ -11351,14 +11507,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "松永幹",
       "stable": "松永幹 (栗東)",
-      "odds": "60.8",
+      "odds": "61.1",
       "placeOdds": null,
       "pop": 18,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 432,
       "father": "Saxon Warrior",
-      "estimatedOdds": "60.8",
+      "estimatedOdds": "61.1",
       "estimatedPop": 18,
       "concerns": ""
     },
@@ -11370,14 +11526,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "坂井瑠星",
       "stable": "中村 (栗東)",
-      "odds": "40.0",
+      "odds": "40.2",
       "placeOdds": null,
       "pop": 13,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 420,
       "father": "グレーターロンドン",
-      "estimatedOdds": "40.0",
+      "estimatedOdds": "40.2",
       "estimatedPop": 13,
       "concerns": "",
       "campComment": {
@@ -11395,14 +11551,14 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "小林美",
       "stable": "松永康利 (美浦)",
-      "odds": "36.1",
+      "odds": "36.2",
       "placeOdds": null,
       "pop": 12,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 460,
       "father": "ロジャーバローズ",
-      "estimatedOdds": "36.1",
+      "estimatedOdds": "36.2",
       "estimatedPop": 12,
       "concerns": "",
       "campComment": {
@@ -11422,16 +11578,22 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "斎藤新",
       "stable": "斎藤誠 (美浦)",
-      "odds": "29.0",
+      "odds": "29.2",
       "placeOdds": null,
       "pop": 9,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 488,
       "father": "キタサンブラック",
-      "estimatedOdds": "29.0",
+      "estimatedOdds": "29.2",
       "estimatedPop": 9,
-      "concerns": ""
+      "concerns": "",
+      "campComment": {
+        "trainer": "フルワールド・斎藤誠師",
+        "trainerComment": "「折り合い重視。体がフィットしてきた。かなりの上積み」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      }
     }
   ],
   "jockeysCompatibility": [
@@ -11595,7 +11757,7 @@ export const PREDICTION_DATA = {
       }
     ]
   },
-  "entryStatus": "entry_scheduled",
+  "entryStatus": "starters_confirmed",
   "contenderRanking": [
     {
       "gate": null,
@@ -11690,6 +11852,62 @@ export const PREDICTION_DATA = {
     {
       "gate": null,
       "waku": null,
+      "horseName": "リサナウト",
+      "sexAge": "牝2",
+      "load": 55,
+      "jockey": "坂井瑠星",
+      "stable": "黒岩 (美浦)",
+      "odds": "31.9",
+      "pop": 11,
+      "scores": {
+        "training": 92,
+        "jockey": 96,
+        "course": 90,
+        "distance": 88,
+        "prevRace": 88,
+        "pedigree": 89
+      },
+      "factors": {
+        "workout": 92,
+        "jockey": 96,
+        "course": 90,
+        "distance": 88,
+        "lastRace": 88,
+        "pedigree": 89
+      },
+      "compositeScore": 90.9,
+      "totalScore": 90.9,
+      "stars": "★★★★☆",
+      "strengths": "坂井瑠星騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+      "comment": "坂井瑠星騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+      "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
+      "lastRaceWeight": 436,
+      "trainingGrade": "A",
+      "trainingCourse": "美浦W",
+      "trainingTime": "85.1-68.2-53.0-38.1-11.9",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "美浦W",
+        "jockey": "騎手/助手",
+        "time": "85.1-68.2-53.0-38.1-11.9",
+        "state": "単走",
+        "grade": "A+",
+        "comment": "トップ中央競馬POG【阪神JF　木曜追い切り】リサナウト豪快ストライドでラスト11秒9　黒岩師「2歳牝馬にしてはかなりの体力」(function() {"
+      },
+      "campComment": {
+        "trainer": "なに強くない」と黒岩調教師",
+        "trainerComment": "「ゴール過ぎまで楽に走れた。トップスピードはいいものがある。力みもそんなに強くない」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
+      "rank": 3,
+      "recommendedMark": "▲",
+      "grade": "S",
+      "gradeTag": "単穴警戒"
+    },
+    {
+      "gate": null,
+      "waku": null,
       "horseName": "シティオブドリーム",
       "sexAge": "牝2",
       "load": 55,
@@ -11720,10 +11938,16 @@ export const PREDICTION_DATA = {
       "comment": "【伏兵一角(10.8倍)】横山典弘騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 502,
-      "rank": 3,
-      "recommendedMark": "▲",
-      "grade": "S",
-      "gradeTag": "単穴警戒"
+      "campComment": {
+        "trainer": "ティオブドリーム・昆助手",
+        "trainerComment": "「脚の回転の速さは本当にすごい。前走よりいいと思う」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
+      "rank": 4,
+      "recommendedMark": "△",
+      "grade": "A+",
+      "gradeTag": "連下候補"
     },
     {
       "gate": null,
@@ -11733,7 +11957,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "西村淳也",
       "stable": "田島 (美浦)",
-      "odds": "26.2",
+      "odds": "26.4",
       "pop": 8,
       "scores": {
         "training": 84,
@@ -11764,50 +11988,6 @@ export const PREDICTION_DATA = {
         "rating": "B+",
         "confidenceLabel": "順調・状態キープ"
       },
-      "rank": 4,
-      "recommendedMark": "△",
-      "grade": "A+",
-      "gradeTag": "連下候補"
-    },
-    {
-      "gate": null,
-      "waku": null,
-      "horseName": "リサナウト",
-      "sexAge": "牝2",
-      "load": 55,
-      "jockey": "坂井瑠星",
-      "stable": "黒岩 (美浦)",
-      "odds": "31.7",
-      "pop": 11,
-      "scores": {
-        "training": 84,
-        "jockey": 96,
-        "course": 90,
-        "distance": 88,
-        "prevRace": 88,
-        "pedigree": 89
-      },
-      "factors": {
-        "workout": 84,
-        "jockey": 96,
-        "course": 90,
-        "distance": 88,
-        "lastRace": 88,
-        "pedigree": 89
-      },
-      "compositeScore": 89.2,
-      "totalScore": 89.2,
-      "stars": "★★★☆☆",
-      "strengths": "坂井瑠星騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-      "comment": "坂井瑠星騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-      "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-      "lastRaceWeight": 436,
-      "campComment": {
-        "trainer": "なに強くない」と黒岩調教師",
-        "trainerComment": "「ゴール過ぎまで楽に走れた。トップスピードはいいものがある。力みもそんなに強くない」",
-        "rating": "B+",
-        "confidenceLabel": "順調・状態キープ"
-      },
       "rank": 5,
       "recommendedMark": "△",
       "grade": "A+",
@@ -11821,7 +12001,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "池添謙一",
       "stable": "岡田稲男 (栗東)",
-      "odds": "126.7",
+      "odds": "127.3",
       "pop": 24,
       "scores": {
         "training": 84,
@@ -11846,10 +12026,60 @@ export const PREDICTION_DATA = {
       "comment": "池添謙一騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 452,
+      "campComment": {
+        "trainer": "◆タプティ・大林助手",
+        "trainerComment": "「ジョッキーに感触をつかんでもらった。状態はいいです」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
       "rank": 6,
       "recommendedMark": "☆",
       "grade": "A+",
       "gradeTag": "大穴警戒"
+    },
+    {
+      "gate": null,
+      "waku": null,
+      "horseName": "ルークウォーム",
+      "sexAge": "牝2",
+      "load": 55,
+      "jockey": "津村",
+      "stable": "手塚久 (美浦)",
+      "odds": "14.3",
+      "pop": 4,
+      "scores": {
+        "training": 84,
+        "jockey": 88,
+        "course": 90,
+        "distance": 92,
+        "prevRace": 91,
+        "pedigree": 89
+      },
+      "factors": {
+        "workout": 84,
+        "jockey": 88,
+        "course": 90,
+        "distance": 92,
+        "lastRace": 91,
+        "pedigree": 89
+      },
+      "compositeScore": 88.7,
+      "totalScore": 88.7,
+      "stars": "★★★☆☆",
+      "strengths": "【伏兵一角(14.3倍)】津村騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+      "comment": "【伏兵一角(14.3倍)】津村騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+      "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
+      "lastRaceWeight": 444,
+      "campComment": {
+        "trainer": "手塚久調教師",
+        "trainerComment": "「すごい動き。調教は一番動くね」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
+      "rank": 7,
+      "recommendedMark": "-",
+      "grade": "B+",
+      "gradeTag": "伏兵一考"
     },
     {
       "gate": null,
@@ -11859,7 +12089,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "斎藤新",
       "stable": "斎藤誠 (美浦)",
-      "odds": "29.0",
+      "odds": "29.2",
       "pop": 9,
       "scores": {
         "training": 84,
@@ -11884,7 +12114,13 @@ export const PREDICTION_DATA = {
       "comment": "斎藤新騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 488,
-      "rank": 7,
+      "campComment": {
+        "trainer": "フルワールド・斎藤誠師",
+        "trainerComment": "「折り合い重視。体がフィットしてきた。かなりの上積み」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
+      "rank": 8,
       "recommendedMark": "-",
       "grade": "B+",
       "gradeTag": "伏兵一考"
@@ -11897,7 +12133,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "川田将雅",
       "stable": "河嶋 (栗東)",
-      "odds": "42.8",
+      "odds": "43.0",
       "pop": 14,
       "scores": {
         "training": 84,
@@ -11922,7 +12158,13 @@ export const PREDICTION_DATA = {
       "comment": "川田将雅騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 434,
-      "rank": 8,
+      "campComment": {
+        "trainer": "ーニョレガーレ・河嶋師",
+        "trainerComment": "「中1週なので半マイルで。騎乗者の感覚だと『使って上向いています』とのこと」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
+      "rank": 9,
       "recommendedMark": "-",
       "grade": "B+",
       "gradeTag": "伏兵一考"
@@ -11935,7 +12177,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "浜中俊",
       "stable": "松永幹 (栗東)",
-      "odds": "21.4",
+      "odds": "21.5",
       "pop": 5,
       "scores": {
         "training": 84,
@@ -11960,7 +12202,7 @@ export const PREDICTION_DATA = {
       "comment": "浜中俊騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 460,
-      "rank": 9,
+      "rank": 10,
       "recommendedMark": "-",
       "grade": "B+",
       "gradeTag": "伏兵一考"
@@ -11973,7 +12215,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "小林美",
       "stable": "松永康利 (美浦)",
-      "odds": "36.1",
+      "odds": "36.2",
       "pop": 12,
       "scores": {
         "training": 84,
@@ -12006,7 +12248,7 @@ export const PREDICTION_DATA = {
         "trainer": "松永康調教師",
         "trainerComment": "「順調です。前回も放牧先から体重を増やして戻ってきたし、一戦ごとに増えているのは成長力だと思う。すごいよね」"
       },
-      "rank": 10,
+      "rank": 11,
       "recommendedMark": "-",
       "grade": "B+",
       "gradeTag": "伏兵一考"
@@ -12019,7 +12261,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "坂井瑠星",
       "stable": "中村 (栗東)",
-      "odds": "40.0",
+      "odds": "40.2",
       "pop": 13,
       "scores": {
         "training": 84,
@@ -12050,50 +12292,6 @@ export const PREDICTION_DATA = {
         "rating": "B+",
         "confidenceLabel": "順調・状態キープ"
       },
-      "rank": 11,
-      "recommendedMark": "-",
-      "grade": "B+",
-      "gradeTag": "伏兵一考"
-    },
-    {
-      "gate": null,
-      "waku": null,
-      "horseName": "ルークウォーム",
-      "sexAge": "牝2",
-      "load": 55,
-      "jockey": "津村",
-      "stable": "手塚久 (美浦)",
-      "odds": "15.5",
-      "pop": 4,
-      "scores": {
-        "training": 84,
-        "jockey": 88,
-        "course": 90,
-        "distance": 88,
-        "prevRace": 88,
-        "pedigree": 89
-      },
-      "factors": {
-        "workout": 84,
-        "jockey": 88,
-        "course": 90,
-        "distance": 88,
-        "lastRace": 88,
-        "pedigree": 89
-      },
-      "compositeScore": 87.7,
-      "totalScore": 87.7,
-      "stars": "★★★☆☆",
-      "strengths": "津村騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-      "comment": "津村騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-      "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-      "lastRaceWeight": 444,
-      "campComment": {
-        "trainer": "手塚久調教師",
-        "trainerComment": "「すごい動き。調教は一番動くね」",
-        "rating": "B+",
-        "confidenceLabel": "順調・状態キープ"
-      },
       "rank": 12,
       "recommendedMark": "-",
       "grade": "B+",
@@ -12107,7 +12305,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "キング",
       "stable": "鈴木孝 (栗東)",
-      "odds": "24.3",
+      "odds": "24.4",
       "pop": 6,
       "scores": {
         "training": 84,
@@ -12151,7 +12349,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "北村友一",
       "stable": "池添 (栗東)",
-      "odds": "25.7",
+      "odds": "25.8",
       "pop": 7,
       "scores": {
         "training": 84,
@@ -12195,7 +12393,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "松若",
       "stable": "東田 (栗東)",
-      "odds": "31.2",
+      "odds": "31.3",
       "pop": 10,
       "scores": {
         "training": 84,
@@ -12239,7 +12437,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "昆",
       "stable": "昆 (栗東)",
-      "odds": "69.6",
+      "odds": "69.9",
       "pop": 20,
       "scores": {
         "training": 84,
@@ -12264,6 +12462,12 @@ export const PREDICTION_DATA = {
       "comment": "昆騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 424,
+      "campComment": {
+        "trainer": "♦ルミナレーヌ・昆助手",
+        "trainerComment": "「順調。きゃしゃだけど、芯がしっかりしていて体幹も強いです」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
       "rank": 16,
       "recommendedMark": "-",
       "grade": "B+",
@@ -12277,7 +12481,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "田口貫太",
       "stable": "高野 (栗東)",
-      "odds": "72.0",
+      "odds": "72.4",
       "pop": 21,
       "scores": {
         "training": 84,
@@ -12315,7 +12519,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "吉村",
       "stable": "手塚徳 (美浦)",
-      "odds": "50.8",
+      "odds": "51.0",
       "pop": 15,
       "scores": {
         "training": 84,
@@ -12359,7 +12563,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "佐々木",
       "stable": "菊川 (美浦)",
-      "odds": "53.1",
+      "odds": "53.3",
       "pop": 16,
       "scores": {
         "training": 84,
@@ -12405,7 +12609,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "田山旺佑",
       "stable": "辻野 (栗東)",
-      "odds": "53.9",
+      "odds": "54.1",
       "pop": 17,
       "scores": {
         "training": 84,
@@ -12443,7 +12647,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "松永幹",
       "stable": "松永幹 (栗東)",
-      "odds": "60.8",
+      "odds": "61.1",
       "pop": 18,
       "scores": {
         "training": 84,
@@ -12481,7 +12685,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "小栗",
       "stable": "小栗 (栗東)",
-      "odds": "68.6",
+      "odds": "68.9",
       "pop": 19,
       "scores": {
         "training": 84,
@@ -12519,7 +12723,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "西園翔",
       "stable": "西園翔 (栗東)",
-      "odds": "90.7",
+      "odds": "91.1",
       "pop": 22,
       "scores": {
         "training": 84,
@@ -12544,6 +12748,12 @@ export const PREDICTION_DATA = {
       "comment": "西園翔騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 476,
+      "campComment": {
+        "trainer": "◆ラプチュラス・西園師",
+        "trainerComment": "「予定通りサッと。馬場が悪くても時計をまとめられていた」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
       "rank": 23,
       "recommendedMark": "-",
       "grade": "B+",
@@ -12557,7 +12767,7 @@ export const PREDICTION_DATA = {
       "load": 55,
       "jockey": "幸英明",
       "stable": "加藤士 (美浦)",
-      "odds": "107.5",
+      "odds": "108.1",
       "pop": 23,
       "scores": {
         "training": 84,
@@ -12582,6 +12792,12 @@ export const PREDICTION_DATA = {
       "comment": "幸英明騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 440,
+      "campComment": {
+        "trainer": "ーミアモール・加藤士師",
+        "trainerComment": "「期待していた馬。前走の鞍上は『距離が延びていい』と」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
       "rank": 24,
       "recommendedMark": "-",
       "grade": "B+",
@@ -12589,5 +12805,5 @@ export const PREDICTION_DATA = {
     }
   ],
   "oddsStatus": "estimated",
-  "oddsUpdatedAt": "2026-12-09 22:46:30"
+  "oddsUpdatedAt": "2026-12-10 13:46:31"
 };
