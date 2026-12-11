@@ -1018,12 +1018,16 @@ def fetch_post_training_weights(race_meta, horse_names):
                 if race_kw in clean and '調教後馬体重' in clean:
                     full_u = (domain + href) if href.startswith('/') else href
                     art_html = urllib.request.urlopen(urllib.request.Request(full_u, headers=headers), timeout=8).read().decode('utf-8', errors='replace')
-                    plain = re.sub(r'<[^>]+>', ' ', art_html)
+                    # Strip script/style/JSON-LD blocks before extracting body weights
+                    body_html = re.sub(r'<(?:script|style)[^>]*>[\s\S]*?</(?:script|style)>', ' ', art_html)
+                    plain = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', body_html))
                     for hn in horse_names:
-                        m = re.search(re.escape(hn) + r'[^\d]{0,30}(\d{3})\s*(?:キロ|kg)', plain)
+                        m = re.search(re.escape(hn) + r'\s+\d+日(?:栗東|美浦|函館|札幌|小倉|新潟|福島|中京|京都|東京|阪神|中山)?\s*(\d{3})\s*(?:キロ|kg)', plain)
+                        if not m:
+                            m = re.search(re.escape(hn) + r'[^。\d]{0,18}(\d{3})\s*(?:キロ|kg)', plain)
                         if m:
                             weights[hn] = int(m.group(1))
-                    if weights:
+                    if len(weights) >= 3:
                         return weights
         except Exception:
             continue
