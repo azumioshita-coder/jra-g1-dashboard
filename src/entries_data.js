@@ -867,7 +867,7 @@ export const ENTRIES_DATA = {
       "horseName": "ジーティーマイカ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "松山 弘平",
+      "jockey": "松山弘平",
       "stable": "前川恭子 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -878,7 +878,7 @@ export const ENTRIES_DATA = {
       "horseName": "ラプチュラス",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "国分 恭介",
+      "jockey": "国分恭",
       "stable": "西園翔太 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -889,7 +889,7 @@ export const ENTRIES_DATA = {
       "horseName": "ローズサルーテ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "小林 美駒",
+      "jockey": "小林美",
       "stable": "松永康利 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -900,7 +900,7 @@ export const ENTRIES_DATA = {
       "horseName": "タンタフェリチア",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "吉村 誠之助",
+      "jockey": "吉村",
       "stable": "手塚貴徳 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -911,7 +911,7 @@ export const ENTRIES_DATA = {
       "horseName": "シルバーウィル",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "浜中 俊",
+      "jockey": "浜中俊",
       "stable": "松永幹夫 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -922,7 +922,7 @@ export const ENTRIES_DATA = {
       "horseName": "レイクイーン",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "藤懸 貴志",
+      "jockey": "藤懸貴志",
       "stable": "中村直也 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -933,7 +933,7 @@ export const ENTRIES_DATA = {
       "horseName": "ルークウォーム",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "津村 明秀",
+      "jockey": "津村",
       "stable": "手塚貴久 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -944,7 +944,7 @@ export const ENTRIES_DATA = {
       "horseName": "イモージェン",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "北村 友一",
+      "jockey": "北村友一",
       "stable": "池添学 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -966,7 +966,7 @@ export const ENTRIES_DATA = {
       "horseName": "タプティ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "池添 謙一",
+      "jockey": "池添謙一",
       "stable": "岡田稲男 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -977,7 +977,7 @@ export const ENTRIES_DATA = {
       "horseName": "サルーミアモール",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "幸 英明",
+      "jockey": "幸英明",
       "stable": "加藤士津 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -988,7 +988,7 @@ export const ENTRIES_DATA = {
       "horseName": "リサナウト",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "坂井 瑠星",
+      "jockey": "坂井瑠星",
       "stable": "黒岩陽一 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -999,7 +999,7 @@ export const ENTRIES_DATA = {
       "horseName": "フェリチタ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "R.キング",
+      "jockey": "キング",
       "stable": "鈴木孝志 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1010,7 +1010,7 @@ export const ENTRIES_DATA = {
       "horseName": "コスモハナミズキ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "佐々木 大輔",
+      "jockey": "佐々木",
       "stable": "菊川正達 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1021,7 +1021,7 @@ export const ENTRIES_DATA = {
       "horseName": "ラムラベイ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "松若 風馬",
+      "jockey": "松若",
       "stable": "東田明士 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1032,7 +1032,7 @@ export const ENTRIES_DATA = {
       "horseName": "ビップヴィーナス",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "西村 淳也",
+      "jockey": "西村淳也",
       "stable": "田島俊明 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1043,7 +1043,7 @@ export const ENTRIES_DATA = {
       "horseName": "シティオブドリーム",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "横山 典弘",
+      "jockey": "横山典弘",
       "stable": "昆貢 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1054,7 +1054,7 @@ export const ENTRIES_DATA = {
       "horseName": "ワンダフルワールド",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "斎藤 新",
+      "jockey": "斎藤新",
       "stable": "斎藤誠 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1144,7 +1144,7 @@ export const ENTRIES_DATA = {
       "horseName": "ニシノフランケン",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "北出",
+      "jockey": "幸英明",
       "stable": "北出 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1199,7 +1199,7 @@ export const ENTRIES_DATA = {
       "horseName": "ホウキフジ",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "高野",
+      "jockey": "原優介",
       "stable": "高野 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1232,7 +1232,7 @@ export const ENTRIES_DATA = {
       "horseName": "レゾルーティオ",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "坂口",
+      "jockey": "西村淳也",
       "stable": "坂口 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
