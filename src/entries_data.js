@@ -1243,7 +1243,7 @@ export const ENTRIES_DATA = {
       "horseName": "レッチュベルク",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "田辺",
+      "jockey": "坂井瑠星",
       "stable": "久保田 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
