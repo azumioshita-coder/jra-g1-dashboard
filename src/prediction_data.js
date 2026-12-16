@@ -9848,6 +9848,18 @@ export const PREDICTION_DATA = {
             "trainerComment": "「遅れたけど、しっかりと動けていました。道中は行きたがるのを抑えながらの追い切りでしたし、しっかりと負荷がかけられたと思う」",
             "rating": "B+",
             "confidenceLabel": "順調・状態キープ"
+          },
+          "trainingGrade": "A",
+          "trainingCourse": "栗東CW",
+          "trainingTime": "82.8-68.2-53.5-38.3-11.7",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "栗東CW",
+            "jockey": "騎手/助手",
+            "time": "82.8-68.2-53.5-38.3-11.7",
+            "state": "併せ",
+            "grade": "A+",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】連勝中のイッペイはWコースでラスト11秒5で併入　松永幹師「一戦ごとに力をつけている」(function() {"
           }
         },
         {
@@ -9900,6 +9912,18 @@ export const PREDICTION_DATA = {
             "confidenceLabel": "順調・状態キープ",
             "trainer": "だけやれるか」と田中助手",
             "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」"
+          },
+          "trainingGrade": "A",
+          "trainingCourse": "トレセン",
+          "trainingTime": "52.6-38.7-25.0-11.8",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "トレセン",
+            "jockey": "騎手/助手",
+            "time": "52.6-38.7-25.0-11.8",
+            "state": "併せ",
+            "grade": "A+",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】サトノハクマイは坂路でラスト11秒8の好時計　斎藤誠師「調子はさらにアップしている」(function() {"
           }
         },
         {
@@ -9925,6 +9949,18 @@ export const PREDICTION_DATA = {
             "trainerComment": "「そんなにやるつもりはなかったけど、思った通りの稽古ができました。馬場が悪い中でもしっかりと動けているし、上積みもあると思う」",
             "rating": "B+",
             "confidenceLabel": "順調・状態キープ"
+          },
+          "trainingGrade": "B+",
+          "trainingCourse": "栗東坂路",
+          "trainingTime": "55.1-40.7-25.0-12.5",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "栗東坂路",
+            "jockey": "騎手/助手",
+            "time": "55.1-40.7-25.0-12.5",
+            "state": "単走",
+            "grade": "B+",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】デイリー杯2歳S2着シェフザーデは坂路で単走ラスト12秒5　野中的「順調にきています」(function() {"
           }
         },
         {
@@ -10010,6 +10046,17 @@ export const PREDICTION_DATA = {
             "trainerComment": "「これでもう一段階、上がってくれれば」",
             "rating": "A",
             "confidenceLabel": "順調・状態キープ"
+          },
+          "trainingCourse": "美浦坂路",
+          "trainingTime": "55.2-39.9-26.1-12.7",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "美浦坂路",
+            "jockey": "騎手/助手",
+            "time": "55.2-39.9-26.1-12.7",
+            "state": "単走",
+            "grade": "B+",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】新潟2歳S2着トウシンマジックは坂路でスムーズな加速　秋本師「動きは良かった」(function() {"
           }
         },
         {
@@ -10020,14 +10067,14 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "幸英明",
           "stable": "北出 (栗東)",
-          "odds": "69.5",
+          "odds": "69.6",
           "placeOdds": null,
           "pop": 16,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 438,
           "father": "タニノフランケル",
-          "estimatedOdds": "69.5",
+          "estimatedOdds": "69.6",
           "estimatedPop": 16,
           "concerns": ""
         },
@@ -10058,14 +10105,14 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "松山弘平",
           "stable": "杉山晴 (栗東)",
-          "odds": "3.3",
+          "odds": "3.4",
           "placeOdds": null,
           "pop": 1,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 462,
           "father": "サートゥルナーリア",
-          "estimatedOdds": "3.3",
+          "estimatedOdds": "3.4",
           "estimatedPop": 1,
           "concerns": "",
           "campComment": {
@@ -10100,6 +10147,18 @@ export const PREDICTION_DATA = {
             "trainerComment": "「競馬を使うごとにどっしりしてきて、落ち着いている。マイルは初めてになるが、本質的にはこなせると思っている。不安なく調教できているし、状態面は前走よりさらにいいくらいです」",
             "rating": "B+",
             "confidenceLabel": "順調・状態キープ"
+          },
+          "trainingGrade": "B+",
+          "trainingCourse": "美浦W",
+          "trainingTime": "68.4-53.2-38.4-12.0",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "美浦W",
+            "jockey": "騎手/助手",
+            "time": "68.4-53.2-38.4-12.0",
+            "state": "追切",
+            "grade": "A",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】京王杯2歳S覇者ブルージェイはWコースで追走併入　加藤征師「使うごとに落ち着きが増している」(function() {"
           }
         },
         {
@@ -10108,23 +10167,25 @@ export const PREDICTION_DATA = {
           "horseName": "ブレイクソロ",
           "sexAge": "牡2",
           "load": 56,
-          "jockey": "キング",
+          "jockey": "横山武史",
           "stable": "斎藤誠 (美浦)",
-          "odds": "26.2",
+          "odds": "25.8",
           "placeOdds": null,
           "pop": 12,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 560,
           "father": "コントレイル",
-          "estimatedOdds": "26.2",
+          "estimatedOdds": "25.8",
           "estimatedPop": 12,
           "concerns": "",
           "campComment": {
             "trainer": "だけやれるか」と田中助手",
             "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」",
             "rating": "B+",
-            "confidenceLabel": "順調・状態キープ"
+            "confidenceLabel": "順調・状態キープ",
+            "jockey": "レイクソロは横山武史騎手",
+            "jockeyComment": "「キング騎手が乗れなくなったため」"
           }
         },
         {
@@ -10135,12 +10196,12 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "原優介",
           "stable": "高野 (栗東)",
-          "odds": "113.8",
+          "odds": "113.9",
           "placeOdds": null,
           "pop": 18,
           "confirmedWeight": null,
           "weightDiff": null,
-          "estimatedOdds": "113.8",
+          "estimatedOdds": "113.9",
           "estimatedPop": 18,
           "concerns": ""
         },
@@ -10177,14 +10238,14 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "北村友一",
           "stable": "長谷川 (栗東)",
-          "odds": "20.6",
+          "odds": "20.7",
           "placeOdds": null,
           "pop": 9,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 464,
           "father": "ポエティックフレア",
-          "estimatedOdds": "20.6",
+          "estimatedOdds": "20.7",
           "estimatedPop": 9,
           "concerns": "",
           "campComment": {
@@ -10236,6 +10297,18 @@ export const PREDICTION_DATA = {
             "trainerComment": "「夏に比べて馬もしっかりしてきているし、順調にこられました。精神的にもきりきりしていなくて、やるごとに落ち着きも出ている。心と体がフィットしてきました」",
             "rating": "B+",
             "confidenceLabel": "順調・状態キープ"
+          },
+          "trainingGrade": "A",
+          "trainingCourse": "美浦W",
+          "trainingTime": "84.7-68.3-52.9-38.0-11.8",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "美浦W",
+            "jockey": "騎手/助手",
+            "time": "84.7-68.3-52.9-38.0-11.8",
+            "state": "単走",
+            "grade": "A+",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】新潟2歳王者レッチュベルクは馬なり単走ラスト11秒8　久保田師「十分な動き」(function() {"
           }
         },
         {
@@ -10244,16 +10317,16 @@ export const PREDICTION_DATA = {
           "horseName": "レッドレヴェリー",
           "sexAge": "牡2",
           "load": 56,
-          "jockey": "武幸",
+          "jockey": "吉村",
           "stable": "武幸 (栗東)",
-          "odds": "254.8",
+          "odds": "254.9",
           "placeOdds": null,
           "pop": 19,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 454,
           "father": "オルフェーヴル",
-          "estimatedOdds": "254.8",
+          "estimatedOdds": "254.9",
           "estimatedPop": 19,
           "concerns": "",
           "campComment": {
@@ -10312,6 +10385,118 @@ export const PREDICTION_DATA = {
         {
           "gate": null,
           "waku": null,
+          "horseName": "ブルージェイ",
+          "sexAge": "牡2",
+          "load": 56,
+          "jockey": "C.ルメール",
+          "stable": "加藤征 (美浦)",
+          "odds": "7.5",
+          "pop": 3,
+          "scores": {
+            "training": 88,
+            "jockey": 99,
+            "course": 90,
+            "distance": 94,
+            "prevRace": 94,
+            "pedigree": 92
+          },
+          "factors": {
+            "workout": 88,
+            "jockey": 99,
+            "course": 90,
+            "distance": 94,
+            "lastRace": 94,
+            "pedigree": 92
+          },
+          "compositeScore": 92.9,
+          "totalScore": 92.9,
+          "stars": "★★★★☆",
+          "strengths": "【伏兵一角(7.5倍)】C.ルメール騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+          "comment": "【伏兵一角(7.5倍)】C.ルメール騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+          "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
+          "lastRaceWeight": 460,
+          "trainingGrade": "B+",
+          "trainingCourse": "美浦W",
+          "trainingTime": "68.4-53.2-38.4-12.0",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "美浦W",
+            "jockey": "騎手/助手",
+            "time": "68.4-53.2-38.4-12.0",
+            "state": "追切",
+            "grade": "A",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】京王杯2歳S覇者ブルージェイはWコースで追走併入　加藤征師「使うごとに落ち着きが増している」(function() {"
+          },
+          "campComment": {
+            "trainer": "菅原助手",
+            "trainerComment": "「競馬を使うごとにどっしりしてきて、落ち着いている。マイルは初めてになるが、本質的にはこなせると思っている。不安なく調教できているし、状態面は前走よりさらにいいくらいです」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
+          "rank": 1,
+          "recommendedMark": "◎",
+          "grade": "S+",
+          "gradeTag": "本命最有力"
+        },
+        {
+          "gate": null,
+          "waku": null,
+          "horseName": "レッチュベルク",
+          "sexAge": "牡2",
+          "load": 56,
+          "jockey": "坂井瑠星",
+          "stable": "久保田 (美浦)",
+          "odds": "6.2",
+          "pop": 2,
+          "scores": {
+            "training": 92,
+            "jockey": 96,
+            "course": 90,
+            "distance": 94,
+            "prevRace": 94,
+            "pedigree": 89
+          },
+          "factors": {
+            "workout": 92,
+            "jockey": 96,
+            "course": 90,
+            "distance": 94,
+            "lastRace": 94,
+            "pedigree": 89
+          },
+          "compositeScore": 92.6,
+          "totalScore": 92.6,
+          "stars": "★★★★☆",
+          "strengths": "【伏兵一角(6.2倍)】坂井瑠星騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+          "comment": "【伏兵一角(6.2倍)】坂井瑠星騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+          "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
+          "lastRaceWeight": 478,
+          "trainingGrade": "A",
+          "trainingCourse": "美浦W",
+          "trainingTime": "84.7-68.3-52.9-38.0-11.8",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "美浦W",
+            "jockey": "騎手/助手",
+            "time": "84.7-68.3-52.9-38.0-11.8",
+            "state": "単走",
+            "grade": "A+",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】新潟2歳王者レッチュベルクは馬なり単走ラスト11秒8　久保田師「十分な動き」(function() {"
+          },
+          "campComment": {
+            "trainer": "てきました」と久保田調教師",
+            "trainerComment": "「夏に比べて馬もしっかりしてきているし、順調にこられました。精神的にもきりきりしていなくて、やるごとに落ち着きも出ている。心と体がフィットしてきました」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
+          "rank": 2,
+          "recommendedMark": "○",
+          "grade": "S",
+          "gradeTag": "対抗筆頭"
+        },
+        {
+          "gate": null,
+          "waku": null,
           "horseName": "トウシンマジック",
           "sexAge": "牡2",
           "load": 56,
@@ -10343,6 +10528,8 @@ export const PREDICTION_DATA = {
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 476,
           "trainingGrade": "A",
+          "trainingCourse": "美浦坂路",
+          "trainingTime": "55.2-39.9-26.1-12.7",
           "workoutOneWeek": {
             "date": "直近追切",
             "course": "美浦W",
@@ -10352,60 +10539,25 @@ export const PREDICTION_DATA = {
             "grade": "S",
             "comment": "トップ中央競馬POG【朝日杯FS　1週前追い切り】トウシンマジックはWコースで2馬身先着　秋本師「これでもう一段階、上がってくれれば」(function() {"
           },
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "美浦坂路",
+            "jockey": "騎手/助手",
+            "time": "55.2-39.9-26.1-12.7",
+            "state": "単走",
+            "grade": "B+",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】新潟2歳S2着トウシンマジックは坂路でスムーズな加速　秋本師「動きは良かった」(function() {"
+          },
           "campComment": {
             "trainer": "秋本師",
             "trainerComment": "「これでもう一段階、上がってくれれば」",
             "rating": "A",
             "confidenceLabel": "順調・状態キープ"
           },
-          "rank": 1,
-          "recommendedMark": "◎",
-          "grade": "S+",
-          "gradeTag": "本命最有力"
-        },
-        {
-          "gate": null,
-          "waku": null,
-          "horseName": "ブルージェイ",
-          "sexAge": "牡2",
-          "load": 56,
-          "jockey": "C.ルメール",
-          "stable": "加藤征 (美浦)",
-          "odds": "7.5",
-          "pop": 3,
-          "scores": {
-            "training": 84,
-            "jockey": 99,
-            "course": 90,
-            "distance": 94,
-            "prevRace": 94,
-            "pedigree": 92
-          },
-          "factors": {
-            "workout": 84,
-            "jockey": 99,
-            "course": 90,
-            "distance": 94,
-            "lastRace": 94,
-            "pedigree": 92
-          },
-          "compositeScore": 92.1,
-          "totalScore": 92.1,
-          "stars": "★★★★☆",
-          "strengths": "【伏兵一角(7.5倍)】C.ルメール騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
-          "comment": "【伏兵一角(7.5倍)】C.ルメール騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
-          "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-          "lastRaceWeight": 460,
-          "campComment": {
-            "trainer": "菅原助手",
-            "trainerComment": "「競馬を使うごとにどっしりしてきて、落ち着いている。マイルは初めてになるが、本質的にはこなせると思っている。不安なく調教できているし、状態面は前走よりさらにいいくらいです」",
-            "rating": "B+",
-            "confidenceLabel": "順調・状態キープ"
-          },
-          "rank": 2,
-          "recommendedMark": "○",
+          "rank": 3,
+          "recommendedMark": "▲",
           "grade": "S",
-          "gradeTag": "対抗筆頭"
+          "gradeTag": "単穴警戒"
         },
         {
           "gate": null,
@@ -10415,7 +10567,7 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "松山弘平",
           "stable": "杉山晴 (栗東)",
-          "odds": "3.3",
+          "odds": "3.4",
           "pop": 1,
           "scores": {
             "training": 84,
@@ -10436,8 +10588,8 @@ export const PREDICTION_DATA = {
           "compositeScore": 91.6,
           "totalScore": 91.6,
           "stars": "★★★★☆",
-          "strengths": "【上位評価(3.3倍)】松山弘平騎手とのコンビで阪神芝 1600mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
-          "comment": "【上位評価(3.3倍)】松山弘平騎手とのコンビで阪神芝 1600mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
+          "strengths": "【上位評価(3.4倍)】松山弘平騎手とのコンビで阪神芝 1600mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
+          "comment": "【上位評価(3.4倍)】松山弘平騎手とのコンビで阪神芝 1600mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 462,
           "campComment": {
@@ -10448,50 +10600,6 @@ export const PREDICTION_DATA = {
             "trainer": "ムでいければ」杉山晴調教師",
             "trainerComment": "「変わりなく順調です　この馬のリズムでいければ」"
           },
-          "rank": 3,
-          "recommendedMark": "▲",
-          "grade": "S",
-          "gradeTag": "単穴警戒"
-        },
-        {
-          "gate": null,
-          "waku": null,
-          "horseName": "レッチュベルク",
-          "sexAge": "牡2",
-          "load": 56,
-          "jockey": "坂井瑠星",
-          "stable": "久保田 (美浦)",
-          "odds": "6.2",
-          "pop": 2,
-          "scores": {
-            "training": 84,
-            "jockey": 96,
-            "course": 90,
-            "distance": 94,
-            "prevRace": 94,
-            "pedigree": 89
-          },
-          "factors": {
-            "workout": 84,
-            "jockey": 96,
-            "course": 90,
-            "distance": 94,
-            "lastRace": 94,
-            "pedigree": 89
-          },
-          "compositeScore": 91.0,
-          "totalScore": 91.0,
-          "stars": "★★★★☆",
-          "strengths": "【伏兵一角(6.2倍)】坂井瑠星騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
-          "comment": "【伏兵一角(6.2倍)】坂井瑠星騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
-          "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-          "lastRaceWeight": 478,
-          "campComment": {
-            "trainer": "てきました」と久保田調教師",
-            "trainerComment": "「夏に比べて馬もしっかりしてきているし、順調にこられました。精神的にもきりきりしていなくて、やるごとに落ち着きも出ている。心と体がフィットしてきました」",
-            "rating": "B+",
-            "confidenceLabel": "順調・状態キープ"
-          },
           "rank": 4,
           "recommendedMark": "△",
           "grade": "A+",
@@ -10500,41 +10608,55 @@ export const PREDICTION_DATA = {
         {
           "gate": null,
           "waku": null,
-          "horseName": "ブレイクソロ",
+          "horseName": "サトノハクマイ",
           "sexAge": "牡2",
           "load": 56,
-          "jockey": "キング",
+          "jockey": "戸崎圭太",
           "stable": "斎藤誠 (美浦)",
-          "odds": "26.2",
-          "pop": 12,
+          "odds": "17.1",
+          "pop": 7,
           "scores": {
-            "training": 84,
+            "training": 92,
             "jockey": 97,
             "course": 90,
             "distance": 88,
             "prevRace": 88,
-            "pedigree": 94
+            "pedigree": 89
           },
           "factors": {
-            "workout": 84,
+            "workout": 92,
             "jockey": 97,
             "course": 90,
             "distance": 88,
             "lastRace": 88,
-            "pedigree": 94
+            "pedigree": 89
           },
-          "compositeScore": 90.2,
-          "totalScore": 90.2,
+          "compositeScore": 91.0,
+          "totalScore": 91.0,
           "stars": "★★★★☆",
-          "strengths": "キング騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-          "comment": "キング騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+          "strengths": "戸崎圭太騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+          "comment": "戸崎圭太騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-          "lastRaceWeight": 560,
+          "lastRaceWeight": 454,
+          "trainingGrade": "A",
+          "trainingCourse": "トレセン",
+          "trainingTime": "52.6-38.7-25.0-11.8",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "トレセン",
+            "jockey": "騎手/助手",
+            "time": "52.6-38.7-25.0-11.8",
+            "state": "併せ",
+            "grade": "A+",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】サトノハクマイは坂路でラスト11秒8の好時計　斎藤誠師「調子はさらにアップしている」(function() {"
+          },
           "campComment": {
-            "trainer": "だけやれるか」と田中助手",
-            "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」",
+            "jockey": "」と手綱を取った戸崎騎手",
+            "jockeyComment": "「元気いっぱいですね。前回から大きく変わっていないけど、テンションが上がっていないのはいい。レースセンスがあって、乗りやすく競馬がしやすい。前回は狭いところを割る気持ちの強さも見せた。競走馬に必要なものを持っています。GⅠでも楽しみ」",
             "rating": "B+",
-            "confidenceLabel": "順調・状態キープ"
+            "confidenceLabel": "順調・状態キープ",
+            "trainer": "だけやれるか」と田中助手",
+            "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」"
           },
           "rank": 5,
           "recommendedMark": "△",
@@ -10552,7 +10674,7 @@ export const PREDICTION_DATA = {
           "odds": "12.9",
           "pop": 5,
           "scores": {
-            "training": 84,
+            "training": 88,
             "jockey": 94,
             "course": 90,
             "distance": 92,
@@ -10560,20 +10682,32 @@ export const PREDICTION_DATA = {
             "pedigree": 89
           },
           "factors": {
-            "workout": 84,
+            "workout": 88,
             "jockey": 94,
             "course": 90,
             "distance": 92,
             "lastRace": 91,
             "pedigree": 89
           },
-          "compositeScore": 89.9,
-          "totalScore": 89.9,
-          "stars": "★★★☆☆",
+          "compositeScore": 90.7,
+          "totalScore": 90.7,
+          "stars": "★★★★☆",
           "strengths": "【伏兵一角(12.9倍)】岩田望来騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
           "comment": "【伏兵一角(12.9倍)】岩田望来騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 454,
+          "trainingGrade": "B+",
+          "trainingCourse": "栗東坂路",
+          "trainingTime": "55.1-40.7-25.0-12.5",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "栗東坂路",
+            "jockey": "騎手/助手",
+            "time": "55.1-40.7-25.0-12.5",
+            "state": "単走",
+            "grade": "B+",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】デイリー杯2歳S2着シェフザーデは坂路で単走ラスト12秒5　野中的「順調にきています」(function() {"
+          },
           "campComment": {
             "trainer": "野中調教師",
             "trainerComment": "「そんなにやるつもりはなかったけど、思った通りの稽古ができました。馬場が悪い中でもしっかりと動けているし、上積みもあると思う」",
@@ -10588,43 +10722,53 @@ export const PREDICTION_DATA = {
         {
           "gate": null,
           "waku": null,
-          "horseName": "サトノハクマイ",
+          "horseName": "イッペイ",
           "sexAge": "牡2",
           "load": 56,
-          "jockey": "戸崎圭太",
-          "stable": "斎藤誠 (美浦)",
-          "odds": "17.1",
-          "pop": 7,
+          "jockey": "浜中俊",
+          "stable": "松永幹 (栗東)",
+          "odds": "20.4",
+          "pop": 8,
           "scores": {
-            "training": 84,
-            "jockey": 97,
+            "training": 92,
+            "jockey": 92,
             "course": 90,
             "distance": 88,
             "prevRace": 88,
-            "pedigree": 89
+            "pedigree": 92
           },
           "factors": {
-            "workout": 84,
-            "jockey": 97,
+            "workout": 92,
+            "jockey": 92,
             "course": 90,
             "distance": 88,
             "lastRace": 88,
-            "pedigree": 89
+            "pedigree": 92
           },
-          "compositeScore": 89.5,
-          "totalScore": 89.5,
-          "stars": "★★★☆☆",
-          "strengths": "戸崎圭太騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-          "comment": "戸崎圭太騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+          "compositeScore": 90.5,
+          "totalScore": 90.5,
+          "stars": "★★★★☆",
+          "strengths": "浜中俊騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+          "comment": "浜中俊騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-          "lastRaceWeight": 454,
+          "lastRaceWeight": 486,
+          "trainingGrade": "A",
+          "trainingCourse": "栗東CW",
+          "trainingTime": "82.8-68.2-53.5-38.3-11.7",
+          "workoutFinal": {
+            "date": "直近追切",
+            "course": "栗東CW",
+            "jockey": "騎手/助手",
+            "time": "82.8-68.2-53.5-38.3-11.7",
+            "state": "併せ",
+            "grade": "A+",
+            "comment": "トップ中央競馬POG【朝日杯FS　追い切り】連勝中のイッペイはWコースでラスト11秒5で併入　松永幹師「一戦ごとに力をつけている」(function() {"
+          },
           "campComment": {
-            "jockey": "」と手綱を取った戸崎騎手",
-            "jockeyComment": "「元気いっぱいですね。前回から大きく変わっていないけど、テンションが上がっていないのはいい。レースセンスがあって、乗りやすく競馬がしやすい。前回は狭いところを割る気持ちの強さも見せた。競走馬に必要なものを持っています。GⅠでも楽しみ」",
+            "trainer": "れたと思う」と松永幹調教師",
+            "trainerComment": "「遅れたけど、しっかりと動けていました。道中は行きたがるのを抑えながらの追い切りでしたし、しっかりと負荷がかけられたと思う」",
             "rating": "B+",
-            "confidenceLabel": "順調・状態キープ",
-            "trainer": "だけやれるか」と田中助手",
-            "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」"
+            "confidenceLabel": "順調・状態キープ"
           },
           "rank": 7,
           "recommendedMark": "-",
@@ -10634,45 +10778,47 @@ export const PREDICTION_DATA = {
         {
           "gate": null,
           "waku": null,
-          "horseName": "イッペイ",
+          "horseName": "ブレイクソロ",
           "sexAge": "牡2",
           "load": 56,
-          "jockey": "浜中俊",
-          "stable": "松永幹 (栗東)",
-          "odds": "20.4",
-          "pop": 8,
+          "jockey": "横山武史",
+          "stable": "斎藤誠 (美浦)",
+          "odds": "25.8",
+          "pop": 12,
           "scores": {
             "training": 84,
-            "jockey": 92,
+            "jockey": 95,
             "course": 90,
             "distance": 88,
             "prevRace": 88,
-            "pedigree": 92
+            "pedigree": 94
           },
           "factors": {
             "workout": 84,
-            "jockey": 92,
+            "jockey": 95,
             "course": 90,
             "distance": 88,
             "lastRace": 88,
-            "pedigree": 92
+            "pedigree": 94
           },
-          "compositeScore": 88.9,
-          "totalScore": 88.9,
+          "compositeScore": 89.8,
+          "totalScore": 89.8,
           "stars": "★★★☆☆",
-          "strengths": "浜中俊騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-          "comment": "浜中俊騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+          "strengths": "横山武史騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+          "comment": "横山武史騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-          "lastRaceWeight": 486,
+          "lastRaceWeight": 560,
           "campComment": {
-            "trainer": "れたと思う」と松永幹調教師",
-            "trainerComment": "「遅れたけど、しっかりと動けていました。道中は行きたがるのを抑えながらの追い切りでしたし、しっかりと負荷がかけられたと思う」",
+            "trainer": "だけやれるか」と田中助手",
+            "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」",
             "rating": "B+",
-            "confidenceLabel": "順調・状態キープ"
+            "confidenceLabel": "順調・状態キープ",
+            "jockey": "レイクソロは横山武史騎手",
+            "jockeyComment": "「キング騎手が乗れなくなったため」"
           },
           "rank": 8,
           "recommendedMark": "-",
-          "grade": "B+",
+          "grade": "A",
           "gradeTag": "伏兵一考"
         },
         {
@@ -10853,7 +10999,7 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "北村友一",
           "stable": "長谷川 (栗東)",
-          "odds": "20.6",
+          "odds": "20.7",
           "pop": 9,
           "scores": {
             "training": 84,
@@ -11023,7 +11169,7 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "幸英明",
           "stable": "北出 (栗東)",
-          "odds": "69.5",
+          "odds": "69.6",
           "pop": 16,
           "scores": {
             "training": 84,
@@ -11059,13 +11205,13 @@ export const PREDICTION_DATA = {
           "horseName": "レッドレヴェリー",
           "sexAge": "牡2",
           "load": 56,
-          "jockey": "武幸",
+          "jockey": "吉村",
           "stable": "武幸 (栗東)",
-          "odds": "254.8",
+          "odds": "254.9",
           "pop": 19,
           "scores": {
             "training": 84,
-            "jockey": 92,
+            "jockey": 91,
             "course": 90,
             "distance": 84,
             "prevRace": 84,
@@ -11073,17 +11219,17 @@ export const PREDICTION_DATA = {
           },
           "factors": {
             "workout": 84,
-            "jockey": 92,
+            "jockey": 91,
             "course": 90,
             "distance": 84,
             "lastRace": 84,
             "pedigree": 89
           },
-          "compositeScore": 87.2,
-          "totalScore": 87.2,
+          "compositeScore": 87.0,
+          "totalScore": 87.0,
           "stars": "★★★☆☆",
-          "strengths": "武幸騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-          "comment": "武幸騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+          "strengths": "吉村騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+          "comment": "吉村騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
           "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 454,
           "campComment": {
@@ -11105,7 +11251,7 @@ export const PREDICTION_DATA = {
           "load": 56,
           "jockey": "原優介",
           "stable": "高野 (栗東)",
-          "odds": "113.8",
+          "odds": "113.9",
           "pop": 18,
           "scores": {
             "training": 84,
@@ -11136,7 +11282,7 @@ export const PREDICTION_DATA = {
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-15 21:15:35"
+      "oddsUpdatedAt": "2026-12-16 15:00:38"
     },
     "23": {
       "raceId": "23",
@@ -11816,7 +11962,7 @@ export const PREDICTION_DATA = {
           "odds": "4.8",
           "placeOdds": "1.6 - 2.4",
           "pop": 3,
-          "trainingGrade": null,
+          "trainingGrade": "A",
           "trainingCourse": null,
           "trainingTime": null,
           "trainingComment": null,
@@ -11825,7 +11971,22 @@ export const PREDICTION_DATA = {
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRace": "天皇賞(秋)(G1) 3着",
-          "concerns": "ゲート出遅れ癖と極端な後方待機。小回り中山の4コーナーで前が壁になり進路を失うリスク。"
+          "concerns": "ゲート出遅れ癖と極端な後方待機。小回り中山の4コーナーで前が壁になり進路を失うリスク。",
+          "workoutOneWeek": {
+            "date": "直近追切",
+            "course": "トレセン",
+            "jockey": "騎手/助手",
+            "time": "68.6-52.8-37.8-11.1",
+            "state": "併せ",
+            "grade": "S",
+            "comment": "トップ中央競馬古馬【有馬記念　1週前追い切り】ラストランのレガレイラはWコースで3頭併せ　太田助手「引き続き馬体の張りや毛づやは良好」(function() {"
+          },
+          "campComment": {
+            "trainer": "太田助手",
+            "trainerComment": "「引き続き馬体の張りや毛づやは良好」",
+            "rating": "A",
+            "confidenceLabel": "順調・状態キープ"
+          }
         }
       ],
       "occultSigns": [
@@ -11875,6 +12036,61 @@ export const PREDICTION_DATA = {
         {
           "gate": null,
           "waku": null,
+          "horseName": "レガレイラ",
+          "sexAge": "牝5",
+          "load": 56,
+          "jockey": "C.ルメール",
+          "stable": "木村哲也 (美浦)",
+          "odds": "4.8",
+          "pop": 3,
+          "scores": {
+            "training": 92,
+            "jockey": 99,
+            "course": 90,
+            "distance": 94,
+            "prevRace": 94,
+            "pedigree": 94
+          },
+          "factors": {
+            "workout": 92,
+            "jockey": 99,
+            "course": 90,
+            "distance": 94,
+            "lastRace": 94,
+            "pedigree": 94
+          },
+          "compositeScore": 94.0,
+          "totalScore": 94.0,
+          "stars": "★★★★★",
+          "strengths": "【上位評価(4.8倍)】C.ルメール騎手とのコンビで中山芝 2500mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
+          "comment": "【上位評価(4.8倍)】C.ルメール騎手とのコンビで中山芝 2500mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
+          "concerns": "ゲート出遅れ癖と極端な後方待機。小回り中山の4コーナーで前が壁になり進路を失うリスク。",
+          "trainingWeight": 494,
+          "lastRaceWeight": 494,
+          "trainingGrade": "A",
+          "workoutOneWeek": {
+            "date": "直近追切",
+            "course": "トレセン",
+            "jockey": "騎手/助手",
+            "time": "68.6-52.8-37.8-11.1",
+            "state": "併せ",
+            "grade": "S",
+            "comment": "トップ中央競馬古馬【有馬記念　1週前追い切り】ラストランのレガレイラはWコースで3頭併せ　太田助手「引き続き馬体の張りや毛づやは良好」(function() {"
+          },
+          "campComment": {
+            "trainer": "太田助手",
+            "trainerComment": "「引き続き馬体の張りや毛づやは良好」",
+            "rating": "A",
+            "confidenceLabel": "順調・状態キープ"
+          },
+          "rank": 1,
+          "recommendedMark": "◎",
+          "grade": "S+",
+          "gradeTag": "本命最有力"
+        },
+        {
+          "gate": null,
+          "waku": null,
           "horseName": "ドウデュース",
           "sexAge": "牡6",
           "load": 58,
@@ -11906,45 +12122,6 @@ export const PREDICTION_DATA = {
           "concerns": "中山2500m特有のトリッキーなコース形態と、秋3戦目（秋天→JC→有馬）による過酷なローテーションの疲労蓄積。",
           "trainingWeight": 506,
           "lastRaceWeight": 504,
-          "rank": 1,
-          "recommendedMark": "◎",
-          "grade": "S+",
-          "gradeTag": "本命最有力"
-        },
-        {
-          "gate": null,
-          "waku": null,
-          "horseName": "レガレイラ",
-          "sexAge": "牝5",
-          "load": 56,
-          "jockey": "C.ルメール",
-          "stable": "木村哲也 (美浦)",
-          "odds": "4.8",
-          "pop": 3,
-          "scores": {
-            "training": 84,
-            "jockey": 99,
-            "course": 90,
-            "distance": 94,
-            "prevRace": 94,
-            "pedigree": 94
-          },
-          "factors": {
-            "workout": 84,
-            "jockey": 99,
-            "course": 90,
-            "distance": 94,
-            "lastRace": 94,
-            "pedigree": 94
-          },
-          "compositeScore": 92.4,
-          "totalScore": 92.4,
-          "stars": "★★★★☆",
-          "strengths": "【上位評価(4.8倍)】C.ルメール騎手とのコンビで中山芝 2500mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
-          "comment": "【上位評価(4.8倍)】C.ルメール騎手とのコンビで中山芝 2500mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
-          "concerns": "ゲート出遅れ癖と極端な後方待機。小回り中山の4コーナーで前が壁になり進路を失うリスク。",
-          "trainingWeight": 494,
-          "lastRaceWeight": 494,
           "rank": 2,
           "recommendedMark": "○",
           "grade": "S",
@@ -12533,6 +12710,18 @@ export const PREDICTION_DATA = {
         "trainerComment": "「遅れたけど、しっかりと動けていました。道中は行きたがるのを抑えながらの追い切りでしたし、しっかりと負荷がかけられたと思う」",
         "rating": "B+",
         "confidenceLabel": "順調・状態キープ"
+      },
+      "trainingGrade": "A",
+      "trainingCourse": "栗東CW",
+      "trainingTime": "82.8-68.2-53.5-38.3-11.7",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "栗東CW",
+        "jockey": "騎手/助手",
+        "time": "82.8-68.2-53.5-38.3-11.7",
+        "state": "併せ",
+        "grade": "A+",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】連勝中のイッペイはWコースでラスト11秒5で併入　松永幹師「一戦ごとに力をつけている」(function() {"
       }
     },
     {
@@ -12585,6 +12774,18 @@ export const PREDICTION_DATA = {
         "confidenceLabel": "順調・状態キープ",
         "trainer": "だけやれるか」と田中助手",
         "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」"
+      },
+      "trainingGrade": "A",
+      "trainingCourse": "トレセン",
+      "trainingTime": "52.6-38.7-25.0-11.8",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "トレセン",
+        "jockey": "騎手/助手",
+        "time": "52.6-38.7-25.0-11.8",
+        "state": "併せ",
+        "grade": "A+",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】サトノハクマイは坂路でラスト11秒8の好時計　斎藤誠師「調子はさらにアップしている」(function() {"
       }
     },
     {
@@ -12610,6 +12811,18 @@ export const PREDICTION_DATA = {
         "trainerComment": "「そんなにやるつもりはなかったけど、思った通りの稽古ができました。馬場が悪い中でもしっかりと動けているし、上積みもあると思う」",
         "rating": "B+",
         "confidenceLabel": "順調・状態キープ"
+      },
+      "trainingGrade": "B+",
+      "trainingCourse": "栗東坂路",
+      "trainingTime": "55.1-40.7-25.0-12.5",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "栗東坂路",
+        "jockey": "騎手/助手",
+        "time": "55.1-40.7-25.0-12.5",
+        "state": "単走",
+        "grade": "B+",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】デイリー杯2歳S2着シェフザーデは坂路で単走ラスト12秒5　野中的「順調にきています」(function() {"
       }
     },
     {
@@ -12695,6 +12908,17 @@ export const PREDICTION_DATA = {
         "trainerComment": "「これでもう一段階、上がってくれれば」",
         "rating": "A",
         "confidenceLabel": "順調・状態キープ"
+      },
+      "trainingCourse": "美浦坂路",
+      "trainingTime": "55.2-39.9-26.1-12.7",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "美浦坂路",
+        "jockey": "騎手/助手",
+        "time": "55.2-39.9-26.1-12.7",
+        "state": "単走",
+        "grade": "B+",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】新潟2歳S2着トウシンマジックは坂路でスムーズな加速　秋本師「動きは良かった」(function() {"
       }
     },
     {
@@ -12705,14 +12929,14 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "幸英明",
       "stable": "北出 (栗東)",
-      "odds": "69.5",
+      "odds": "69.6",
       "placeOdds": null,
       "pop": 16,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 438,
       "father": "タニノフランケル",
-      "estimatedOdds": "69.5",
+      "estimatedOdds": "69.6",
       "estimatedPop": 16,
       "concerns": ""
     },
@@ -12743,14 +12967,14 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "松山弘平",
       "stable": "杉山晴 (栗東)",
-      "odds": "3.3",
+      "odds": "3.4",
       "placeOdds": null,
       "pop": 1,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 462,
       "father": "サートゥルナーリア",
-      "estimatedOdds": "3.3",
+      "estimatedOdds": "3.4",
       "estimatedPop": 1,
       "concerns": "",
       "campComment": {
@@ -12785,6 +13009,18 @@ export const PREDICTION_DATA = {
         "trainerComment": "「競馬を使うごとにどっしりしてきて、落ち着いている。マイルは初めてになるが、本質的にはこなせると思っている。不安なく調教できているし、状態面は前走よりさらにいいくらいです」",
         "rating": "B+",
         "confidenceLabel": "順調・状態キープ"
+      },
+      "trainingGrade": "B+",
+      "trainingCourse": "美浦W",
+      "trainingTime": "68.4-53.2-38.4-12.0",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "美浦W",
+        "jockey": "騎手/助手",
+        "time": "68.4-53.2-38.4-12.0",
+        "state": "追切",
+        "grade": "A",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】京王杯2歳S覇者ブルージェイはWコースで追走併入　加藤征師「使うごとに落ち着きが増している」(function() {"
       }
     },
     {
@@ -12793,23 +13029,25 @@ export const PREDICTION_DATA = {
       "horseName": "ブレイクソロ",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "キング",
+      "jockey": "横山武史",
       "stable": "斎藤誠 (美浦)",
-      "odds": "26.2",
+      "odds": "25.8",
       "placeOdds": null,
       "pop": 12,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 560,
       "father": "コントレイル",
-      "estimatedOdds": "26.2",
+      "estimatedOdds": "25.8",
       "estimatedPop": 12,
       "concerns": "",
       "campComment": {
         "trainer": "だけやれるか」と田中助手",
         "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」",
         "rating": "B+",
-        "confidenceLabel": "順調・状態キープ"
+        "confidenceLabel": "順調・状態キープ",
+        "jockey": "レイクソロは横山武史騎手",
+        "jockeyComment": "「キング騎手が乗れなくなったため」"
       }
     },
     {
@@ -12820,12 +13058,12 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "原優介",
       "stable": "高野 (栗東)",
-      "odds": "113.8",
+      "odds": "113.9",
       "placeOdds": null,
       "pop": 18,
       "confirmedWeight": null,
       "weightDiff": null,
-      "estimatedOdds": "113.8",
+      "estimatedOdds": "113.9",
       "estimatedPop": 18,
       "concerns": ""
     },
@@ -12862,14 +13100,14 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "北村友一",
       "stable": "長谷川 (栗東)",
-      "odds": "20.6",
+      "odds": "20.7",
       "placeOdds": null,
       "pop": 9,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 464,
       "father": "ポエティックフレア",
-      "estimatedOdds": "20.6",
+      "estimatedOdds": "20.7",
       "estimatedPop": 9,
       "concerns": "",
       "campComment": {
@@ -12921,6 +13159,18 @@ export const PREDICTION_DATA = {
         "trainerComment": "「夏に比べて馬もしっかりしてきているし、順調にこられました。精神的にもきりきりしていなくて、やるごとに落ち着きも出ている。心と体がフィットしてきました」",
         "rating": "B+",
         "confidenceLabel": "順調・状態キープ"
+      },
+      "trainingGrade": "A",
+      "trainingCourse": "美浦W",
+      "trainingTime": "84.7-68.3-52.9-38.0-11.8",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "美浦W",
+        "jockey": "騎手/助手",
+        "time": "84.7-68.3-52.9-38.0-11.8",
+        "state": "単走",
+        "grade": "A+",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】新潟2歳王者レッチュベルクは馬なり単走ラスト11秒8　久保田師「十分な動き」(function() {"
       }
     },
     {
@@ -12929,16 +13179,16 @@ export const PREDICTION_DATA = {
       "horseName": "レッドレヴェリー",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "武幸",
+      "jockey": "吉村",
       "stable": "武幸 (栗東)",
-      "odds": "254.8",
+      "odds": "254.9",
       "placeOdds": null,
       "pop": 19,
       "confirmedWeight": null,
       "weightDiff": null,
       "lastRaceWeight": 454,
       "father": "オルフェーヴル",
-      "estimatedOdds": "254.8",
+      "estimatedOdds": "254.9",
       "estimatedPop": 19,
       "concerns": "",
       "campComment": {
@@ -13140,6 +13390,118 @@ export const PREDICTION_DATA = {
     {
       "gate": null,
       "waku": null,
+      "horseName": "ブルージェイ",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "C.ルメール",
+      "stable": "加藤征 (美浦)",
+      "odds": "7.5",
+      "pop": 3,
+      "scores": {
+        "training": 88,
+        "jockey": 99,
+        "course": 90,
+        "distance": 94,
+        "prevRace": 94,
+        "pedigree": 92
+      },
+      "factors": {
+        "workout": 88,
+        "jockey": 99,
+        "course": 90,
+        "distance": 94,
+        "lastRace": 94,
+        "pedigree": 92
+      },
+      "compositeScore": 92.9,
+      "totalScore": 92.9,
+      "stars": "★★★★☆",
+      "strengths": "【伏兵一角(7.5倍)】C.ルメール騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+      "comment": "【伏兵一角(7.5倍)】C.ルメール騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+      "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
+      "lastRaceWeight": 460,
+      "trainingGrade": "B+",
+      "trainingCourse": "美浦W",
+      "trainingTime": "68.4-53.2-38.4-12.0",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "美浦W",
+        "jockey": "騎手/助手",
+        "time": "68.4-53.2-38.4-12.0",
+        "state": "追切",
+        "grade": "A",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】京王杯2歳S覇者ブルージェイはWコースで追走併入　加藤征師「使うごとに落ち着きが増している」(function() {"
+      },
+      "campComment": {
+        "trainer": "菅原助手",
+        "trainerComment": "「競馬を使うごとにどっしりしてきて、落ち着いている。マイルは初めてになるが、本質的にはこなせると思っている。不安なく調教できているし、状態面は前走よりさらにいいくらいです」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
+      "rank": 1,
+      "recommendedMark": "◎",
+      "grade": "S+",
+      "gradeTag": "本命最有力"
+    },
+    {
+      "gate": null,
+      "waku": null,
+      "horseName": "レッチュベルク",
+      "sexAge": "牡2",
+      "load": 56,
+      "jockey": "坂井瑠星",
+      "stable": "久保田 (美浦)",
+      "odds": "6.2",
+      "pop": 2,
+      "scores": {
+        "training": 92,
+        "jockey": 96,
+        "course": 90,
+        "distance": 94,
+        "prevRace": 94,
+        "pedigree": 89
+      },
+      "factors": {
+        "workout": 92,
+        "jockey": 96,
+        "course": 90,
+        "distance": 94,
+        "lastRace": 94,
+        "pedigree": 89
+      },
+      "compositeScore": 92.6,
+      "totalScore": 92.6,
+      "stars": "★★★★☆",
+      "strengths": "【伏兵一角(6.2倍)】坂井瑠星騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+      "comment": "【伏兵一角(6.2倍)】坂井瑠星騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
+      "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
+      "lastRaceWeight": 478,
+      "trainingGrade": "A",
+      "trainingCourse": "美浦W",
+      "trainingTime": "84.7-68.3-52.9-38.0-11.8",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "美浦W",
+        "jockey": "騎手/助手",
+        "time": "84.7-68.3-52.9-38.0-11.8",
+        "state": "単走",
+        "grade": "A+",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】新潟2歳王者レッチュベルクは馬なり単走ラスト11秒8　久保田師「十分な動き」(function() {"
+      },
+      "campComment": {
+        "trainer": "てきました」と久保田調教師",
+        "trainerComment": "「夏に比べて馬もしっかりしてきているし、順調にこられました。精神的にもきりきりしていなくて、やるごとに落ち着きも出ている。心と体がフィットしてきました」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
+      "rank": 2,
+      "recommendedMark": "○",
+      "grade": "S",
+      "gradeTag": "対抗筆頭"
+    },
+    {
+      "gate": null,
+      "waku": null,
       "horseName": "トウシンマジック",
       "sexAge": "牡2",
       "load": 56,
@@ -13171,6 +13533,8 @@ export const PREDICTION_DATA = {
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 476,
       "trainingGrade": "A",
+      "trainingCourse": "美浦坂路",
+      "trainingTime": "55.2-39.9-26.1-12.7",
       "workoutOneWeek": {
         "date": "直近追切",
         "course": "美浦W",
@@ -13180,60 +13544,25 @@ export const PREDICTION_DATA = {
         "grade": "S",
         "comment": "トップ中央競馬POG【朝日杯FS　1週前追い切り】トウシンマジックはWコースで2馬身先着　秋本師「これでもう一段階、上がってくれれば」(function() {"
       },
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "美浦坂路",
+        "jockey": "騎手/助手",
+        "time": "55.2-39.9-26.1-12.7",
+        "state": "単走",
+        "grade": "B+",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】新潟2歳S2着トウシンマジックは坂路でスムーズな加速　秋本師「動きは良かった」(function() {"
+      },
       "campComment": {
         "trainer": "秋本師",
         "trainerComment": "「これでもう一段階、上がってくれれば」",
         "rating": "A",
         "confidenceLabel": "順調・状態キープ"
       },
-      "rank": 1,
-      "recommendedMark": "◎",
-      "grade": "S+",
-      "gradeTag": "本命最有力"
-    },
-    {
-      "gate": null,
-      "waku": null,
-      "horseName": "ブルージェイ",
-      "sexAge": "牡2",
-      "load": 56,
-      "jockey": "C.ルメール",
-      "stable": "加藤征 (美浦)",
-      "odds": "7.5",
-      "pop": 3,
-      "scores": {
-        "training": 84,
-        "jockey": 99,
-        "course": 90,
-        "distance": 94,
-        "prevRace": 94,
-        "pedigree": 92
-      },
-      "factors": {
-        "workout": 84,
-        "jockey": 99,
-        "course": 90,
-        "distance": 94,
-        "lastRace": 94,
-        "pedigree": 92
-      },
-      "compositeScore": 92.1,
-      "totalScore": 92.1,
-      "stars": "★★★★☆",
-      "strengths": "【伏兵一角(7.5倍)】C.ルメール騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
-      "comment": "【伏兵一角(7.5倍)】C.ルメール騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
-      "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-      "lastRaceWeight": 460,
-      "campComment": {
-        "trainer": "菅原助手",
-        "trainerComment": "「競馬を使うごとにどっしりしてきて、落ち着いている。マイルは初めてになるが、本質的にはこなせると思っている。不安なく調教できているし、状態面は前走よりさらにいいくらいです」",
-        "rating": "B+",
-        "confidenceLabel": "順調・状態キープ"
-      },
-      "rank": 2,
-      "recommendedMark": "○",
+      "rank": 3,
+      "recommendedMark": "▲",
       "grade": "S",
-      "gradeTag": "対抗筆頭"
+      "gradeTag": "単穴警戒"
     },
     {
       "gate": null,
@@ -13243,7 +13572,7 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "松山弘平",
       "stable": "杉山晴 (栗東)",
-      "odds": "3.3",
+      "odds": "3.4",
       "pop": 1,
       "scores": {
         "training": 84,
@@ -13264,8 +13593,8 @@ export const PREDICTION_DATA = {
       "compositeScore": 91.6,
       "totalScore": 91.6,
       "stars": "★★★★☆",
-      "strengths": "【上位評価(3.3倍)】松山弘平騎手とのコンビで阪神芝 1600mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
-      "comment": "【上位評価(3.3倍)】松山弘平騎手とのコンビで阪神芝 1600mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
+      "strengths": "【上位評価(3.4倍)】松山弘平騎手とのコンビで阪神芝 1600mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
+      "comment": "【上位評価(3.4倍)】松山弘平騎手とのコンビで阪神芝 1600mの頂点を目指す実力上位馬。地力と総合力で堂々主役候補。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 462,
       "campComment": {
@@ -13276,50 +13605,6 @@ export const PREDICTION_DATA = {
         "trainer": "ムでいければ」杉山晴調教師",
         "trainerComment": "「変わりなく順調です　この馬のリズムでいければ」"
       },
-      "rank": 3,
-      "recommendedMark": "▲",
-      "grade": "S",
-      "gradeTag": "単穴警戒"
-    },
-    {
-      "gate": null,
-      "waku": null,
-      "horseName": "レッチュベルク",
-      "sexAge": "牡2",
-      "load": 56,
-      "jockey": "坂井瑠星",
-      "stable": "久保田 (美浦)",
-      "odds": "6.2",
-      "pop": 2,
-      "scores": {
-        "training": 84,
-        "jockey": 96,
-        "course": 90,
-        "distance": 94,
-        "prevRace": 94,
-        "pedigree": 89
-      },
-      "factors": {
-        "workout": 84,
-        "jockey": 96,
-        "course": 90,
-        "distance": 94,
-        "lastRace": 94,
-        "pedigree": 89
-      },
-      "compositeScore": 91.0,
-      "totalScore": 91.0,
-      "stars": "★★★★☆",
-      "strengths": "【伏兵一角(6.2倍)】坂井瑠星騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
-      "comment": "【伏兵一角(6.2倍)】坂井瑠星騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
-      "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-      "lastRaceWeight": 478,
-      "campComment": {
-        "trainer": "てきました」と久保田調教師",
-        "trainerComment": "「夏に比べて馬もしっかりしてきているし、順調にこられました。精神的にもきりきりしていなくて、やるごとに落ち着きも出ている。心と体がフィットしてきました」",
-        "rating": "B+",
-        "confidenceLabel": "順調・状態キープ"
-      },
       "rank": 4,
       "recommendedMark": "△",
       "grade": "A+",
@@ -13328,41 +13613,55 @@ export const PREDICTION_DATA = {
     {
       "gate": null,
       "waku": null,
-      "horseName": "ブレイクソロ",
+      "horseName": "サトノハクマイ",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "キング",
+      "jockey": "戸崎圭太",
       "stable": "斎藤誠 (美浦)",
-      "odds": "26.2",
-      "pop": 12,
+      "odds": "17.1",
+      "pop": 7,
       "scores": {
-        "training": 84,
+        "training": 92,
         "jockey": 97,
         "course": 90,
         "distance": 88,
         "prevRace": 88,
-        "pedigree": 94
+        "pedigree": 89
       },
       "factors": {
-        "workout": 84,
+        "workout": 92,
         "jockey": 97,
         "course": 90,
         "distance": 88,
         "lastRace": 88,
-        "pedigree": 94
+        "pedigree": 89
       },
-      "compositeScore": 90.2,
-      "totalScore": 90.2,
+      "compositeScore": 91.0,
+      "totalScore": 91.0,
       "stars": "★★★★☆",
-      "strengths": "キング騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-      "comment": "キング騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+      "strengths": "戸崎圭太騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+      "comment": "戸崎圭太騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-      "lastRaceWeight": 560,
+      "lastRaceWeight": 454,
+      "trainingGrade": "A",
+      "trainingCourse": "トレセン",
+      "trainingTime": "52.6-38.7-25.0-11.8",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "トレセン",
+        "jockey": "騎手/助手",
+        "time": "52.6-38.7-25.0-11.8",
+        "state": "併せ",
+        "grade": "A+",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】サトノハクマイは坂路でラスト11秒8の好時計　斎藤誠師「調子はさらにアップしている」(function() {"
+      },
       "campComment": {
-        "trainer": "だけやれるか」と田中助手",
-        "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」",
+        "jockey": "」と手綱を取った戸崎騎手",
+        "jockeyComment": "「元気いっぱいですね。前回から大きく変わっていないけど、テンションが上がっていないのはいい。レースセンスがあって、乗りやすく競馬がしやすい。前回は狭いところを割る気持ちの強さも見せた。競走馬に必要なものを持っています。GⅠでも楽しみ」",
         "rating": "B+",
-        "confidenceLabel": "順調・状態キープ"
+        "confidenceLabel": "順調・状態キープ",
+        "trainer": "だけやれるか」と田中助手",
+        "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」"
       },
       "rank": 5,
       "recommendedMark": "△",
@@ -13380,7 +13679,7 @@ export const PREDICTION_DATA = {
       "odds": "12.9",
       "pop": 5,
       "scores": {
-        "training": 84,
+        "training": 88,
         "jockey": 94,
         "course": 90,
         "distance": 92,
@@ -13388,20 +13687,32 @@ export const PREDICTION_DATA = {
         "pedigree": 89
       },
       "factors": {
-        "workout": 84,
+        "workout": 88,
         "jockey": 94,
         "course": 90,
         "distance": 92,
         "lastRace": 91,
         "pedigree": 89
       },
-      "compositeScore": 89.9,
-      "totalScore": 89.9,
-      "stars": "★★★☆☆",
+      "compositeScore": 90.7,
+      "totalScore": 90.7,
+      "stars": "★★★★☆",
       "strengths": "【伏兵一角(12.9倍)】岩田望来騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
       "comment": "【伏兵一角(12.9倍)】岩田望来騎手を配し一発の気配十分。阪神芝 1600mの舞台条件が噛み合えば好勝負必至。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 454,
+      "trainingGrade": "B+",
+      "trainingCourse": "栗東坂路",
+      "trainingTime": "55.1-40.7-25.0-12.5",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "栗東坂路",
+        "jockey": "騎手/助手",
+        "time": "55.1-40.7-25.0-12.5",
+        "state": "単走",
+        "grade": "B+",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】デイリー杯2歳S2着シェフザーデは坂路で単走ラスト12秒5　野中的「順調にきています」(function() {"
+      },
       "campComment": {
         "trainer": "野中調教師",
         "trainerComment": "「そんなにやるつもりはなかったけど、思った通りの稽古ができました。馬場が悪い中でもしっかりと動けているし、上積みもあると思う」",
@@ -13416,43 +13727,53 @@ export const PREDICTION_DATA = {
     {
       "gate": null,
       "waku": null,
-      "horseName": "サトノハクマイ",
+      "horseName": "イッペイ",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "戸崎圭太",
-      "stable": "斎藤誠 (美浦)",
-      "odds": "17.1",
-      "pop": 7,
+      "jockey": "浜中俊",
+      "stable": "松永幹 (栗東)",
+      "odds": "20.4",
+      "pop": 8,
       "scores": {
-        "training": 84,
-        "jockey": 97,
+        "training": 92,
+        "jockey": 92,
         "course": 90,
         "distance": 88,
         "prevRace": 88,
-        "pedigree": 89
+        "pedigree": 92
       },
       "factors": {
-        "workout": 84,
-        "jockey": 97,
+        "workout": 92,
+        "jockey": 92,
         "course": 90,
         "distance": 88,
         "lastRace": 88,
-        "pedigree": 89
+        "pedigree": 92
       },
-      "compositeScore": 89.5,
-      "totalScore": 89.5,
-      "stars": "★★★☆☆",
-      "strengths": "戸崎圭太騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-      "comment": "戸崎圭太騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+      "compositeScore": 90.5,
+      "totalScore": 90.5,
+      "stars": "★★★★☆",
+      "strengths": "浜中俊騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+      "comment": "浜中俊騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-      "lastRaceWeight": 454,
+      "lastRaceWeight": 486,
+      "trainingGrade": "A",
+      "trainingCourse": "栗東CW",
+      "trainingTime": "82.8-68.2-53.5-38.3-11.7",
+      "workoutFinal": {
+        "date": "直近追切",
+        "course": "栗東CW",
+        "jockey": "騎手/助手",
+        "time": "82.8-68.2-53.5-38.3-11.7",
+        "state": "併せ",
+        "grade": "A+",
+        "comment": "トップ中央競馬POG【朝日杯FS　追い切り】連勝中のイッペイはWコースでラスト11秒5で併入　松永幹師「一戦ごとに力をつけている」(function() {"
+      },
       "campComment": {
-        "jockey": "」と手綱を取った戸崎騎手",
-        "jockeyComment": "「元気いっぱいですね。前回から大きく変わっていないけど、テンションが上がっていないのはいい。レースセンスがあって、乗りやすく競馬がしやすい。前回は狭いところを割る気持ちの強さも見せた。競走馬に必要なものを持っています。GⅠでも楽しみ」",
+        "trainer": "れたと思う」と松永幹調教師",
+        "trainerComment": "「遅れたけど、しっかりと動けていました。道中は行きたがるのを抑えながらの追い切りでしたし、しっかりと負荷がかけられたと思う」",
         "rating": "B+",
-        "confidenceLabel": "順調・状態キープ",
-        "trainer": "だけやれるか」と田中助手",
-        "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」"
+        "confidenceLabel": "順調・状態キープ"
       },
       "rank": 7,
       "recommendedMark": "-",
@@ -13462,45 +13783,47 @@ export const PREDICTION_DATA = {
     {
       "gate": null,
       "waku": null,
-      "horseName": "イッペイ",
+      "horseName": "ブレイクソロ",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "浜中俊",
-      "stable": "松永幹 (栗東)",
-      "odds": "20.4",
-      "pop": 8,
+      "jockey": "横山武史",
+      "stable": "斎藤誠 (美浦)",
+      "odds": "25.8",
+      "pop": 12,
       "scores": {
         "training": 84,
-        "jockey": 92,
+        "jockey": 95,
         "course": 90,
         "distance": 88,
         "prevRace": 88,
-        "pedigree": 92
+        "pedigree": 94
       },
       "factors": {
         "workout": 84,
-        "jockey": 92,
+        "jockey": 95,
         "course": 90,
         "distance": 88,
         "lastRace": 88,
-        "pedigree": 92
+        "pedigree": 94
       },
-      "compositeScore": 88.9,
-      "totalScore": 88.9,
+      "compositeScore": 89.8,
+      "totalScore": 89.8,
       "stars": "★★★☆☆",
-      "strengths": "浜中俊騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-      "comment": "浜中俊騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+      "strengths": "横山武史騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+      "comment": "横山武史騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
-      "lastRaceWeight": 486,
+      "lastRaceWeight": 560,
       "campComment": {
-        "trainer": "れたと思う」と松永幹調教師",
-        "trainerComment": "「遅れたけど、しっかりと動けていました。道中は行きたがるのを抑えながらの追い切りでしたし、しっかりと負荷がかけられたと思う」",
+        "trainer": "だけやれるか」と田中助手",
+        "trainerComment": "「どちらも順調。サトノハクマイは厳しい競馬だった前走も頑張っているし、馬体の張りもよく見える。完成度ならハクマイのほうだけど、ブレイクソロもこれから良くなるし、ここでどれだけやれるか」",
         "rating": "B+",
-        "confidenceLabel": "順調・状態キープ"
+        "confidenceLabel": "順調・状態キープ",
+        "jockey": "レイクソロは横山武史騎手",
+        "jockeyComment": "「キング騎手が乗れなくなったため」"
       },
       "rank": 8,
       "recommendedMark": "-",
-      "grade": "B+",
+      "grade": "A",
       "gradeTag": "伏兵一考"
     },
     {
@@ -13681,7 +14004,7 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "北村友一",
       "stable": "長谷川 (栗東)",
-      "odds": "20.6",
+      "odds": "20.7",
       "pop": 9,
       "scores": {
         "training": 84,
@@ -13851,7 +14174,7 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "幸英明",
       "stable": "北出 (栗東)",
-      "odds": "69.5",
+      "odds": "69.6",
       "pop": 16,
       "scores": {
         "training": 84,
@@ -13887,13 +14210,13 @@ export const PREDICTION_DATA = {
       "horseName": "レッドレヴェリー",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "武幸",
+      "jockey": "吉村",
       "stable": "武幸 (栗東)",
-      "odds": "254.8",
+      "odds": "254.9",
       "pop": 19,
       "scores": {
         "training": 84,
-        "jockey": 92,
+        "jockey": 91,
         "course": 90,
         "distance": 84,
         "prevRace": 84,
@@ -13901,17 +14224,17 @@ export const PREDICTION_DATA = {
       },
       "factors": {
         "workout": 84,
-        "jockey": 92,
+        "jockey": 91,
         "course": 90,
         "distance": 84,
         "lastRace": 84,
         "pedigree": 89
       },
-      "compositeScore": 87.2,
-      "totalScore": 87.2,
+      "compositeScore": 87.0,
+      "totalScore": 87.0,
       "stars": "★★★☆☆",
-      "strengths": "武幸騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
-      "comment": "武幸騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+      "strengths": "吉村騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
+      "comment": "吉村騎手のエスコートでロスなく脚を溜め、阪神芝 1600mの大舞台で一発上位食い込みを狙う。",
       "concerns": "阪神芝 1600mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 454,
       "campComment": {
@@ -13933,7 +14256,7 @@ export const PREDICTION_DATA = {
       "load": 56,
       "jockey": "原優介",
       "stable": "高野 (栗東)",
-      "odds": "113.8",
+      "odds": "113.9",
       "pop": 18,
       "scores": {
         "training": 84,
@@ -13964,5 +14287,5 @@ export const PREDICTION_DATA = {
     }
   ],
   "oddsStatus": "estimated",
-  "oddsUpdatedAt": "2026-12-15 21:15:35"
+  "oddsUpdatedAt": "2026-12-16 15:00:38"
 };
