@@ -1111,7 +1111,7 @@ export const ENTRIES_DATA = {
       "horseName": "ティフォシ",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "宮地",
+      "jockey": "M.デムーロ",
       "stable": "宮地 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1177,7 +1177,7 @@ export const ENTRIES_DATA = {
       "horseName": "ブルージェイ",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "加藤征",
+      "jockey": "C.ルメール",
       "stable": "加藤征 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
