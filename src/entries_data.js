@@ -1476,7 +1476,7 @@ export const ENTRIES_DATA = {
       "horseName": "ポルトブルー",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "浜田",
+      "jockey": "西村淳也",
       "stable": "浜田 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1577,7 +1577,7 @@ export const ENTRIES_DATA = {
       "horseName": "シートゥサミット",
       "sexAge": "牡3",
       "load": 56,
-      "jockey": "吉岡",
+      "jockey": "酒井",
       "stable": "吉岡 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
