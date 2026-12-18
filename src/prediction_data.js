@@ -11277,7 +11277,7 @@ export const PREDICTION_DATA = {
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-18 14:46:30"
+      "oddsUpdatedAt": "2026-12-18 15:01:32"
     },
     "23": {
       "raceId": "23",
@@ -12654,7 +12654,7 @@ export const PREDICTION_DATA = {
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-18 14:46:33"
+      "oddsUpdatedAt": "2026-12-18 15:01:35"
     },
     "24": {
       "raceId": "24",
@@ -14133,7 +14133,7 @@ export const PREDICTION_DATA = {
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-18 14:46:35"
+      "oddsUpdatedAt": "2026-12-18 15:01:37"
     }
   },
   "raceId": "18",
@@ -15737,5 +15737,5 @@ export const PREDICTION_DATA = {
     }
   ],
   "oddsStatus": "estimated",
-  "oddsUpdatedAt": "2026-12-18 14:46:30"
+  "oddsUpdatedAt": "2026-12-18 15:01:32"
 };
