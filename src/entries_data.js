@@ -1122,7 +1122,7 @@ export const ENTRIES_DATA = {
       "horseName": "ロンドンガーズ",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "斎藤新",
+      "jockey": "川田将雅",
       "stable": "前川 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
