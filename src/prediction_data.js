@@ -11419,7 +11419,13 @@ export const PREDICTION_DATA = {
           "father": "サートゥルナーリア",
           "estimatedOdds": "27.3",
           "estimatedPop": 9,
-          "concerns": ""
+          "concerns": "",
+          "campComment": {
+            "trainer": "山も問題ない」と池内助手",
+            "trainerComment": "「動きはいいですね。バランスは少し前のめり気味だが、前回よりは良くなっている。レースセンスがいいし、中山も問題ない」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          }
         },
         {
           "waku": null,
@@ -12344,6 +12350,12 @@ export const PREDICTION_DATA = {
           "comment": "大野騎手のエスコートでロスなく脚を溜め、中山芝 2000mの大舞台で一発上位食い込みを狙う。",
           "concerns": "中山芝 2000mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 438,
+          "campComment": {
+            "trainer": "山も問題ない」と池内助手",
+            "trainerComment": "「動きはいいですね。バランスは少し前のめり気味だが、前回よりは良くなっている。レースセンスがいいし、中山も問題ない」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
           "rank": 13,
           "recommendedMark": "-",
           "grade": "B+",
@@ -12654,7 +12666,7 @@ export const PREDICTION_DATA = {
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-20 10:00:52"
+      "oddsUpdatedAt": "2026-12-20 10:30:51"
     },
     "24": {
       "raceId": "24",
@@ -14133,7 +14145,7 @@ export const PREDICTION_DATA = {
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-20 10:00:54"
+      "oddsUpdatedAt": "2026-12-20 10:30:53"
     }
   },
   "raceId": "18",
