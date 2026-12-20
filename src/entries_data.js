@@ -1355,8 +1355,8 @@ export const ENTRIES_DATA = {
       "horseName": "シャディアラ",
       "sexAge": "牝2",
       "load": 55,
-      "jockey": "森",
-      "stable": "森 (栗東)",
+      "jockey": "佐々国",
+      "stable": "佐々国 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
     },
