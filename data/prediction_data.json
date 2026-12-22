@@ -11338,7 +11338,13 @@
           "father": "サートゥルナーリア",
           "estimatedOdds": "117.7",
           "estimatedPop": 17,
-          "concerns": ""
+          "concerns": "",
+          "campComment": {
+            "trainer": "秋本調教師",
+            "trainerComment": "「放牧から戻ってくるたびに体がしっかりして良くなっています。先週の追い切りで初めてしっかり追ってもらいましたが、ことのほか動きが良かったです」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          }
         },
         {
           "waku": null,
@@ -11729,7 +11735,13 @@
           "father": "エフフォーリア",
           "estimatedOdds": "96.3",
           "estimatedPop": 14,
-          "concerns": ""
+          "concerns": "",
+          "campComment": {
+            "trainer": "展開になれば」と室井調教師",
+            "trainerComment": "「先週の（速い）時計（Wコース5ハロン63秒0）を出した反動もなく順調です。追い切りでも（手綱を）放してからの反応、伸びがいいし、この馬の武器は瞬発力だと思う。それが生きる展開になれば」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          }
         },
         {
           "waku": null,
@@ -12395,6 +12407,12 @@
           "comment": "丹内騎手のエスコートでロスなく脚を溜め、中山芝 2000mの大舞台で一発上位食い込みを狙う。",
           "concerns": "中山芝 2000mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 454,
+          "campComment": {
+            "trainer": "展開になれば」と室井調教師",
+            "trainerComment": "「先週の（速い）時計（Wコース5ハロン63秒0）を出した反動もなく順調です。追い切りでも（手綱を）放してからの反応、伸びがいいし、この馬の武器は瞬発力だと思う。それが生きる展開になれば」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
           "rank": 14,
           "recommendedMark": "-",
           "grade": "B+",
@@ -12585,6 +12603,12 @@
           "comment": "丸田騎手のエスコートでロスなく脚を溜め、中山芝 2000mの大舞台で一発上位食い込みを狙う。",
           "concerns": "中山芝 2000mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
           "lastRaceWeight": 506,
+          "campComment": {
+            "trainer": "秋本調教師",
+            "trainerComment": "「放牧から戻ってくるたびに体がしっかりして良くなっています。先週の追い切りで初めてしっかり追ってもらいましたが、ことのほか動きが良かったです」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
           "rank": 19,
           "recommendedMark": "-",
           "grade": "B+",
@@ -12667,7 +12691,7 @@
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-22 13:30:07"
+      "oddsUpdatedAt": "2026-12-22 21:15:07"
     },
     "24": {
       "raceId": "24",
@@ -12683,14 +12707,14 @@
           "load": 56,
           "jockey": "四位",
           "stable": "四位洋文 (栗東)",
-          "odds": "26.5",
+          "odds": "26.6",
           "placeOdds": null,
           "pop": 11,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 474,
           "father": "エピファネイア",
-          "estimatedOdds": "26.5",
+          "estimatedOdds": "26.6",
           "estimatedPop": 11,
           "concerns": ""
         },
@@ -12702,7 +12726,7 @@
           "load": 58,
           "jockey": "岩田康",
           "stable": "友道康夫 (栗東)",
-          "odds": "23.2",
+          "odds": "23.3",
           "placeOdds": "12.0 - 18.5",
           "pop": 10,
           "trainingGrade": null,
@@ -12716,7 +12740,7 @@
           "lastRace": "凱旋門賞(G1) 11着",
           "concerns": "古馬超一線級との力関係と、G1のタイトなペースでの追走力。",
           "father": "レイデオロ",
-          "estimatedOdds": "23.2",
+          "estimatedOdds": "23.3",
           "estimatedPop": 10,
           "campComment": {
             "trainer": "友道師",
@@ -12735,14 +12759,14 @@
           "load": 58,
           "jockey": "田口貫太",
           "stable": "大久保 (栗東)",
-          "odds": "71.2",
+          "odds": "71.4",
           "placeOdds": null,
           "pop": 18,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 486,
           "father": "キタサンブラック",
-          "estimatedOdds": "71.2",
+          "estimatedOdds": "71.4",
           "estimatedPop": 18,
           "concerns": "",
           "campComment": {
@@ -12760,14 +12784,14 @@
           "load": 58,
           "jockey": "矢作",
           "stable": "矢作 (栗東)",
-          "odds": "137.0",
+          "odds": "137.2",
           "placeOdds": null,
           "pop": 21,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 496,
           "father": "ドゥラメンテ",
-          "estimatedOdds": "137.0",
+          "estimatedOdds": "137.2",
           "estimatedPop": 21,
           "concerns": ""
         },
@@ -12779,14 +12803,14 @@
           "load": 58,
           "jockey": "C.デムーロ",
           "stable": "斉藤崇史 (栗東)",
-          "odds": "6.0",
+          "odds": "5.9",
           "placeOdds": null,
           "pop": 3,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 510,
           "father": "キタサンブラック",
-          "estimatedOdds": "6.0",
+          "estimatedOdds": "5.9",
           "estimatedPop": 3,
           "concerns": "叩き良化型で前走秋天5着からの上積みはあるものの、本質は長く良い脚を使う持続力型。府中の良馬場で上がり32秒台後半〜33秒前半の極限のトップスピード勝負になった際、純粋な瞬発力比べでキレ負けするリスク。2枠4番の内枠で直線スムーズに進路を確保できるかも課題。",
           "campComment": {
@@ -12806,14 +12830,14 @@
           "load": 58,
           "jockey": "丹内祐次",
           "stable": "加藤士津八 (美浦)",
-          "odds": "56.9",
+          "odds": "57.0",
           "placeOdds": null,
           "pop": 16,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 526,
           "father": "アルアイン",
-          "estimatedOdds": "56.9",
+          "estimatedOdds": "57.0",
           "estimatedPop": 16,
           "concerns": "右回りの小回り・中回りでマクリを決める競馬を得意としており、左回りの東京コースは日本ダービー6着以来。直線の長い府中では早めのマクリが通用しにくく、直線だけの純粋なキレ味比べになると切れ負けする懸念。内枠から外へ持ち出すコース取りも課題。",
           "workoutOneWeek": {
@@ -12866,14 +12890,14 @@
           "load": 56,
           "jockey": "酒井",
           "stable": "吉岡 (栗東)",
-          "odds": "53.7",
+          "odds": "53.8",
           "placeOdds": null,
           "pop": 13,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 520,
           "father": "モーリス",
-          "estimatedOdds": "53.7",
+          "estimatedOdds": "53.8",
           "estimatedPop": 13,
           "concerns": ""
         },
@@ -12885,14 +12909,14 @@
           "load": 54,
           "jockey": "今村",
           "stable": "寺島良 (栗東)",
-          "odds": "28.9",
+          "odds": "29.0",
           "placeOdds": null,
           "pop": 12,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 480,
           "father": "オルフェーヴル",
-          "estimatedOdds": "28.9",
+          "estimatedOdds": "29.0",
           "estimatedPop": 12,
           "concerns": "",
           "campComment": {
@@ -12912,14 +12936,14 @@
           "load": 58,
           "jockey": "マーカン",
           "stable": "友道 (栗東)",
-          "odds": "55.4",
+          "odds": "55.5",
           "placeOdds": null,
           "pop": 14,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 480,
           "father": "キズナ",
-          "estimatedOdds": "55.4",
+          "estimatedOdds": "55.5",
           "estimatedPop": 14,
           "concerns": "",
           "campComment": {
@@ -12937,7 +12961,7 @@
           "load": 58,
           "jockey": "M.デムーロ",
           "stable": "宮徹 (栗東)",
-          "odds": "106.0",
+          "odds": "106.2",
           "placeOdds": "14.0 - 22.0",
           "pop": 20,
           "trainingGrade": null,
@@ -12951,7 +12975,7 @@
           "lastRace": "天皇賞(秋)(G1) 4着",
           "concerns": "2500mの距離と、中山の急坂での持久力。",
           "father": "ヤマカツエース",
-          "estimatedOdds": "106.0",
+          "estimatedOdds": "106.2",
           "estimatedPop": 20
         },
         {
@@ -13002,7 +13026,13 @@
           "father": "キタサンブラック",
           "estimatedOdds": "12.6",
           "estimatedPop": 7,
-          "concerns": ""
+          "concerns": "",
+          "campComment": {
+            "trainer": "く運べるか」と斉藤崇調教師",
+            "trainerComment": "「少しずつ良くなっていますよ。スタミナはある馬で距離に関しては心配ないです。ああいう馬場（重たい馬場）もこなしてくれるのではないかと。道中どれだけリズム良く運べるか」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          }
         },
         {
           "waku": null,
@@ -13012,14 +13042,14 @@
           "load": 58,
           "jockey": "菅原明良",
           "stable": "石坂 (栗東)",
-          "odds": "55.9",
+          "odds": "56.1",
           "placeOdds": null,
           "pop": 15,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 478,
           "father": "リアルスティール",
-          "estimatedOdds": "55.9",
+          "estimatedOdds": "56.1",
           "estimatedPop": 15,
           "concerns": "",
           "campComment": {
@@ -13067,14 +13097,14 @@
           "load": 58,
           "jockey": "吉村",
           "stable": "清水久 (栗東)",
-          "odds": "66.4",
+          "odds": "66.6",
           "placeOdds": null,
           "pop": 17,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 490,
           "father": "ゴールドシップ",
-          "estimatedOdds": "66.4",
+          "estimatedOdds": "66.6",
           "estimatedPop": 17,
           "concerns": ""
         },
@@ -13219,14 +13249,14 @@
           "load": 58,
           "jockey": "横山典弘",
           "stable": "宮本博 (栗東)",
-          "odds": "105.0",
+          "odds": "105.2",
           "placeOdds": null,
           "pop": 19,
           "confirmedWeight": null,
           "weightDiff": null,
           "lastRaceWeight": 484,
           "father": "キタサンブラック",
-          "estimatedOdds": "105.0",
+          "estimatedOdds": "105.2",
           "estimatedPop": 19,
           "concerns": "近走は重賞戦線でも善戦止まりで、G1メンバー相手では純粋なスピード能力と決定力で明白に見劣る。横山典弘騎手特有の後方ポツンからのイン差し・奇襲戦法がハマるかどうかの極端な展開待ちになりやすく、前が止まらない高速馬場や瞬発力戦では為す術なく終わるリスク。"
         }
@@ -13439,7 +13469,7 @@
           "load": 58,
           "jockey": "C.デムーロ",
           "stable": "斉藤崇史 (栗東)",
-          "odds": "6.0",
+          "odds": "5.9",
           "pop": 3,
           "scores": {
             "training": 84,
@@ -13460,8 +13490,8 @@
           "compositeScore": 91.5,
           "totalScore": 91.5,
           "stars": "★★★★☆",
-          "strengths": "【伏兵一角(6.0倍)】C.デムーロ騎手を配し一発の気配十分。中山芝 2500mの舞台条件が噛み合えば好勝負必至。",
-          "comment": "【伏兵一角(6.0倍)】C.デムーロ騎手を配し一発の気配十分。中山芝 2500mの舞台条件が噛み合えば好勝負必至。",
+          "strengths": "【伏兵一角(5.9倍)】C.デムーロ騎手を配し一発の気配十分。中山芝 2500mの舞台条件が噛み合えば好勝負必至。",
+          "comment": "【伏兵一角(5.9倍)】C.デムーロ騎手を配し一発の気配十分。中山芝 2500mの舞台条件が噛み合えば好勝負必至。",
           "concerns": "叩き良化型で前走秋天5着からの上積みはあるものの、本質は長く良い脚を使う持続力型。府中の良馬場で上がり32秒台後半〜33秒前半の極限のトップスピード勝負になった際、純粋な瞬発力比べでキレ負けするリスク。2枠4番の内枠で直線スムーズに進路を確保できるかも課題。",
           "lastRaceWeight": 510,
           "campComment": {
@@ -13554,6 +13584,12 @@
           "comment": "【伏兵一角(12.6倍)】川田将雅騎手を配し一発の気配十分。中山芝 2500mの舞台条件が噛み合えば好勝負必至。",
           "concerns": "キャリア浅くG1のタイトな流れへの順応と、中山芝 2500mでの折り合い・経験値の差が試金石。",
           "lastRaceWeight": 464,
+          "campComment": {
+            "trainer": "く運べるか」と斉藤崇調教師",
+            "trainerComment": "「少しずつ良くなっていますよ。スタミナはある馬で距離に関しては心配ないです。ああいう馬場（重たい馬場）もこなしてくれるのではないかと。道中どれだけリズム良く運べるか」",
+            "rating": "B+",
+            "confidenceLabel": "順調・状態キープ"
+          },
           "rank": 6,
           "recommendedMark": "☆",
           "grade": "A+",
@@ -13655,7 +13691,7 @@
           "load": 56,
           "jockey": "四位",
           "stable": "四位洋文 (栗東)",
-          "odds": "26.5",
+          "odds": "26.6",
           "pop": 11,
           "scores": {
             "training": 84,
@@ -13738,7 +13774,7 @@
           "load": 58,
           "jockey": "丹内祐次",
           "stable": "加藤士津八 (美浦)",
-          "odds": "56.9",
+          "odds": "57.0",
           "pop": 16,
           "scores": {
             "training": 92,
@@ -13792,7 +13828,7 @@
           "load": 54,
           "jockey": "今村",
           "stable": "寺島良 (栗東)",
-          "odds": "28.9",
+          "odds": "29.0",
           "pop": 12,
           "scores": {
             "training": 84,
@@ -13838,7 +13874,7 @@
           "load": 58,
           "jockey": "横山典弘",
           "stable": "宮本博 (栗東)",
-          "odds": "105.0",
+          "odds": "105.2",
           "pop": 19,
           "scores": {
             "training": 84,
@@ -13876,7 +13912,7 @@
           "load": 58,
           "jockey": "岩田康",
           "stable": "友道康夫 (栗東)",
-          "odds": "23.2",
+          "odds": "23.3",
           "pop": 10,
           "scores": {
             "training": 84,
@@ -13923,7 +13959,7 @@
           "load": 58,
           "jockey": "M.デムーロ",
           "stable": "宮徹 (栗東)",
-          "odds": "106.0",
+          "odds": "106.2",
           "pop": 20,
           "scores": {
             "training": 84,
@@ -13962,7 +13998,7 @@
           "load": 58,
           "jockey": "菅原明良",
           "stable": "石坂 (栗東)",
-          "odds": "55.9",
+          "odds": "56.1",
           "pop": 15,
           "scores": {
             "training": 84,
@@ -14006,7 +14042,7 @@
           "load": 56,
           "jockey": "酒井",
           "stable": "吉岡 (栗東)",
-          "odds": "53.7",
+          "odds": "53.8",
           "pop": 13,
           "scores": {
             "training": 84,
@@ -14044,7 +14080,7 @@
           "load": 58,
           "jockey": "田口貫太",
           "stable": "大久保 (栗東)",
-          "odds": "71.2",
+          "odds": "71.4",
           "pop": 18,
           "scores": {
             "training": 84,
@@ -14088,7 +14124,7 @@
           "load": 58,
           "jockey": "マーカン",
           "stable": "友道 (栗東)",
-          "odds": "55.4",
+          "odds": "55.5",
           "pop": 14,
           "scores": {
             "training": 84,
@@ -14132,7 +14168,7 @@
           "load": 58,
           "jockey": "矢作",
           "stable": "矢作 (栗東)",
-          "odds": "137.0",
+          "odds": "137.2",
           "pop": 21,
           "scores": {
             "training": 84,
@@ -14170,7 +14206,7 @@
           "load": 58,
           "jockey": "吉村",
           "stable": "清水久 (栗東)",
-          "odds": "66.4",
+          "odds": "66.6",
           "pop": 17,
           "scores": {
             "training": 84,
@@ -14202,7 +14238,7 @@
         }
       ],
       "oddsStatus": "estimated",
-      "oddsUpdatedAt": "2026-12-22 13:30:18"
+      "oddsUpdatedAt": "2026-12-22 21:15:17"
     }
   },
   "raceId": "18",
@@ -14263,7 +14299,13 @@
       "father": "サートゥルナーリア",
       "estimatedOdds": "117.7",
       "estimatedPop": 17,
-      "concerns": ""
+      "concerns": "",
+      "campComment": {
+        "trainer": "秋本調教師",
+        "trainerComment": "「放牧から戻ってくるたびに体がしっかりして良くなっています。先週の追い切りで初めてしっかり追ってもらいましたが、ことのほか動きが良かったです」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      }
     },
     {
       "waku": null,
@@ -14654,7 +14696,13 @@
       "father": "エフフォーリア",
       "estimatedOdds": "96.3",
       "estimatedPop": 14,
-      "concerns": ""
+      "concerns": "",
+      "campComment": {
+        "trainer": "展開になれば」と室井調教師",
+        "trainerComment": "「先週の（速い）時計（Wコース5ハロン63秒0）を出した反動もなく順調です。追い切りでも（手綱を）放してからの反応、伸びがいいし、この馬の武器は瞬発力だと思う。それが生きる展開になれば」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      }
     },
     {
       "waku": null,
@@ -15471,6 +15519,12 @@
       "comment": "丹内騎手のエスコートでロスなく脚を溜め、中山芝 2000mの大舞台で一発上位食い込みを狙う。",
       "concerns": "中山芝 2000mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 454,
+      "campComment": {
+        "trainer": "展開になれば」と室井調教師",
+        "trainerComment": "「先週の（速い）時計（Wコース5ハロン63秒0）を出した反動もなく順調です。追い切りでも（手綱を）放してからの反応、伸びがいいし、この馬の武器は瞬発力だと思う。それが生きる展開になれば」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
       "rank": 14,
       "recommendedMark": "-",
       "grade": "B+",
@@ -15661,6 +15715,12 @@
       "comment": "丸田騎手のエスコートでロスなく脚を溜め、中山芝 2000mの大舞台で一発上位食い込みを狙う。",
       "concerns": "中山芝 2000mの頂上決戦で展開やペースが厳しくなった際の持久力と、直線の進路取りが課題。",
       "lastRaceWeight": 506,
+      "campComment": {
+        "trainer": "秋本調教師",
+        "trainerComment": "「放牧から戻ってくるたびに体がしっかりして良くなっています。先週の追い切りで初めてしっかり追ってもらいましたが、ことのほか動きが良かったです」",
+        "rating": "B+",
+        "confidenceLabel": "順調・状態キープ"
+      },
       "rank": 19,
       "recommendedMark": "-",
       "grade": "B+",
@@ -15743,5 +15803,5 @@
     }
   ],
   "oddsStatus": "estimated",
-  "oddsUpdatedAt": "2026-12-22 13:30:07"
+  "oddsUpdatedAt": "2026-12-22 21:15:07"
 }
