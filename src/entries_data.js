@@ -1300,7 +1300,7 @@ export const ENTRIES_DATA = {
       "horseName": "オンザボー",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "田中博",
+      "jockey": "A.プーシャン",
       "stable": "田中博 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1366,7 +1366,7 @@ export const ENTRIES_DATA = {
       "horseName": "ショウナンガレオン",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "加藤士",
+      "jockey": "鮫島克駿",
       "stable": "加藤士 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1388,7 +1388,7 @@ export const ENTRIES_DATA = {
       "horseName": "スタースポット",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "林",
+      "jockey": "C.ルメール",
       "stable": "林 (美浦)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1399,7 +1399,7 @@ export const ENTRIES_DATA = {
       "horseName": "ソブリオ",
       "sexAge": "牡2",
       "load": 56,
-      "jockey": "友道",
+      "jockey": "C.デムーロ",
       "stable": "友道 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
@@ -1599,7 +1599,7 @@ export const ENTRIES_DATA = {
       "horseName": "スティンガーグラス",
       "sexAge": "牡5",
       "load": 58,
-      "jockey": "友道",
+      "jockey": "マーカンド",
       "stable": "友道 (栗東)",
       "confirmedWeight": null,
       "weightDiff": null
