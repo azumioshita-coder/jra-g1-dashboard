@@ -1458,8 +1458,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "C.デムーロ",
       "stable": "斉藤崇史 (栗東)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 516,
+      "weightDiff": "+6"
     },
     {
       "waku": 1,
@@ -1469,8 +1469,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "戸崎圭太",
       "stable": "安田翔伍 (栗東)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 522,
+      "weightDiff": "+6"
     },
     {
       "waku": 2,
@@ -1480,8 +1480,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "田口貫太",
       "stable": "大久保 (栗東)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 482,
+      "weightDiff": "-4"
     },
     {
       "waku": 2,
@@ -1491,8 +1491,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "岩田康",
       "stable": "友道康夫 (栗東)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 498,
+      "weightDiff": "前計不"
     },
     {
       "waku": 3,
@@ -1502,8 +1502,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "菅原明良",
       "stable": "石坂 (栗東)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 476,
+      "weightDiff": "-2"
     },
     {
       "waku": 3,
@@ -1513,8 +1513,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "横山典弘",
       "stable": "宮本博 (栗東)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 486,
+      "weightDiff": "+2"
     },
     {
       "waku": 4,
@@ -1524,8 +1524,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "丹内祐次",
       "stable": "加藤士津八 (美浦)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 526,
+      "weightDiff": "0"
     },
     {
       "waku": 4,
@@ -1535,8 +1535,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "武豊",
       "stable": "石橋守 (栗東)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 502,
+      "weightDiff": "+2"
     },
     {
       "waku": 5,
@@ -1546,8 +1546,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "マーカンド",
       "stable": "友道 (栗東)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 488,
+      "weightDiff": "+8"
     },
     {
       "waku": 5,
@@ -1557,8 +1557,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "C.ルメール",
       "stable": "手塚貴久 (美浦)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 476,
+      "weightDiff": "-2"
     },
     {
       "waku": 6,
@@ -1568,8 +1568,8 @@ export const ENTRIES_DATA = {
       "load": 56,
       "jockey": "岩田望来",
       "stable": "木村哲也 (美浦)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 490,
+      "weightDiff": "-4"
     },
     {
       "waku": 6,
@@ -1579,8 +1579,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "T.マーカンド",
       "stable": "木村哲也 (美浦)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 486,
+      "weightDiff": "0"
     },
     {
       "waku": 7,
@@ -1590,8 +1590,8 @@ export const ENTRIES_DATA = {
       "load": 56,
       "jockey": "松山弘平",
       "stable": "杉山晴紀 (栗東)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 518,
+      "weightDiff": "+4"
     },
     {
       "waku": 7,
@@ -1601,8 +1601,8 @@ export const ENTRIES_DATA = {
       "load": 54,
       "jockey": "今村",
       "stable": "寺島良 (栗東)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 474,
+      "weightDiff": "-6"
     },
     {
       "waku": 8,
@@ -1612,8 +1612,8 @@ export const ENTRIES_DATA = {
       "load": 56,
       "jockey": "川田将雅",
       "stable": "斉藤崇 (栗東)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 460,
+      "weightDiff": "-4"
     },
     {
       "waku": 8,
@@ -1623,8 +1623,8 @@ export const ENTRIES_DATA = {
       "load": 58,
       "jockey": "C.スミヨン",
       "stable": "F.グラファール (仏)",
-      "confirmedWeight": null,
-      "weightDiff": null
+      "confirmedWeight": 502,
+      "weightDiff": "+6"
     }
   ]
 };
